@@ -1,18 +1,19 @@
 You are my storyboard artist. Create 15 still images (numbered 16 to 30) for one animated short, in this exact order, one image per scene. This is part 2 of 2, same characters and style as part 1.
 
 GLOBAL RULES (apply to every image):
-- Style: 2D stickman-style cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, bright warm colors.
-- All humans have pure white round heads with no skin tone, big round black eyes with tiny white highlights, simple expressive eyebrows, black mitten-like gloved hands.
+- Style: 2D STICKMAN cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, bright warm colors.
+- STICKMAN CHARACTERS ONLY: every person is a stickman. A big pure white round head (no skin tone, no nose, no ears), big round black eyes with tiny white highlights, simple expressive eyebrows, a simple mouth. The body, arms and legs are THIN BLACK STICK LINES, with black mitten-like gloved hands. Clothes are simple flat shapes drawn over the thin stick body (a hoodie, a cardigan, a suit), never a realistic or chubby cartoon body. No realistic anatomy, no fingers, no detailed faces.
+- Different sizes come only from scale: a tiny stickman, a normal stickman, a giant stickman, always the same stickman design.
 - THE WORLD: everyone is as tall as the number of people who love them. People come in wildly different sizes on the same street: some tiny as a cat, most normal, some as tall as houses, and the most famous are as tall as mountains. Show the size difference clearly in every scene.
 - Frame: horizontal 16:9, cinematic. Freeze the most expressive moment of each scene.
 - Keep the same characters, faces and outfits identical in every image.
 - ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words, no speech bubbles, no signs with writing, no labels, no watermark.
 
 CHARACTERS:
-- THE BOY (narrator): a 10-year-old boy only as tall as a cat (tiny), messy black hair, red hoodie, blue jeans, tiny white sneakers.
-- MOM: normal human size, curly brown hair in a ponytail, mustard-yellow cardigan, kind face.
-- MAKAN MEGA: a TV superstar as tall as a mountain, spiky golden hair, purple suit, huge fake smile with perfect white teeth.
-- CAPTAIN BAHAREH: a police chief as tall as a two-story house, dark blue police uniform and cap.
+- THE BOY (narrator): a stickman boy, 10 years old, only as tall as a cat (tiny), messy black hair, red hoodie, blue jeans, tiny white sneakers.
+- MOM: a stickman woman, normal size, curly brown hair in a ponytail, mustard-yellow cardigan, kind face.
+- MAKAN MEGA: a giant stickman TV superstar as tall as a mountain, spiky golden hair, purple suit, huge fake smile with perfect white teeth.
+- CAPTAIN BAHAREH: a stickman police chief as tall as a two-story house, dark blue police uniform and cap.
 
 SCENES:
 16. MAKAN MEGA lifting his gigantic shoe high above THE BOY's small house, smiling for the camera; through the window MOM is inside searching a box for a baby blanket.
