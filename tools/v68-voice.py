@@ -85,3 +85,9 @@ refit(28, 96.4, 101.2); refit(29, 101.4, 103.0); refit(30, 103.2, 107.3)
 segs = [{"n": n, "start": min(w["s"] for w in words if w["line"] == n), "end": max(w["e"] for w in words if w["line"] == n), "text": sents[n - 1]} for n in range(1, len(sents) + 1)]
 json.dump({"total": total, "segs": segs, "words": words}, open("src/v68/vo.json", "w"), ensure_ascii=False)
 print("anchors applied")
+
+# line 5 word by word (focused pass): روزِ ولنتاین کلِ شهر یه‌دفعه قد می‌کشه. اتوبوس‌ها مثلِ پاپ‌کورن می‌ترکن.
+T5 = [15.78, 16.16, 16.68, 17.08, 17.52, 17.96, 18.2, 18.58, 18.98, 19.24, 19.78]
+for w, t0, t1 in zip([w for w in words if w["line"] == 5], T5, T5[1:] + [20.2]): w["s"], w["e"] = t0, round(t1 - 0.02, 3)
+segs = [{"n": n, "start": min(w["s"] for w in words if w["line"] == n), "end": max(w["e"] for w in words if w["line"] == n), "text": sents[n - 1]} for n in range(1, len(sents) + 1)]
+json.dump({"total": total, "segs": segs, "words": words}, open("src/v68/vo.json", "w"), ensure_ascii=False)
