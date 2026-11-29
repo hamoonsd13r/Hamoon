@@ -1,0 +1,38 @@
+You are my storyboard artist. Create 16 still images (numbered 00 to 15) for one vertical YouTube Short, in this exact order, one image per scene. This is part 1 of 2.
+
+GLOBAL RULES (apply to every image):
+- Style: 2D STICKMAN cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- CRAYONS are living characters: a crayon body (colored paper wrapper, a pointed wax tip on top), big round black eyes with tiny white highlights and a simple mouth on the wrapper, thin black stick arms and legs, black mitten-like gloved hands. Short crayons are stubby and worn down; the tip shows their wax color.
+- Frame: VERTICAL 9:16 (portrait, 1080x1920). Keep the main characters large and centered in the middle of the frame, with some empty space at the top and bottom. Freeze the most expressive moment of each scene.
+- Keep the same characters identical in every image.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words, no labels on crayon wrappers, no writing on the chalkboard or the box, no watermark.
+
+CHARACTERS:
+- WHITE (narrator): a tall, brand-new white crayon with a perfect sharp white point and a clean white wrapper with a thin silver stripe, shy and lonely.
+- RED: a very short, worn-down red crayon stub, tough and brave.
+- ORANGE and PINK: best friends, medium length, always together.
+- GREEN and BROWN: short, worn crayons. BLUE and YELLOW: medium length.
+- THE SHARPENER: a big old metal crank pencil sharpener bolted to the wall by the door, with two glowing red eyes and a round mouth full of sharp metal blades, a little bin under it full of crayon dust. Menacing.
+- MINA: a stickman girl about 8, black hair in two pigtails, purple sweater, sits in the front row.
+- THE TEACHER: a stickman woman with a brown bun, round glasses, green cardigan.
+
+SCENES:
+00. Character reference sheet (vertical) on a plain light grey background, full body, front view, in rows: WHITE, RED, ORANGE, PINK, GREEN, BROWN, BLUE, YELLOW, THE SHARPENER, MINA, THE TEACHER.
+01. A big open box of sixty colorful crayon characters on a classroom shelf, all lively, and WHITE standing alone at the edge, untouched and lonely.
+02. A cozy classroom seen from the shelf: desks, a chalkboard, colorful paper on the walls, the crayon box on the shelf in the foreground.
+03. RED, a tiny worn-down stub, flexing proudly, tired but tough, next to fresh tall crayons.
+04. BLUE coloring a big sky and YELLOW coloring a big sun on a child's drawing, both happy and busy.
+05. ORANGE and PINK, best friends arm in arm, next to a drawing with the same flower colored hundreds of times. Funny.
+06. A child's hand drawing with WHITE on white paper: nothing shows up; WHITE looks embarrassed. Funny and sad.
+07. Close-up of WHITE: a perfect sharp point, a perfectly clean wrapper, sitting alone in the corner of the box, a single tear.
+08. The classroom at a dark angle: THE SHARPENER on the wall by the door, glowing red eyes, menacing, all the crayons on the shelf staring at it.
+09. A small worn crayon being tossed toward the bin under THE SHARPENER, which grinds it into colorful dust. Dramatic.
+10. All the crayons in the box huddled together, trembling and terrified, looking at THE SHARPENER.
+11. THE TEACHER standing at the blank chalkboard, raising one finger, making an announcement; the crayon box on the shelf listening in shock.
+12. RED, GREEN and BROWN standing next to a giant child's thumb for measurement, all three shorter than the thumb, scared.
+13. ORANGE and PINK looking at each other in worry, other short crayons crying.
+14. WHITE standing up tall in the box with a determined face, a lightbulb-shaped glow above its point, the others turning to look.
+15. A spring art lesson flashback: a child's hand painting blue watercolor over white paper, and a hidden white drawing of a flower appearing like magic.
+
+Deliver these 16 images in this exact order, 00 to 15, each vertical 9:16, no text.
