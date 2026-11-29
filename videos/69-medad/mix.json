@@ -1,0 +1,193 @@
+{
+ "length": 179.25,
+ "voice": "public/v69/vo.wav",
+ "music": [
+  {
+   "file": "public/audio/music/chiptune/sunny-afternoon.mp3",
+   "at": 0,
+   "from": 0,
+   "to": 35.985,
+   "fadeIn": 0.3,
+   "fadeOut": 1,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/dark/game-over-3.mp3",
+   "at": 34.985,
+   "from": 0,
+   "to": 51.472,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "gain": 0.06
+  },
+  {
+   "file": "public/audio/music/ambient/quiet-village-4.mp3",
+   "at": 85.457,
+   "from": 0,
+   "to": 30.396,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "gain": 0.06
+  },
+  {
+   "file": "public/audio/music/sad/mixed-signals.mp3",
+   "at": 114.853,
+   "from": 0,
+   "to": 64.397,
+   "fadeIn": 1.2,
+   "fadeOut": 2.2,
+   "gain": 0.08
+  }
+ ],
+ "beds": [],
+ "sfx": [
+  {
+   "file": "public/v69/sfx/scribble.wav",
+   "at": 13.718,
+   "vol": 0.12,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v69/sfx/scribble.wav",
+   "at": 19.152,
+   "vol": 0.1,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v69/sfx/scribble.wav",
+   "at": 24.208,
+   "vol": 0.08,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v69/sfx/rumble.wav",
+   "at": 38.292,
+   "vol": 0.14,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v69/sfx/grind.wav",
+   "at": 45.028,
+   "vol": 0.22,
+   "peak": 0.05
+  },
+  {
+   "file": "public/v69/sfx/grind.wav",
+   "at": 49.764,
+   "vol": 0.16,
+   "peak": 0.05
+  },
+  {
+   "file": "public/v69/sfx/hush.wav",
+   "at": 59.675,
+   "vol": 0.16,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/impact/subdrop-long",
+   "at": 60.998,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/magic/sparkle-rise",
+   "at": 68.056,
+   "vol": 0.12
+  },
+  {
+   "file": "public/v69/sfx/brush.wav",
+   "at": 79.879,
+   "vol": 0.16,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/magic/sparkle",
+   "at": 83.314,
+   "vol": 0.14
+  },
+  {
+   "file": "public/v69/sfx/roll.wav",
+   "at": 86.957,
+   "vol": 0.18,
+   "peak": 0.005
+  },
+  {
+   "id": "sfx/impact/soft-thump",
+   "at": 91.958,
+   "vol": 0.12
+  },
+  {
+   "file": "public/v69/sfx/scribble.wav",
+   "at": 100.168,
+   "vol": 0.16,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v69/sfx/scribble.wav",
+   "at": 103.264,
+   "vol": 0.14,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v69/sfx/scribble.wav",
+   "at": 106.635,
+   "vol": 0.12,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v69/sfx/brush.wav",
+   "at": 115.953,
+   "vol": 0.18,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v69/sfx/brush.wav",
+   "at": 118.847,
+   "vol": 0.16,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v69/sfx/reveal.wav",
+   "at": 123.631,
+   "vol": 0.22,
+   "peak": 0.15
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 123.631,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/magic/sparkle",
+   "at": 130.462,
+   "vol": 0.12
+  },
+  {
+   "file": "public/v69/sfx/pop.wav",
+   "at": 153.863,
+   "vol": 0.14,
+   "peak": 0.01
+  },
+  {
+   "id": "sfx/magic/sparkle-rise",
+   "at": 153.963,
+   "vol": 0.12
+  },
+  {
+   "file": "public/v69/sfx/pop.wav",
+   "at": 165.97,
+   "vol": 0.12,
+   "peak": 0.01
+  },
+  {
+   "file": "public/v69/sfx/brush.wav",
+   "at": 169.82,
+   "vol": 0.14,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/magic/sparkle",
+   "at": 175.533,
+   "vol": 0.1
+  }
+ ]
+}

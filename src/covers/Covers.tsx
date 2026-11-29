@@ -74,5 +74,7 @@ export const CoversCompositions: React.FC = () => (
       defaultProps={{ img: "v67/img/22.jpg", ar: 16 / 9, h: 1250, fx: 0.45, fy: -0.3, big: "هاپچه!", top: "هر عطسه = یه کم اژدها…", hook: "من الان نُه تا زدم!", title: "۱۰ تا عطسه 🐉", tint: "rgba(6,24,10,0.82)" }} />
     <Composition id="V68-Cover" component={Cover} durationInFrames={1} fps={30} width={W} height={H}
       defaultProps={{ img: "v68/img/26.jpg", ar: 16 / 9, h: 1250, fx: 0.6, fy: -0.25, top: "قدت = تعدادِ کسایی که دوستت دارن…", hook: "من فقط مامانم رو دارم!", title: "قدِ عشق 📏", tint: "rgba(30,14,4,0.82)" }} />
+    <Composition id="V69-Cover" component={Cover} durationInFrames={1} fps={30} width={W} height={H}
+      defaultProps={{ img: "v69/img/01.jpg", ar: 16 / 9, h: 1250, fx: 0.8, fy: -0.25, top: "هیچ‌کس هیچ‌وقت منو برنداشته…", hook: "ولی همه رو نجات دادم!", title: "مدادشمعیِ سفید 🖍️", tint: "rgba(30,20,4,0.8)" }} />
   </>
 );
