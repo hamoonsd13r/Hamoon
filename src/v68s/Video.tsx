@@ -6,6 +6,8 @@
 import React from "react";
 import { AbsoluteFill, Composition, Html5Audio, Img, Sequence, continueRender, delayRender, staticFile, useCurrentFrame } from "remotion";
 import vo from "./vo.json";
+import EYES from "./eyes.json";
+import { LiveEyes, type Eye } from "../lib-live/LiveEyes";
 
 const FPS = 30;
 type VO = { total: number; segs: { n: number; start: number; end: number; text: string }[]; words: { w: string; s: number; e: number; line: number }[] };
@@ -118,6 +120,7 @@ const Shot: React.FC<{ s: (typeof SHOTS)[number] }> = ({ s }) => {
     <AbsoluteFill style={{ overflow: "hidden", background: "#05060a" }}>
       <div style={{ position: "absolute", left, top, width: vw, height: vh }}>
         <Img src={staticFile(`v68s/img/${s.img}.jpg`)} style={{ position: "absolute", left: 0, top: 0, width: "100%", height: "100%", maxWidth: "none", maxHeight: "none" }} />
+        <LiveEyes src={staticFile(`v68s/img/${s.img}.jpg`)} eyes={(EYES as Record<string, Eye[]>)[s.img]} vw={vw} vh={vh} t={s.at + f / FPS} seed={s.img} />
       </div>
       <AbsoluteFill style={{ background: "rgba(14,20,52,1)", opacity: 0.1, mixBlendMode: "soft-light" }} />
       {s.red && <AbsoluteFill style={{ background: "#ff1a1a", opacity: 0.07 + 0.05 * Math.max(0, Math.sin(t * 6)), mixBlendMode: "overlay" }} />}
