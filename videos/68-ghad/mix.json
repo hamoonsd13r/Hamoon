@@ -1,0 +1,192 @@
+{
+ "length": 170.78,
+ "voice": "public/v68/vo.wav",
+ "music": [
+  {
+   "file": "public/audio/music/chiptune/sunny-afternoon.mp3",
+   "at": 0,
+   "from": 0,
+   "to": 32.149,
+   "fadeIn": 0.3,
+   "fadeOut": 1,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/ambient/quiet-village-4.mp3",
+   "at": 31.149,
+   "from": 0,
+   "to": 25.276,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "gain": 0.07
+  },
+  {
+   "file": "public/audio/music/dark/game-over-3.mp3",
+   "at": 55.425,
+   "from": 0,
+   "to": 95.629,
+   "fadeIn": 1,
+   "fadeOut": 1,
+   "gain": 0.06
+  },
+  {
+   "file": "public/audio/music/sad/mixed-signals.mp3",
+   "at": 150.054,
+   "from": 0,
+   "to": 20.726,
+   "fadeIn": 1.2,
+   "fadeOut": 2.2,
+   "gain": 0.08
+  }
+ ],
+ "beds": [],
+ "sfx": [
+  {
+   "file": "public/v68/sfx/grow.wav",
+   "at": 7.747,
+   "vol": 0.1,
+   "peak": 0.01
+  },
+  {
+   "file": "public/v68/sfx/shrink.wav",
+   "at": 9.691,
+   "vol": 0.1,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v68/sfx/pop.wav",
+   "at": 13.108,
+   "vol": 0.2,
+   "peak": 0.01
+  },
+  {
+   "file": "public/v68/sfx/applause.wav",
+   "at": 14.18,
+   "vol": 0.08,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v68/sfx/pop.wav",
+   "at": 19.78,
+   "vol": 0.18,
+   "peak": 0.01
+  },
+  {
+   "file": "public/v68/sfx/pop.wav",
+   "at": 19.93,
+   "vol": 0.14,
+   "peak": 0.01
+  },
+  {
+   "file": "public/v68/sfx/shrink.wav",
+   "at": 27.495,
+   "vol": 0.16,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v68/sfx/applause.wav",
+   "at": 53.28,
+   "vol": 0.08,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v68/sfx/flick.wav",
+   "at": 59.031,
+   "vol": 0.2,
+   "peak": 0.05
+  },
+  {
+   "file": "public/v68/sfx/tear.wav",
+   "at": 69.132,
+   "vol": 0.16,
+   "peak": 0.01
+  },
+  {
+   "file": "public/v68/sfx/applause.wav",
+   "at": 76.533,
+   "vol": 0.14,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v68/sfx/stomp.wav",
+   "at": 80.026,
+   "vol": 0.12,
+   "peak": 0.1
+  },
+  {
+   "file": "public/v68/sfx/smack.wav",
+   "at": 94.71,
+   "vol": 0.24,
+   "peak": 0.01
+  },
+  {
+   "id": "sfx/impact/soft-thump",
+   "at": 95.736,
+   "vol": 0.16
+  },
+  {
+   "file": "public/v68/sfx/applause.wav",
+   "at": 97.4,
+   "vol": 0.2,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v68/sfx/zoom.wav",
+   "at": 101.9,
+   "vol": 0.14,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v68/sfx/zoom.wav",
+   "at": 115.073,
+   "vol": 0.14,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/whoosh/fast-bright",
+   "at": 109.367,
+   "vol": 0.16
+  },
+  {
+   "file": "public/v68/sfx/grow.wav",
+   "at": 120.049,
+   "vol": 0.22,
+   "peak": 0.01
+  },
+  {
+   "file": "public/v68/sfx/grow.wav",
+   "at": 129.631,
+   "vol": 0.24,
+   "peak": 0.01
+  },
+  {
+   "file": "public/v68/sfx/shrink.wav",
+   "at": 140.827,
+   "vol": 0.18,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v68/sfx/stomp.wav",
+   "at": 148.339,
+   "vol": 0.3,
+   "peak": 0.1
+  },
+  {
+   "file": "public/v68/sfx/rumble.wav",
+   "at": 148.389,
+   "vol": 0.16,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v68/sfx/grow.wav",
+   "at": 167.301,
+   "vol": 0.18,
+   "peak": 0.01
+  },
+  {
+   "id": "sfx/magic/sparkle",
+   "at": 168.002,
+   "vol": 0.1
+  }
+ ]
+}
