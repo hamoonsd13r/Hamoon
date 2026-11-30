@@ -1,0 +1,42 @@
+You are my storyboard artist. Create 14 still images (numbered 00 to 13) for one animated short, in this exact order, one image per scene. This is part 1 of 2. I am uploading a photo of the real store; use it as the reference for THE STORE.
+
+GLOBAL RULES (apply to every image):
+- Style: 2D STICKMAN cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- MEMORY scenes (01 to 06): warm golden sepia light with soft glowing edges, like a dream. PRESENT scenes: normal colors; the house is cold and grey-blue in 07 to 11, and warm again from 13 on.
+- THE OLD SOFA: a three-seat sofa in faded mustard-yellow fabric with wooden armrests, worn and torn in places by now; it has a very subtle gentle face only when it speaks (two button eyes and a soft smile on the backrest).
+- Frame: horizontal 16:9, cinematic. Freeze the most expressive moment of each scene.
+- Keep the same characters identical in every image.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words, no signs with writing, no watermark. Store signs must be blank shapes with no letters.
+
+CHARACTERS:
+- KIAN: 12-year-old boy, curly black hair, yellow hoodie, dark blue jeans, white sneakers (as a toddler in memory 03).
+- MOM: brown hair in a low ponytail, light blue sweater (young in the memories).
+- DAD: short black hair, short beard, grey shirt, glasses (young in the memories).
+- SARA: Kian older sister, 16, long black hair, purple hoodie, big white headphones.
+- THE SHOPKEEPER: a kind old man, white mustache, grey vest over a white shirt, reading glasses (younger with dark hair in the memory of scene 22).
+
+THE STORE (use the uploaded photo of the real store as the reference, and draw it as a cartoon of exactly that building):
+- A large modern five-story corner building with a rounded, curved front, covered in light grey and white square panels, with long horizontal ribbon windows on the upper floors.
+- In the middle of the facade, a big logo sign: a teal outline drawing of a sofa with a small yellow accent (draw only the shape, no letters).
+- The two lower floors are wide glass shop windows full of warm glowing lamps, sofas and armchairs.
+- On the sidewalk in front: classic black street lamps with white globes, and a patterned paved sidewalk.
+- Inside: a bright, elegant showroom full of sofas, armchairs, lamps and side tables.
+
+SCENES:
+00. Character reference sheet on a plain light grey background, full body, front view: KIAN, MOM, DAD, SARA, THE SHOPKEEPER, and THE OLD SOFA.
+01. KIAN placing his hand on the old worn sofa, and golden memory light swirling out of the fabric around him.
+02. Memory: a young MOM and DAD in an empty new apartment with moving boxes, sitting together on the brand-new mustard sofa, the only furniture, laughing.
+03. Memory: toddler KIAN taking his first wobbly steps away from the sofa armrest, falling on his bottom, MOM, DAD and little SARA laughing and clapping.
+04. Memory: DAD asleep on the sofa in his work clothes, tie loose, glasses crooked, a blanket over him, little KIAN putting the blanket on him.
+05. Memory: the whole family squeezed together under one blanket on the sofa, watching a glowing TV at night, popcorn bowl, laughing.
+06. KIAN slowly lifting his hand from the sofa, the golden memory light fading, a little tear in his eye.
+07. The present: a cold, quiet grey-blue apartment, the worn and torn sofa alone in the middle of the living room, empty.
+08. A split view of the house: DAD alone at a desk in his room with a laptop, MOM alone in the kitchen, SARA on her bed with big headphones, KIAN on the floor looking at his phone. Everyone apart.
+09. Close-up of the old sofa: torn fabric, a spring poking out, faded color, dust in the light from the window. Lonely.
+10. Evening: DAD pointing at the old sofa, saying something matter-of-fact; MOM and SARA looking away; KIAN looking at the sofa, sad.
+11. Night: the dark living room lit by moonlight, KIAN in pajamas standing in the doorway, and the old sofa softly glowing with a very gentle face, whispering.
+12. KIAN placing a big old photo album on the sofa and sitting down alone, warm lamp light.
+13. MOM coming from the kitchen and sitting next to KIAN, looking at the album with a soft smile.
+
+Deliver these 14 images in this exact order, 00 to 13, each 16:9, no text.
