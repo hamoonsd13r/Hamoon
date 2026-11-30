@@ -11,14 +11,14 @@ if (typeof document !== "undefined") {
 }
 
 const W = 1080, H = 1920;
-type P = { img: string; ar: number; h: number; fx: number; fy: number; top: string; hook: string; title: string; big?: string; tint: string };
+type P = { img: string; ar: number; h: number; fx: number; fy: number; top: string; hook: string; title: string; big?: string; tint: string; label?: [number, number, number, number, string] };
 
 const T: React.FC<{ size: number; color?: string; stroke?: number; children: React.ReactNode; style?: React.CSSProperties }> = ({ size, color = "#fff", stroke = 14, children, style }) => (
   <div style={{ fontFamily: "CovBlack", fontSize: size, lineHeight: 1.15, color, direction: "rtl", textAlign: "center", WebkitTextStroke: `${stroke}px #000`, paintOrder: "stroke fill",
     textShadow: "0 8px 22px rgba(0,0,0,0.7)", ...style }}>{children}</div>
 );
 
-const Cover: React.FC<P> = ({ img, ar, h, fx, fy, top, hook, title, big, tint }) => {
+const Cover: React.FC<P> = ({ img, ar, h, fx, fy, top, hook, title, big, tint, label }) => {
   const w = h * ar;
   const left = Math.min(0, Math.max(W - w, W / 2 - fx * w));
   const topPx = (H - h) / 2 + (0.5 - fy) * h * 0.3;
@@ -28,6 +28,8 @@ const Cover: React.FC<P> = ({ img, ar, h, fx, fy, top, hook, title, big, tint })
       <Img src={staticFile(img)} style={{ position: "absolute", left: -W * 0.6, top: -60, width: W * 2.2, height: H + 120, objectFit: "cover", filter: "blur(38px) brightness(0.45) saturate(1.1)", maxWidth: "none" }} />
       <Img src={staticFile(img)} style={{ position: "absolute", left, top: topPx, width: w, height: h, maxWidth: "none",
         WebkitMaskImage: "linear-gradient(180deg, transparent 0%, #000 12%, #000 86%, transparent 100%)", maskImage: "linear-gradient(180deg, transparent 0%, #000 12%, #000 86%, transparent 100%)" }} />
+      {label && <div style={{ position: "absolute", left: left + label[0] * w, top: topPx + label[1] * h, width: label[2] * w, height: label[3] * h, display: "flex", alignItems: "center",
+        justifyContent: "center", fontFamily: "CovBlack", fontSize: label[3] * h * 0.62, color: "#6a4708", direction: "rtl", textShadow: "0 0 6px rgba(255,220,120,0.9)" }}>{label[4]}</div>}
       <AbsoluteFill style={{ background: `radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 45%, ${tint} 100%)` }} />
       <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0.75) 0%, rgba(0,0,0,0) 30%, rgba(0,0,0,0) 62%, rgba(0,0,0,0.8) 92%)" }} />
       {big && <div style={{ position: "absolute", left: 0, width: W, top: 300, display: "flex", justifyContent: "center" }}><T size={300} color="#FF3B30" stroke={22}>{big}</T></div>}
@@ -77,6 +79,6 @@ export const CoversCompositions: React.FC = () => (
     <Composition id="V69-Cover" component={Cover} durationInFrames={1} fps={30} width={W} height={H}
       defaultProps={{ img: "v69/img/01.jpg", ar: 16 / 9, h: 1250, fx: 0.8, fy: -0.25, top: "هیچ‌کس هیچ‌وقت منو برنداشته…", hook: "ولی همه رو نجات دادم!", title: "مدادشمعیِ سفید 🖍️", tint: "rgba(30,20,4,0.8)" }} />
     <Composition id="V70-Cover" component={Cover} durationInFrames={1} fps={30} width={W} height={H}
-      defaultProps={{ img: "v70/img/14.jpg", ar: 16 / 9, h: 1250, fx: 0.62, fy: -0.25, top: "بالای سرِ هر کسی یه کلمه بود…", hook: "مالِ اون: «سلام»", title: "یه کلمه 🏷", tint: "rgba(10,14,30,0.8)" }} />
+      defaultProps={{ img: "v70/img/14.jpg", ar: 16 / 9, h: 1250, fx: 0.62, fy: -0.25, label: [0.5969, 0.0639, 0.2276, 0.0972, "سلام"], top: "بالای سرِ هر کسی یه کلمه بود…", hook: "مالِ اون: «سلام»", title: "یه کلمه 🏷", tint: "rgba(10,14,30,0.8)" }} />
   </>
 );
