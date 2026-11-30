@@ -1,0 +1,54 @@
+You are my animation director. Create 17 short video clips (numbered 01 to 17) for one animated short, in this exact order, one clip per scene.
+
+GLOBAL RULES (apply to every clip):
+- Style: 2D STICKMAN cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- THE WORDS: above the head of every person NAVID looks at floats a small softly glowing EMPTY label (a rounded white-gold glowing tag with NOTHING written on it). Keep the label EMPTY and leave clear space around it. I will write the words myself.
+- Each clip: 8 seconds, horizontal 16:9, smooth cartoon animation, one simple action, gentle camera move.
+- NO dialogue, NO voices, NO music: quiet ambient sound only (the narration is added later).
+- Keep the same characters identical in every clip.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words on the labels, no signs with writing, no bus-stop timetable text, no watermark.
+
+CHARACTERS:
+- NAVID: a stickman with messy brown hair, green hoodie, blue jeans. As a kid (scenes 01-03) he is small; as a young man (scenes 04-17) he is taller.
+- THE BRIDGE MAN: a stickman in a yellow construction vest and helmet.
+- THE LITTLE GIRL: a tiny stickman girl with a red bow.
+- THE OLD WOMAN: a stickman grandmother with grey hair in a bun, round glasses, a long purple coat, a small handbag.
+
+SCENES:
+01. A busy sunny street seen through little NAVID's eyes: every passer-by has an empty glowing label floating above their head; little NAVID stares up in wonder.
+    Motion: Little NAVID walks slowly through the crowd, turning his head from one glowing label to the next.
+02. Close-up of four different passers-by in a row (a cyclist, a woman at a window, a man with a coffee cup, an office worker), each with an empty glowing label above the head; little NAVID scratching his head, confused.
+    Motion: The camera pans past the four passers-by and their glowing labels; NAVID scratches his head.
+03. Little NAVID at a desk at home surrounded by notebooks full of scribbles and doodles of labels, frustrated, years passing (a calendar shape with torn pages, no numbers).
+    Motion: Little NAVID flips through notebooks, crumples a page, slumps; the torn calendar pages fly away.
+04. Afternoon on a riverside path: young NAVID passing THE BRIDGE MAN, who has an empty glowing label above his head; an old wooden bridge in the background.
+    Motion: Young NAVID walks along the path and glances up at THE BRIDGE MAN's glowing label as they pass.
+05. The old bridge cracking and collapsing; THE BRIDGE MAN grabbing THE LITTLE GIRL and pulling her back from the edge just in time, planks falling into the river. Dramatic.
+    Motion: The bridge cracks and sags; THE BRIDGE MAN dashes and pulls THE LITTLE GIRL back as planks fall.
+06. Young NAVID watching from the path, jaw dropped, eyes wide, a glow of realization around him.
+    Motion: Slow push-in on young NAVID's shocked face as a warm glow of realization surrounds him.
+07. Young NAVID at a café table writing in a notebook and studying people walking by, each with an empty glowing label, his eyes narrowed, obsessed.
+    Motion: Young NAVID scribbles in his notebook, looks up at each passer-by, then scribbles again.
+08. A montage of young NAVID watching different people over the seasons (spring, summer, autumn, winter in four panels), always with an empty glowing label above each person.
+    Motion: The four seasons change one after another while NAVID keeps watching people.
+09. A quiet bus stop on a grey morning: THE OLD WOMAN sitting alone on the bench, an empty glowing label above her head; young NAVID noticing her from across the street.
+    Motion: Grey morning, cars pass; THE OLD WOMAN sits still on the bench; NAVID stops across the street and notices her.
+10. Close-up of THE OLD WOMAN's face, gentle and lonely, the empty glowing label above her head; soft focus background.
+    Motion: Very slow push-in on THE OLD WOMAN's lonely face; her label softly pulses.
+11. Several days at the same bus stop (rain, wind, falling leaves): THE OLD WOMAN always alone on the bench, people hurrying past without looking at her.
+    Motion: Rain, then wind, then falling leaves; THE OLD WOMAN never moves; people hurry past.
+12. A bright morning: young NAVID walking across the street toward the bus stop, hands in his pockets, a little nervous.
+    Motion: Young NAVID takes a breath and walks across the street toward the bus stop.
+13. Young NAVID standing in front of THE OLD WOMAN, giving a small friendly wave, smiling.
+    Motion: Young NAVID stops in front of THE OLD WOMAN and gives a small friendly wave.
+14. THE OLD WOMAN looking up, her face lighting up, smiling through tears, her hand on her heart.
+    Motion: THE OLD WOMAN looks up, her face lights up, a tear rolls down as she smiles, hand on her heart.
+15. Young NAVID and THE OLD WOMAN sitting together on the bench, talking and laughing, warm sunlight, the empty glowing label above her glowing brighter.
+    Motion: They sit together laughing; sunlight grows warmer; her label glows brighter.
+16. Young NAVID walking down a busy street, now looking at everyone with a soft understanding smile, the empty glowing labels around him gently glowing.
+    Motion: Young NAVID walks down the busy street smiling gently at everyone; the labels around him glow.
+17. A wide warm sunset shot of the city: many people greeting each other, waving, small hearts of light floating up. Warm ending.
+    Motion: Slow crane-up over the sunset city; people wave and greet each other; small hearts of light float up.
+
+Deliver these 17 clips in this exact order, 01 to 17, each 8 seconds, 16:9, no text, no voices.

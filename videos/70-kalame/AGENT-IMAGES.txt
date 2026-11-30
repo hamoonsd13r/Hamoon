@@ -1,0 +1,37 @@
+You are my storyboard artist. Create 18 still images (numbered 00 to 17) for one animated short, in this exact order, one image per scene.
+
+GLOBAL RULES (apply to every image):
+- Style: 2D STICKMAN cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- THE WORDS: above the head of every person NAVID looks at floats a small softly glowing EMPTY label (a rounded white-gold glowing tag with NOTHING written on it). Keep the label EMPTY and leave clear space around it. I will write the words myself.
+- Frame: horizontal 16:9, cinematic. Freeze the most expressive moment of each scene.
+- Keep the same characters identical in every image.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words on the labels, no signs with writing, no bus-stop timetable text, no watermark.
+
+CHARACTERS:
+- NAVID: a stickman with messy brown hair, green hoodie, blue jeans. As a kid (scenes 01-03) he is small; as a young man (scenes 04-17) he is taller.
+- THE BRIDGE MAN: a stickman in a yellow construction vest and helmet.
+- THE LITTLE GIRL: a tiny stickman girl with a red bow.
+- THE OLD WOMAN: a stickman grandmother with grey hair in a bun, round glasses, a long purple coat, a small handbag.
+
+SCENES:
+00. Character reference sheet on a plain light grey background, full body, front view, evenly spaced: NAVID as a kid, NAVID as a young man, THE BRIDGE MAN, THE LITTLE GIRL, THE OLD WOMAN, each with an empty glowing label above the head.
+01. A busy sunny street seen through little NAVID's eyes: every passer-by has an empty glowing label floating above their head; little NAVID stares up in wonder.
+02. Close-up of four different passers-by in a row (a cyclist, a woman at a window, a man with a coffee cup, an office worker), each with an empty glowing label above the head; little NAVID scratching his head, confused.
+03. Little NAVID at a desk at home surrounded by notebooks full of scribbles and doodles of labels, frustrated, years passing (a calendar shape with torn pages, no numbers).
+04. Afternoon on a riverside path: young NAVID passing THE BRIDGE MAN, who has an empty glowing label above his head; an old wooden bridge in the background.
+05. The old bridge cracking and collapsing; THE BRIDGE MAN grabbing THE LITTLE GIRL and pulling her back from the edge just in time, planks falling into the river. Dramatic.
+06. Young NAVID watching from the path, jaw dropped, eyes wide, a glow of realization around him.
+07. Young NAVID at a café table writing in a notebook and studying people walking by, each with an empty glowing label, his eyes narrowed, obsessed.
+08. A montage of young NAVID watching different people over the seasons (spring, summer, autumn, winter in four panels), always with an empty glowing label above each person.
+09. A quiet bus stop on a grey morning: THE OLD WOMAN sitting alone on the bench, an empty glowing label above her head; young NAVID noticing her from across the street.
+10. Close-up of THE OLD WOMAN's face, gentle and lonely, the empty glowing label above her head; soft focus background.
+11. Several days at the same bus stop (rain, wind, falling leaves): THE OLD WOMAN always alone on the bench, people hurrying past without looking at her.
+12. A bright morning: young NAVID walking across the street toward the bus stop, hands in his pockets, a little nervous.
+13. Young NAVID standing in front of THE OLD WOMAN, giving a small friendly wave, smiling.
+14. THE OLD WOMAN looking up, her face lighting up, smiling through tears, her hand on her heart.
+15. Young NAVID and THE OLD WOMAN sitting together on the bench, talking and laughing, warm sunlight, the empty glowing label above her glowing brighter.
+16. Young NAVID walking down a busy street, now looking at everyone with a soft understanding smile, the empty glowing labels around him gently glowing.
+17. A wide warm sunset shot of the city: many people greeting each other, waving, small hearts of light floating up. Warm ending.
+
+Deliver these 18 images in this exact order, 00 to 17, each 16:9, no text.
