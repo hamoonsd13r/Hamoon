@@ -1,0 +1,53 @@
+You are my animation director. Create 15 short video clips (numbered 01 to 15) for one animated short, in this exact order, one clip per scene. This is part 1 of 2.
+
+GLOBAL RULES (apply to every clip):
+- Style: 2D STICKMAN cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- CRAYONS are living characters: a crayon body (colored paper wrapper, a pointed wax tip on top), big round black eyes with tiny white highlights and a simple mouth on the wrapper, thin black stick arms and legs, black mitten-like gloved hands. Short crayons are stubby and worn down; the tip shows their wax color.
+- Each clip: 8 seconds, horizontal 16:9, smooth cartoon animation, one simple action, gentle camera move.
+- NO dialogue, NO voices, NO music: quiet ambient sound only (the narration is added later).
+- Keep the same characters identical in every clip.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words, no labels on crayon wrappers, no writing on the chalkboard or the box, no watermark.
+
+CHARACTERS:
+- WHITE (narrator): a tall, brand-new white crayon with a perfect sharp white point and a clean white wrapper with a thin silver stripe, shy and lonely.
+- RED: a very short, worn-down red crayon stub, tough and brave.
+- ORANGE and PINK: best friends, medium length, always together.
+- GREEN and BROWN: short, worn crayons. BLUE and YELLOW: medium length.
+- THE SHARPENER: a big old metal crank pencil sharpener bolted to the wall by the door, with two glowing red eyes and a round mouth full of sharp metal blades, a little bin under it full of crayon dust. Menacing.
+- MINA: a stickman girl about 8, black hair in two pigtails, purple sweater, sits in the front row.
+- THE TEACHER: a stickman woman with a brown bun, round glasses, green cardigan.
+
+SCENES:
+01. A big open box of sixty colorful crayon characters on a classroom shelf, all lively, and WHITE standing alone at the edge, untouched and lonely.
+    Motion: The crayons in the box chatter and wave happily; WHITE stands alone at the edge, looks at them, then looks down sadly.
+02. A cozy classroom seen from the shelf: desks, a chalkboard, colorful paper on the walls, the crayon box on the shelf in the foreground.
+    Motion: Slow push-in from the shelf toward the sunny classroom; dust floats in the light.
+03. RED, a tiny worn-down stub, flexing proudly, tired but tough, next to fresh tall crayons.
+    Motion: RED flexes proudly, wobbles a little, wipes sweat; the tall crayons beside it raise their eyebrows.
+04. BLUE coloring a big sky and YELLOW coloring a big sun on a child's drawing, both happy and busy.
+    Motion: BLUE scribbles a big sky and YELLOW spins around coloring a sun, both humming happily.
+05. ORANGE and PINK, best friends arm in arm, next to a drawing with the same flower colored hundreds of times. Funny.
+    Motion: ORANGE and PINK hug and proudly gesture at the wall of identical flowers; they color one more.
+06. A child's hand drawing with WHITE on white paper: nothing shows up; WHITE looks embarrassed. Funny and sad.
+    Motion: A child's hand drags WHITE across white paper; nothing appears; WHITE blushes and sweats.
+07. Close-up of WHITE: a perfect sharp point, a perfectly clean wrapper, sitting alone in the corner of the box, a single tear.
+    Motion: Slow push-in on WHITE alone in the corner of the box; a single tear rolls down.
+08. The classroom at a dark angle: THE SHARPENER on the wall by the door, glowing red eyes, menacing, all the crayons on the shelf staring at it.
+    Motion: The camera creeps toward THE SHARPENER on the wall; its red eyes flicker on; the crayons on the shelf shiver.
+09. A small worn crayon being tossed toward the bin under THE SHARPENER, which grinds it into colorful dust. Dramatic.
+    Motion: A worn crayon flies into THE SHARPENER, which grinds it into colorful dust falling into the bin.
+10. All the crayons in the box huddled together, trembling and terrified, looking at THE SHARPENER.
+    Motion: The crayons huddle tighter and tremble as THE SHARPENER's shadow grows over them.
+11. THE TEACHER standing at the blank chalkboard, raising one finger, making an announcement; the crayon box on the shelf listening in shock.
+    Motion: THE TEACHER raises one finger and speaks; the crayon box on the shelf jumps in shock.
+12. RED, GREEN and BROWN standing next to a giant child's thumb for measurement, all three shorter than the thumb, scared.
+    Motion: A giant thumb lowers beside RED, GREEN and BROWN; they shrink back, shorter than the thumb, gulping.
+13. ORANGE and PINK looking at each other in worry, other short crayons crying.
+    Motion: ORANGE and PINK look at each other in panic; the short crayons around them start crying.
+14. WHITE standing up tall in the box with a determined face, a lightbulb-shaped glow above its point, the others turning to look.
+    Motion: WHITE stands up tall; a glowing lightbulb pops on above its point; all the crayons turn to look.
+15. A spring art lesson flashback: a child's hand painting blue watercolor over white paper, and a hidden white drawing of a flower appearing like magic.
+    Motion: A brush paints blue watercolor across white paper and a hidden white flower appears like magic.
+
+Deliver these 15 clips in this exact order, 01 to 15, each 8 seconds, 16:9, no text, no voices.
