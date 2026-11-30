@@ -1,0 +1,135 @@
+{
+ "length": 124.6,
+ "voice": "public/v71/vo.wav",
+ "music": [
+  {
+   "file": "public/audio/music/sad/mixed-signals.mp3",
+   "at": 0,
+   "from": 0,
+   "to": 32.678,
+   "fadeIn": 0.6,
+   "fadeOut": 1.2,
+   "gain": 0.07
+  },
+  {
+   "file": "public/audio/music/ambient/quiet-village-4.mp3",
+   "at": 31.478,
+   "from": 0,
+   "to": 28.922,
+   "fadeIn": 1.2,
+   "fadeOut": 1.2,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/sad/mixed-signals.mp3",
+   "at": 59.4,
+   "from": 30,
+   "to": 95.2,
+   "fadeIn": 1.5,
+   "fadeOut": 2.5,
+   "gain": 0.08
+  }
+ ],
+ "beds": [],
+ "sfx": [
+  {
+   "file": "public/v71/sfx/memory.wav",
+   "at": 8.9,
+   "vol": 0.16,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/magic/sparkle-rise",
+   "at": 9.3,
+   "vol": 0.1
+  },
+  {
+   "file": "public/v71/sfx/memory.wav",
+   "at": 12.79,
+   "vol": 0.1,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v71/sfx/memory.wav",
+   "at": 22.1,
+   "vol": 0.08,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v71/sfx/memory.wav",
+   "at": 31.278,
+   "vol": 0.12,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/impact/subdrop-long",
+   "at": 31.878,
+   "vol": 0.08
+  },
+  {
+   "file": "public/v71/sfx/shield.wav",
+   "at": 53.6,
+   "vol": 0.14,
+   "peak": 0.15
+  },
+  {
+   "file": "public/v71/sfx/shield.wav",
+   "at": 56.4,
+   "vol": 0.12,
+   "peak": 0.15
+  },
+  {
+   "file": "public/v71/sfx/pages.wav",
+   "at": 60.6,
+   "vol": 0.14,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v71/sfx/pages.wav",
+   "at": 70.818,
+   "vol": 0.12,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v71/sfx/golden.wav",
+   "at": 74.974,
+   "vol": 0.14,
+   "peak": 0.01
+  },
+  {
+   "file": "public/v71/sfx/steps.wav",
+   "at": 86.609,
+   "vol": 0.12,
+   "peak": 0.01
+  },
+  {
+   "file": "public/v71/sfx/doorbell.wav",
+   "at": 90.789,
+   "vol": 0.12,
+   "peak": 0.005
+  },
+  {
+   "file": "public/v71/sfx/memory.wav",
+   "at": 96.2,
+   "vol": 0.12,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v71/sfx/shield.wav",
+   "at": 103.6,
+   "vol": 0.14,
+   "peak": 0.15
+  },
+  {
+   "file": "public/v71/sfx/golden.wav",
+   "at": 113.786,
+   "vol": 0.22,
+   "peak": 0.01
+  },
+  {
+   "id": "sfx/magic/sparkle",
+   "at": 117.7,
+   "vol": 0.1
+  }
+ ]
+}
