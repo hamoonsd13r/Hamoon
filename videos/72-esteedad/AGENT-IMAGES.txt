@@ -1,0 +1,38 @@
+You are my storyboard artist. Create 18 still images (numbered 00 to 17) for one animated short, in this exact order, one image per scene.
+
+GLOBAL RULES (apply to every image):
+- Style: 2D STICKMAN cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- THE POWER: when ILIA touches someone, a thin stream of glowing light (the color of that skill) flows from the other person into ILIA. In later scenes the other person looks a little dimmer and grey after the touch.
+- Frame: horizontal 16:9, cinematic. Freeze the most expressive moment of each scene.
+- Keep the same characters identical in every image.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words, no posters with writing, no scoreboards with numbers, no watermark. Posters and signs are blank shapes.
+
+CHARACTERS:
+- ILIA: messy black hair, red jacket over a white t-shirt, blue jeans. A small boy in scenes 01-07, a confident young man from scene 08 on.
+- THE ATHLETE: tall stickman in a blue sports jersey with a basketball.
+- THE CHEF: stickman with a tall white chef hat and white jacket.
+- THE MUSICIAN: stickman with a beret and a violin.
+- THE CHESS MASTER: an older stickman with grey hair and a neat grey beard, round glasses, a dark green sweater vest.
+
+SCENES:
+00. Character reference sheet on a plain light grey background, full body, front view: ILIA as a kid, ILIA as a young man, THE ATHLETE, THE CHEF, THE MUSICIAN, THE CHESS MASTER.
+01. Little ILIA touching the hand of THE ATHLETE in a park; a stream of blue glowing light flowing from the athlete into ILIA.
+02. Little ILIA dunking a basketball like a pro on a playground, other kids staring with dropped jaws. Funny.
+03. Little ILIA shaking hands with THE CHEF; an orange glowing stream flows into ILIA; then ILIA flipping pancakes perfectly in a kitchen.
+04. Little ILIA touching THE MUSICIAN's shoulder; a purple glowing stream; ILIA playing the violin beautifully, people clapping.
+05. Little ILIA grinning proudly, glowing streams of many colors swirling around him like a superhero.
+06. ILIA as a teenager shaking hands with a line of skilled people (a mechanic, a painter, a pianist), colorful light streams flowing into him one after another.
+07. Young ILIA in a workshop fixing a car engine, a piano and a broken clock all at once, surrounded by tools, super confident.
+08. Young ILIA on a big stage under spotlights, a crowd cheering, cameras flashing, he is famous.
+09. Young ILIA at home looking at a blank poster on a wall showing a giant chess knight shape and a big golden trophy (no text), eyes shining.
+10. Young ILIA at a sign-up desk, quickly signing a form with a big confident smile.
+11. A grand tournament hall with a big chessboard on a table under a spotlight, THE CHESS MASTER already seated, calm, audience in rows behind.
+12. Close-up of ILIA shaking hands with THE CHESS MASTER over the chessboard, a pale golden glowing stream flowing from the master into ILIA.
+13. Close-up of ILIA's confident face, chess moves glowing in his eyes like constellations.
+14. THE CHESS MASTER standing up from his chair before the first move, holding up one hand, the audience gasping.
+15. The silent hall, everyone frozen; ILIA sitting alone at the board, confused.
+16. Close-up of THE CHESS MASTER, grey and dim, tears running down his face, staring at the chessboard as if he does not understand it anymore.
+17. A dark dramatic shot: ILIA looking at his own glowing hands in horror, faded grey silhouettes of the chef and the musician behind him, sad, their instruments and tools lying on the floor.
+
+Deliver these 18 images in this exact order, 00 to 17, each 16:9, no text.
