@@ -1,0 +1,132 @@
+{
+ "length": 91.55,
+ "voice": "public/v72/vo.wav",
+ "music": [
+  {
+   "file": "public/audio/music/chiptune/sunny-afternoon.mp3",
+   "at": 0,
+   "from": 0,
+   "to": 27.36,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/upbeat/happy-dance.mp3",
+   "at": 26.56,
+   "from": 0,
+   "to": 13.974,
+   "fadeIn": 0.5,
+   "fadeOut": 0.8,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/ambient/quiet-village-4.mp3",
+   "at": 39.734,
+   "from": 0,
+   "to": 19.551,
+   "fadeIn": 0.8,
+   "fadeOut": 0.8,
+   "gain": 0.06
+  },
+  {
+   "file": "public/audio/music/dark/game-over-3.mp3",
+   "at": 58.485,
+   "from": 0,
+   "to": 33.065,
+   "fadeIn": 1,
+   "fadeOut": 2.2,
+   "gain": 0.06
+  }
+ ],
+ "beds": [],
+ "sfx": [
+  {
+   "file": "public/v72/sfx/absorb.wav",
+   "at": 4.537,
+   "vol": 0.14,
+   "peak": 0.15
+  },
+  {
+   "file": "public/v72/sfx/absorb.wav",
+   "at": 6.545,
+   "vol": 0.14,
+   "peak": 0.15
+  },
+  {
+   "file": "public/v72/sfx/absorb.wav",
+   "at": 11.036,
+   "vol": 0.14,
+   "peak": 0.15
+  },
+  {
+   "file": "public/v72/sfx/absorb.wav",
+   "at": 14.602,
+   "vol": 0.14,
+   "peak": 0.15
+  },
+  {
+   "id": "sfx/magic/sparkle-rise",
+   "at": 17.029,
+   "vol": 0.12
+  },
+  {
+   "file": "public/v72/sfx/absorb.wav",
+   "at": 24.342,
+   "vol": 0.14,
+   "peak": 0.15
+  },
+  {
+   "file": "public/v72/sfx/applause.wav",
+   "at": 38.288,
+   "vol": 0.16,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v72/sfx/quill.wav",
+   "at": 47.148,
+   "vol": 0.12,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v72/sfx/absorb.wav",
+   "at": 53.402,
+   "vol": 0.16,
+   "peak": 0.15
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 54.392,
+   "vol": 0.08
+  },
+  {
+   "file": "public/v72/sfx/chess.wav",
+   "at": 60.285,
+   "vol": 0.12,
+   "peak": 0.01
+  },
+  {
+   "file": "public/v72/sfx/shrink.wav",
+   "at": 62.776,
+   "vol": 0.1,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/impact/subdrop-long",
+   "at": 64.53,
+   "vol": 0.12
+  },
+  {
+   "file": "public/v72/sfx/drone.wav",
+   "at": 75.965,
+   "vol": 0.18,
+   "peak": 0.5
+  },
+  {
+   "file": "public/v72/sfx/drone.wav",
+   "at": 87.466,
+   "vol": 0.2,
+   "peak": 0.5
+  }
+ ]
+}
