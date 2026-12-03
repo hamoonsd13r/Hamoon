@@ -1,0 +1,39 @@
+You are my storyboard artist. Create 18 still images (numbered 00 to 17) for one animated short, in this exact order, one image per scene. This is PART 1 of 2.
+
+GLOBAL RULES (apply to every image):
+- Style: 2D STICKMAN cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, cozy winter colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- Frame: horizontal 16:9, cinematic. Freeze the most expressive moment of each scene.
+- Keep the same characters, the same house and the same doormat identical in every image.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words, no "WELCOME" on the doormat, no house numbers, no street signs with writing, no watermark.
+
+CHARACTERS:
+- THE KEY (the narrator): a small shiny golden house key, the round head of the key has a cute cartoon face (big round black eyes with white highlights, small mouth). Very expressive.
+- THE DOORMAT: a brown woven coir doormat in front of the door. It has a simple friendly cartoon face (two dot eyes and a smile) and NO letters at all. Its underside is black rubber covered with small round bumps.
+- PILL BUGS: three tiny cute grey pill bugs living in the dirt under the mat, next to an old faded pink gum wrapper.
+- ARIAN: a 10-year-old stickman boy, messy black hair, dark navy hoodie, blue jeans, white sneakers, school backpack.
+- MOM: stickman woman with red hair in a bun and a pink winter sweater.
+- THE THIEF: tall thin stickman in a long grey coat and a grey beanie, shifty eyes, carries a cardboard box.
+- THE HOUSE: a small blue suburban house with a red front door, three wooden front steps, the doormat on the top step, a snowy street of similar houses.
+
+SCENES:
+00. Low-angle close-up at the front door: THE KEY lying in the dirt under a slightly lifted corner of THE DOORMAT, a thin sunbeam on it, the red door behind. The key looks patient and hopeful.
+01. Wide shot of THE HOUSE's front porch on an ordinary day: red door, three steps, THE DOORMAT on the top step. Calm, nobody around.
+02. The secret world under the mat: THE KEY lying on the dirt with three cute PILL BUGS and the old pink gum wrapper, the dark woven underside of the mat above them like a ceiling. Cozy and funny.
+03. THE DOORMAT smiling widely at a stickman mailman with a mail bag; behind him a stickman pizza delivery guy holding a pizza box and a raccoon climbing the steps. Funny.
+04. MOM and little ARIAN walking in through the front door carrying groceries, stepping right over the mat without looking down; THE KEY peeking out from under the mat, a little sad and forgotten.
+05. THE KEY lying under the mat, polishing itself, sparkling, chest out, a determined proud face: waiting, shining, ready.
+06. A cartoon burglar silhouette in a black eye mask lifting the corner of a doormat with a flashlight; THE KEY under it, terrified, eyes huge.
+07. A cozy kitchen in winter: ARIAN blowing out candles on a birthday cake, MOM clapping, snow falling outside the window.
+08. At the front door: MOM kneeling and hanging a small house key on a red string around ARIAN's neck, wagging a finger seriously; ARIAN wearing his backpack, nodding.
+09. ARIAN walking home along a snowy sidewalk, happy; behind him the key on the red string slipping off and falling into the snow, he doesn't notice.
+10. A wide snowy street with heavy snowfall, and in the foreground the lost key half-buried in the snow, small and alone.
+11. THE HOUSE in heavy snow on a cold grey afternoon, empty porch, snow piling up on the steps, frosty windows.
+12. Under the mat: THE KEY jumping with joy, eyes huge and shining, sparkles around it, the pill bugs cheering: finally, its emergency!
+13. Low-angle shot from the porch: THE THIEF in the long grey coat and grey beanie walking up the snowy front steps, a cardboard box under his arm.
+14. THE THIEF on a neighbor's porch at dusk, sneakily snatching a parcel, eyes shifting left and right.
+15. THE THIEF standing on our porch looking left and right, nobody around; THE DOORMAT smiling up at him innocently.
+16. THE THIEF kneeling, his gloved hand grabbing the corner of THE DOORMAT and lifting it; from below, THE KEY looks up in horror as light floods in.
+17. Extreme close-up: THE KEY squeezing itself between two round rubber bumps on the black underside of the mat, hugging the rubber, eyes squeezed shut, holding on tight.
+
+Deliver these 18 images in this exact order, 00 to 17, each 16:9, no text.
