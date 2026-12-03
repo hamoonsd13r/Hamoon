@@ -84,5 +84,7 @@ export const CoversCompositions: React.FC = () => (
       defaultProps={{ img: "v71/img/15.jpg", ar: 16 / 9, h: 1250, fx: 0.5, fy: -0.25, top: "مبلِ ما بیست‌وچند سال خاطره داشت…", hook: "فقط یه شبِ دیگه!", title: "مبل بهارستان 🛋", tint: "rgba(30,18,4,0.8)" }} />
     <Composition id="V72-Cover" component={Cover} durationInFrames={1} fps={30} width={W} height={H}
       defaultProps={{ img: "v72/img/17.jpg", ar: 16 / 9, h: 1250, fx: 0.55, fy: -0.25, top: "با یه دست دادن، استعدادت مالِ اون بود…", hook: "قرض نبود… دزدی بود!", title: "ایلیا 🎸", tint: "rgba(20,8,4,0.85)" }} />
+    <Composition id="V73-Cover" component={Cover} durationInFrames={1} fps={30} width={W} height={H}
+      defaultProps={{ img: "v73/img/18.jpg", ar: 16 / 9, h: 1250, fx: 0.5, fy: -0.25, top: "۱۲ ساله زیرِ پادری منتظرم…", hook: "درست جلوی چشمِ دزد… ولی ندید!", title: "کلیدِ یدکی 🔑", tint: "rgba(30,16,4,0.82)" }} />
   </>
 );

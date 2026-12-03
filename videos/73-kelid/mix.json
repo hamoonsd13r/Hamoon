@@ -1,0 +1,291 @@
+{
+ "length": 181.8,
+ "voice": "public/v73/vo.wav",
+ "music": [
+  {
+   "file": "public/audio/music/chiptune/sunny-afternoon.mp3",
+   "at": 0,
+   "from": 0,
+   "to": 46,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/sad/small-towns-smaller-lives.mp3",
+   "at": 45.2,
+   "from": 0,
+   "to": 13.8,
+   "fadeIn": 0.6,
+   "fadeOut": 0.8,
+   "gain": 0.06
+  },
+  {
+   "file": "public/audio/music/horror/tension-in-the-air.mp3",
+   "at": 58.2,
+   "from": 0,
+   "to": 46.3,
+   "fadeIn": 0.8,
+   "fadeOut": 0.8,
+   "gain": 0.06
+  },
+  {
+   "file": "public/audio/music/sad/mixed-signals.mp3",
+   "at": 103.7,
+   "from": 0,
+   "to": 22.395,
+   "fadeIn": 0.8,
+   "fadeOut": 0.5,
+   "gain": 0.06
+  },
+  {
+   "file": "public/audio/music/upbeat/bouncing.mp3",
+   "at": 125.595,
+   "from": 0,
+   "to": 31.305,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/lofi/autumn.mp3",
+   "at": 156.1,
+   "from": 0,
+   "to": 25.7,
+   "fadeIn": 0.8,
+   "fadeOut": 2.2,
+   "gain": 0.06
+  }
+ ],
+ "beds": [
+  {
+   "id": "sfx/ambience/wind",
+   "from": 45.2,
+   "to": 55.4,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/ambience/wind",
+   "from": 103.7,
+   "to": 138.692,
+   "vol": 0.1
+  }
+ ],
+ "sfx": [
+  {
+   "id": "sfx/magic/sparkle",
+   "at": 24.3,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/foley/cloth-3",
+   "at": 28.6,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/money/handle-coins-2",
+   "at": 43.49,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/money/coin-drop",
+   "at": 46.3,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/magic/sparkle-rise",
+   "at": 55.7,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/snow-000",
+   "at": 58.8,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/snow-001",
+   "at": 59.25,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/snow-002",
+   "at": 59.7,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/snow-003",
+   "at": 60.15,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/snow-004",
+   "at": 60.6,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/snow-000",
+   "at": 61.05,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/foley/cloth-1",
+   "at": 73.5,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/whoosh/soft-short",
+   "at": 74.2,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/foley/cloth-4",
+   "at": 82.8,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/whoosh/soft-short",
+   "at": 85.8,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/foley/cloth-2",
+   "at": 99.407,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/footsteps/snow-000",
+   "at": 99.907,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/footsteps/snow-001",
+   "at": 100.407,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/footsteps/snow-002",
+   "at": 100.907,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/footsteps/snow-003",
+   "at": 101.407,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/footsteps/snow-000",
+   "at": 105.4,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/snow-001",
+   "at": 105.82,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/snow-002",
+   "at": 106.24,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/snow-003",
+   "at": 106.66,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/snow-004",
+   "at": 107.08,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/snow-000",
+   "at": 107.5,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/door/door-05",
+   "at": 111.6,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/whoosh/soft-short",
+   "at": 122.2,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/misc/spring-07",
+   "at": 125.795,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/misc/spring-04",
+   "at": 126.495,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/impact/metallic",
+   "at": 129.882,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/mechanical/lock-open-01",
+   "at": 137.692,
+   "vol": 0.2
+  },
+  {
+   "id": "sfx/door/door-01-2",
+   "at": 138.192,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/ui/button-press",
+   "at": 148.7,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/ui/button-press",
+   "at": 149,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/ui/button-press",
+   "at": 149.3,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/door/door-02-2",
+   "at": 156.7,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/foley/cloth-3",
+   "at": 166.5,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/snow-000",
+   "at": 175.6,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/snow-001",
+   "at": 176.05,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/snow-002",
+   "at": 176.5,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/snow-003",
+   "at": 176.95,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/misc/spring-09",
+   "at": 178.712,
+   "vol": 0.18
+  }
+ ]
+}
