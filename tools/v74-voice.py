@@ -1,9 +1,9 @@
-# V72 · narration alignment (adapted from tools/v53-voice.py): uploads/v74/voice.mp3 (user voice) + local whisper
+# V74 · narration alignment (adapted from tools/v73-voice.py): uploads/v74/voice.mp3 (ElevenLabs Aran) + local whisper
 # word timings → aligned to videos/74-yadak/script.txt (one caption line per line) → public/v74/vo.wav + src/v74/vo.json
 # Usage: python3 tools/v74-voice.py
 import json, re, difflib, subprocess, os
-TEMPO, SRC = 1.25, "uploads/v74/voice.mp3"
-IN_LINE, BETWEEN = 0.1, 0.18
+TEMPO, SRC = 1.22, "uploads/v74/voice.mp3"
+IN_LINE, BETWEEN = 0.1, 0.19
 EXTRA = {}  # pause AFTER line n (s, before tempo)
 DIA = re.compile(r"[ً-ْٰ]")
 def norm(w): return re.sub(r"[^\w؀-ۿ]", "", DIA.sub("", w).replace("‌", "").replace("ي", "ی").replace("ك", "ک").replace("ئ", "ع"))
@@ -75,11 +75,11 @@ fc = ";".join(f) + ";" + "".join(lab) + f"concat=n={len(pieces)}:v=0:a=1,atempo=
 subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", SRC, "-filter_complex", fc, "-map", "[o]", "-ac", "1", "public/v74/vo.wav"], check=True)
 print(len(S), "script words ·", matched, "matched ·", len(sents), "lines · total", total)
 for i, s in enumerate(segs): print(s["n"], round(s["start"], 2), round(s["end"], 2), "gap", round(s["start"] - segs[i-1]["end"], 2) if i else "", s["text"][:30])
-# anchors from a QA whisper pass on public/v74/vo.wav (the user voice matched only ~half the words)
+# anchors from a QA whisper pass on public/v74/vo.wav (the Aran voice matched only ~half the words)
 def refit(line, s0, e0):
     ws = [w for w in words if w["line"] == line]; a, b = ws[0]["s"], ws[-1]["e"]
     for w in ws: w["s"] = round(s0 + (w["s"] - a) * (e0 - s0) / max(1e-3, b - a), 3); w["e"] = round(s0 + (w["e"] - a) * (e0 - s0) / max(1e-3, b - a), 3)
-A = [(6, 17.0, 21.9), (7, 22.0, 27.6)]
+A = []
 for ln, a, b in A: refit(ln, a, b)
 segs = [{"n": n, "start": min(w["s"] for w in words if w["line"] == n), "end": max(w["e"] for w in words if w["line"] == n), "text": sents[n - 1]} for n in range(1, len(sents) + 1)]
 json.dump({"total": total, "segs": segs, "words": words}, open("src/v74/vo.json", "w"), ensure_ascii=False)
