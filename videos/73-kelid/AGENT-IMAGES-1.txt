@@ -11,7 +11,7 @@ CHARACTERS:
 - THE KEY (the narrator): a small shiny golden house key, the round head of the key has a cute cartoon face (big round black eyes with white highlights, small mouth). Very expressive.
 - THE DOORMAT: a brown woven coir doormat in front of the door. It has a simple friendly cartoon face (two dot eyes and a smile) and NO letters at all. Its underside is black rubber covered with small round bumps.
 - PILL BUGS: three tiny cute grey pill bugs living in the dirt under the mat, next to an old faded pink gum wrapper.
-- ARIAN: a 10-year-old stickman boy, messy black hair, dark navy hoodie, blue jeans, white sneakers, school backpack.
+- TAHA: a 10-year-old stickman boy, messy black hair, dark navy hoodie, blue jeans, white sneakers, school backpack.
 - MOM: stickman woman with red hair in a bun and a pink winter sweater.
 - THE THIEF: tall thin stickman in a long grey coat and a grey beanie, shifty eyes, carries a cardboard box.
 - THE HOUSE: a small blue suburban house with a red front door, three wooden front steps, the doormat on the top step, a snowy street of similar houses.
@@ -21,12 +21,12 @@ SCENES:
 01. Wide shot of THE HOUSE's front porch on an ordinary day: red door, three steps, THE DOORMAT on the top step. Calm, nobody around.
 02. The secret world under the mat: THE KEY lying on the dirt with three cute PILL BUGS and the old pink gum wrapper, the dark woven underside of the mat above them like a ceiling. Cozy and funny.
 03. THE DOORMAT smiling widely at a stickman mailman with a mail bag; behind him a stickman pizza delivery guy holding a pizza box and a raccoon climbing the steps. Funny.
-04. MOM and little ARIAN walking in through the front door carrying groceries, stepping right over the mat without looking down; THE KEY peeking out from under the mat, a little sad and forgotten.
+04. MOM and little TAHA walking in through the front door carrying groceries, stepping right over the mat without looking down; THE KEY peeking out from under the mat, a little sad and forgotten.
 05. THE KEY lying under the mat, polishing itself, sparkling, chest out, a determined proud face: waiting, shining, ready.
 06. A cartoon burglar silhouette in a black eye mask lifting the corner of a doormat with a flashlight; THE KEY under it, terrified, eyes huge.
-07. A cozy kitchen in winter: ARIAN blowing out candles on a birthday cake, MOM clapping, snow falling outside the window.
-08. At the front door: MOM kneeling and hanging a small house key on a red string around ARIAN's neck, wagging a finger seriously; ARIAN wearing his backpack, nodding.
-09. ARIAN walking home along a snowy sidewalk, happy; behind him the key on the red string slipping off and falling into the snow, he doesn't notice.
+07. A cozy kitchen in winter: TAHA blowing out candles on a birthday cake, MOM clapping, snow falling outside the window.
+08. At the front door: MOM kneeling and hanging a small house key on a red string around TAHA's neck, wagging a finger seriously; TAHA wearing his backpack, nodding.
+09. TAHA walking home along a snowy sidewalk, happy; behind him the key on the red string slipping off and falling into the snow, he doesn't notice.
 10. A wide snowy street with heavy snowfall, and in the foreground the lost key half-buried in the snow, small and alone.
 11. THE HOUSE in heavy snow on a cold grey afternoon, empty porch, snow piling up on the steps, frosty windows.
 12. Under the mat: THE KEY jumping with joy, eyes huge and shining, sparkles around it, the pill bugs cheering: finally, its emergency!
