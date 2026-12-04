@@ -1,4 +1,4 @@
-You are my storyboard artist. Create 19 still images (numbered 00 to 18) for one animated short, in this exact order, one image per scene. This is PART 1 of 2.
+You are my storyboard artist. Create 16 still images for one animated short, in this exact order, one image per scene. This is PART 1 of 2.
 
 GLOBAL RULES (apply to every image):
 - Style: 2D STICKMAN cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, bright warm colors. Same style as our earlier stickman shorts.
@@ -17,7 +17,6 @@ CHARACTERS:
 - THE TOWN: a small inland town with no sea, green lawns, a school with a flagpole, and a small river behind the school.
 
 SCENES:
-00. A sunny town street full of magic: a stickman halfway transforming into a little car in a puff of sparkles, a woman turning into a scooter, a man into a motorbike. Wonder and fun.
 01. A 10-year-old stickman kid standing on a lawn glowing with soft magic light, friends and family around him waiting with excitement.
 02. A kid transformed into a skateboard with a cheerful face, rolling down a sidewalk, other kids amazed. Funny.
 03. A city road with no factories: all the cars are people-vehicles with faces, driving along calmly.
@@ -26,15 +25,14 @@ SCENES:
 06. UNCLE GHOLAM as a giant white cruise ship on a blue ocean, his bearded face proud on the bow, tiny boats around him.
 07. MOM as the huge white jumbo jet at the airport, her kind smiling face, a line of tiny passengers walking up the stairs into her.
 08. The boy's 10th birthday on his front lawn: the whole street gathered to watch, MOM (human) holding THE BOY's hand, both hopeful, balloons.
-09. POP! THE BOY has turned into the TINY tugboat sitting on the green grass, a puff of sparkles around him, looking surprised.
 10. The neighbors laughing and pointing at the little tugboat on the grass; MOM (human) not laughing, quiet and sad, hand on her chest.
 11. The small calm river behind the school building, trees on the banks, a sunny morning.
 12. DAD as the orange cement mixer truck, fast asleep on a giant pink inflatable pool float on the river. Very funny.
 13. THE BOY as the tiny tugboat pulling DAD's pink float with a rope along the river, proud and steady.
 14. KIAN as the sleek red racing jet zooming through the sky with speed lines, smug grin.
-15. KIAN the red jet doing a loop very low over the school, the flagpole bending in his wind, kids holding their hats.
 16. THE BOY (human, yellow raincoat) walking to school, looking down embarrassed, while KIAN the red jet flies above him laughing and mocking.
 17. MOM the huge jumbo jet taking off from the airport runway, rows of happy passenger faces in her windows.
 18. KIAN the small red jet showing off, looping right in front of MOM's nose in the sky; MOM looks startled.
 
-Deliver these 19 images in this exact order, 00 to 18, each 16:9, no text.
+IMPORTANT: the scene numbers skip on purpose (the missing scenes are made as videos). Keep each image's number exactly as written above and name the files with those numbers: 01, 02, 03, 04, 05, 06, 07, 08, 10, 11, 12, 13, 14, 16, 17, 18.
+Deliver these 16 images, each 16:9, no text.
