@@ -1,0 +1,39 @@
+You are my storyboard artist. Create 18 still images (numbered 00 to 17) for one animated short, in this exact order, one image per scene. This is PART 1 of 2.
+
+GLOBAL RULES (apply to every image):
+- Style: 2D STICKMAN cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm cheerful colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- THE WORLD: every dad wears a long tie with a small glowing digital counter screen on it. The screen only GLOWS (green when fine, faint when low, bright with sparkles when it goes up) and is BLANK: never draw digits on it. A dad who runs out of jokes turns completely GREY (skin, hair, clothes) and serious.
+- Frame: horizontal 16:9, cinematic. Freeze the most expressive moment of each scene.
+- Keep the same characters identical in every image.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no digits on the tie, no words on books or signs, no watermark.
+
+CHARACTERS:
+- DAD: tall stickman, neat brown hair, round glasses, a green sweater vest over a white shirt, and THE TIE (red, with the small glowing blank screen). Kind, goofy, hopeful.
+- THE BOY (narrator): 11 years old, messy black hair, blue hoodie, a serious unimpressed face (until the end).
+- NILI: his 5-year-old sister, two pigtails, yellow dress, laughs at everything.
+- MOM: curly red hair, green dress.
+- MR. PAKZAD: the old neighbor, completely GREY all over, grey suit, grey tie with a dark screen, stiff and serious.
+- PAKZAD'S MOTHER: a tiny, very old, grumpy grandma with a cane and a shawl.
+
+SCENES:
+00. DAD in the living room raising one finger, telling a joke with a big proud grin, his tie screen glowing green; the family around him.
+01. Extreme close-up of DAD's tie: the small blank screen flashing with a little burst of light, like a beep.
+02. A dad who ran out of jokes: completely GREY from head to toe, sitting stiff and serious in an armchair, like a statue.
+03. Three completely GREY grandpas sitting stiffly on a park bench, very serious, pigeons around them. Funny.
+04. A comedy club: a MOM stickman comedian on stage with a microphone, the whole audience laughing hard.
+05. Airport security: a dad walking through a scanner arch, red lights flashing, a security officer stickman pointing him to step aside. Funny.
+06. A huge stadium: a dad on the giant screen telling a joke, the stands full of dads laughing.
+07. A traffic jam after the game: dads in many cars all telling the joke to their families, little flashes of light from their ties. Funny.
+08. MR. PAKZAD, the completely grey old neighbor, standing stiffly behind the garden fence, serious.
+09. MR. PAKZAD in his full grey suit and tie standing on a sunny colorful beach among happy swimmers in swimsuits. Funny.
+10. A wedding party: MR. PAKZAD telling a joke, and his tiny old grumpy MOTHER with a cane bursting into laughter for the first time; his tie screen glowing bright with sparkles going up.
+11. DAD holding up the end of his tie, the screen glowing very faint, smiling hopefully at THE BOY, who stands with arms crossed and a stone face.
+12. Night: THE BOY under his blanket with a flashlight, reading a thick joke book (blank cover), grinning secretly.
+13. Dinner table: DAD starting a joke with one hand raised, THE BOY already saying the ending with a bored face, DAD deflated.
+14. NILI rolling on the floor laughing hysterically while DAD sneezes; the fridge in the background.
+15. Morning kitchen: DAD proudly serving THE BOY a pancake with a smiley face drawn in syrup.
+16. THE BOY eating the pancake with a perfectly straight face; DAD winking at him from across the table.
+17. Night bedroom: DAD asleep and talking in his sleep (still wearing his tie, its screen glowing), MOM wide awake next to him, alarmed. Funny.
+
+Deliver these 18 images in this exact order, 00 to 17, each 16:9, no text.

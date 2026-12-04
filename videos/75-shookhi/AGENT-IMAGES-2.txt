@@ -1,0 +1,39 @@
+You are my storyboard artist. Create 18 still images (numbered 18 to 35) for one animated short, in this exact order, one image per scene. This is PART 2 of 2; keep everything identical to part 1.
+
+GLOBAL RULES (apply to every image):
+- Style: 2D STICKMAN cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm cheerful colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- THE WORLD: every dad wears a long tie with a small glowing digital counter screen on it. The screen only GLOWS (green when fine, faint when low, bright with sparkles when it goes up) and is BLANK: never draw digits on it. A dad who runs out of jokes turns completely GREY (skin, hair, clothes) and serious.
+- Frame: horizontal 16:9, cinematic. Freeze the most expressive moment of each scene.
+- Keep the same characters identical in every image.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no digits on the tie, no words on books or signs, no watermark.
+
+CHARACTERS:
+- DAD: tall stickman, neat brown hair, round glasses, a green sweater vest over a white shirt, and THE TIE (red, with the small glowing blank screen). Kind, goofy, hopeful.
+- THE BOY (narrator): 11 years old, messy black hair, blue hoodie, a serious unimpressed face (until the end).
+- NILI: his 5-year-old sister, two pigtails, yellow dress, laughs at everything.
+- MOM: curly red hair, green dress.
+- MR. PAKZAD: the old neighbor, completely GREY all over, grey suit, grey tie with a dark screen, stiff and serious.
+- PAKZAD'S MOTHER: a tiny, very old, grumpy grandma with a cane and a shawl.
+
+SCENES:
+18. MOM sitting up in bed in shock, staring at DAD's tie flashing in the dark, DAD still snoring peacefully.
+19. Morning kitchen: THE BOY walking in sleepily, holding his tummy; DAD at the table not even looking up, grinning cheekily; his tie flashing.
+20. MOM dropping her coffee mug in shock, coffee splashing; THE BOY covering his mouth guiltily.
+21. DAD with a strip of tape over his mouth and sad eyes, while NILI pushes a thick joke book into the freezer.
+22. A sunny backyard birthday party for NILI: balloons, decorations, a big birthday cake on a table.
+23. NILI's balloon popping with a big burst, and at the same moment the cake sliding off the table onto the grass; NILI frozen in shock.
+24. NILI crying the biggest cry ever, giant tears streaming, mouth wide open, neighbors peeking over the fences.
+25. MOM doing a silly dance and THE BOY making a goofy face to cheer NILI up; NILI still crying.
+26. DAD looking down at his tie, the screen glowing very faint, a serious brave decision on his face.
+27. THE BOY grabbing DAD's arm and begging him not to; DAD gently peeling the tape off his own mouth.
+28. DAD picking up a plain brown stick from the grass and holding it up proudly.
+29. THE BOY thinking, a thought bubble above him showing grey MR. PAKZAD's tiny old mother laughing at the wedding.
+30. DAD holding the stick out toward the family with a huge hopeful grin; nobody laughs, NILI still crying, MOM worried.
+31. Close-up: DAD's shoes turning GREY from the toes upward, his tie screen flickering.
+32. THE BOY bursting into a huge snort of laughter and falling backwards into the smashed cake, cake flying everywhere. Very funny.
+33. DAD's shoes back to normal color, his tie screen glowing bright with sparkles, DAD looking at his son with happy tears.
+34. The whole family laughing together in the backyard, and grey MR. PAKZAD peeking curiously over the fence.
+35. Ending gag: NILI standing with arms crossed and a confused face, while the family laughs behind her. Funny.
+
+Deliver these 18 images in this exact order, 18 to 35, each 16:9, no text.
