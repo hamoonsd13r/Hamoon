@@ -5,7 +5,7 @@ GLOBAL RULES (apply to every clip):
 - PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
 - THE WORLD: every dad wears a long tie with a small glowing digital counter screen on it. The screen only GLOWS (green when fine, faint when low, bright with sparkles when it goes up) and is BLANK: never draw digits on it. A dad who runs out of jokes turns completely GREY (skin, hair, clothes) and serious.
 - Frame: horizontal 16:9, cinematic. Smooth, lively cartoon motion; one clear action per clip.
-- Keep the same characters identical in every image.
+- Keep the same characters identical in every clip.
 - ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no digits on the tie, no subtitles, no watermark. No speech and no music (silent clips).
 
 CHARACTERS:
