@@ -1,4 +1,4 @@
-You are my storyboard artist. Create 13 still images for one animated short, in this exact order, one image per scene. This is PART 2 of 2; keep everything identical to part 1.
+You are my storyboard artist. Create 16 still images for one animated short, in this exact order, one image per scene. This is PART 2 of 2; keep everything identical to part 1.
 
 GLOBAL RULES (apply to every image):
 - Style: 2D STICKMAN cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, bright warm colors. Same style as our earlier stickman shorts.
@@ -17,6 +17,7 @@ CHARACTERS:
 - THE TOWN: a small inland town with no sea, green lawns, a school with a flagpole, and a small river behind the school.
 
 SCENES:
+20. MOM the huge jumbo jet landing on the open ocean with a giant splash of water.
 21. MOM floating on the ocean, worried, big waves pushing her toward sharp jagged rocks.
 22. Several people-helicopters with faces trying to lift MOM with cables, straining and sweating; she is far too heavy.
 23. People at home and in a cafe watching MOM on the ocean on their TV screens, hands over their mouths (screens show only the picture, no text).
@@ -27,9 +28,11 @@ SCENES:
 29. MOM looking down at the tiny tugboat with a tender, worried face, telling him to go home; the tugboat looking up bravely.
 31. A big wave tipping the tugboat sideways; the sharp rocks are very close behind MOM. Dramatic.
 32. A warm golden memory: the tugboat calmly pulling DAD asleep on his pink float on the river, glowing soft edges like a flashback.
+33. The tugboat pulling slow and steady with a calm determined face; MOM finally moving away from the rocks, the rocks scraping her tail.
 34. KIAN the red jet bobbing in the water, out of fuel, embarrassed and sheepish, asking the tugboat for help.
 36. On the beach: MOM (human again) hugging THE BOY (human) tightly, people cheering behind, KIAN (human) wet and ashamed nearby.
 37. A sepia memory: MOM as a little girl turned into a tiny jet the size of a paper airplane, other kids laughing at her.
+38. Ending gag: DAD the cement mixer truck still fast asleep on his pink float, drifted far out to the open sea, seagulls sitting on him, sunset. Funny.
 
-IMPORTANT: the scene numbers skip on purpose (the missing scenes are made as videos). Keep each image's number exactly as written above and name the files with those numbers: 21, 22, 23, 24, 26, 27, 28, 29, 31, 32, 34, 36, 37.
-Deliver these 13 images, each 16:9, no text.
+IMPORTANT: the scene numbers skip on purpose (the missing scenes are videos). Keep each image's number exactly as written above and name the files with those numbers: 20, 21, 22, 23, 24, 26, 27, 28, 29, 31, 32, 33, 34, 36, 37, 38.
+Deliver these 16 images, each 16:9, no text.
