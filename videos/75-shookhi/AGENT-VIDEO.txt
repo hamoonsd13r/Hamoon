@@ -1,6 +1,6 @@
 You are my animator. Create 10 short video clips for one animated short, one clip per scene, in this exact order. Each clip is 4 seconds long, horizontal 16:9.
 
-GLOBAL RULES (apply to every image):
+GLOBAL RULES (apply to every clip):
 - Style: 2D STICKMAN cartoon animation, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm cheerful colors. Same style as our earlier stickman shorts.
 - PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
 - THE WORLD: every dad wears a long tie with a small glowing digital counter screen on it. The screen only GLOWS (green when fine, faint when low, bright with sparkles when it goes up) and is BLANK: never draw digits on it. A dad who runs out of jokes turns completely GREY (skin, hair, clothes) and serious.
