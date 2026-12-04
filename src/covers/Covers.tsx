@@ -6,7 +6,7 @@ import { AbsoluteFill, Composition, Img, continueRender, delayRender, staticFile
 
 const fh = typeof document !== "undefined" ? delayRender("cover fonts") : 0;
 if (typeof document !== "undefined") {
-  Promise.all([["CovBlack", "fonts/Vazirmatn-Black.ttf"]]
+  Promise.all([["CovBlack", "fonts/Vazirmatn-Black.ttf"], ["CovLale", "fonts/Lalezar-Regular.ttf"], ["CovBold", "fonts/Vazirmatn-Bold.ttf"]]
     .map(([f, u]) => new FontFace(f, `url('${staticFile(u)}')`).load().then((x) => document.fonts.add(x)))).then(() => continueRender(fh));
 }
 
@@ -39,6 +39,44 @@ const Cover: React.FC<P> = ({ img, ar, h, fx, fy, top, hook, title, big, tint, l
       </div>
       <div style={{ position: "absolute", left: 40, width: W - 80, bottom: 300, display: "flex", justifyContent: "center" }}>
         <T size={112} stroke={18}>{title}</T>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
+
+// ── Pro cover (V73+): tight hero crop, kicker pill, Lalezar hook with a marker-highlighted phrase, title plate, grain.
+type PP = { img: string; fx: number; fy?: number; zoom?: number; kicker: string; hook: string; hl: string; title: string; emoji?: string; accent: string; deep: string };
+const grain = "url(\"data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='300' height='300'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0 0.5 0 0 0 0.55 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>\")";
+const CoverPro: React.FC<PP> = ({ img, fx, fy = 0.5, zoom = 1, kicker, hook, hl, title, emoji, accent, deep }) => {
+  const h = 1300 * zoom, w = h * 16 / 9;
+  const left = Math.min(0, Math.max(W - w, W / 2 - fx * w));
+  const imgTop = 400 - (h - 1300) * fy;
+  const [a, b] = hook.includes(hl) ? [hook.slice(0, hook.indexOf(hl)), hook.slice(hook.indexOf(hl) + hl.length)] : [hook, ""];
+  const sh = "0 4px 0 rgba(0,0,0,0.35), 0 10px 30px rgba(0,0,0,0.55)";
+  return (
+    <AbsoluteFill style={{ background: deep, overflow: "hidden" }}>
+      <Img src={staticFile(img)} style={{ position: "absolute", left, top: imgTop, width: w, height: h, maxWidth: "none", filter: "contrast(1.08) saturate(1.18)",
+        WebkitMaskImage: "linear-gradient(180deg, #000 82%, transparent 100%)", maskImage: "linear-gradient(180deg, #000 82%, transparent 100%)" }} />
+      {/* top: solid colour melting into the picture */}
+      <AbsoluteFill style={{ background: `linear-gradient(180deg, ${deep} 0%, ${deep} ${(imgTop / H) * 100 + 2}%, ${deep}cc ${(imgTop / H) * 100 + 9}%, ${deep}00 ${(imgTop / H) * 100 + 22}%)` }} />
+      <AbsoluteFill style={{ background: `radial-gradient(ellipse 70% 40% at 50% 12%, ${accent}38 0%, ${accent}00 70%)` }} />
+      {/* bottom plate fade + vignette */}
+      <AbsoluteFill style={{ background: "linear-gradient(180deg, rgba(0,0,0,0) 62%, rgba(0,0,0,0.55) 78%, rgba(0,0,0,0.92) 100%)" }} />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse 85% 70% at 50% 58%, rgba(0,0,0,0) 55%, rgba(0,0,0,0.45) 100%)" }} />
+      <AbsoluteFill style={{ backgroundImage: grain, opacity: 0.35, mixBlendMode: "overlay" }} />
+      {/* text block inside the 3:4 grid-safe zone (y 240‥1680) */}
+      <div style={{ position: "absolute", left: 50, right: 50, top: 262, display: "flex", flexDirection: "column", alignItems: "center", direction: "rtl" }}>
+        <div style={{ fontFamily: "CovBold", fontSize: 44, color: deep, background: accent, padding: "10px 34px 14px", borderRadius: 999, boxShadow: "0 8px 24px rgba(0,0,0,0.35)" }}>{kicker}</div>
+        <div style={{ fontFamily: "CovLale", fontSize: 132, lineHeight: 1.22, color: "#fff", textAlign: "center", marginTop: 26, textShadow: sh }}>
+          {a}<span style={{ display: "inline-block", color: deep, background: accent, padding: "0 22px 6px", margin: "0 6px", borderRadius: 18, transform: "rotate(-2.5deg)", textShadow: "none", boxShadow: "0 10px 26px rgba(0,0,0,0.45)" }}>{hl}</span>{b}
+        </div>
+      </div>
+      <div style={{ position: "absolute", left: 0, right: 0, bottom: 268, display: "flex", flexDirection: "column", alignItems: "center", direction: "rtl" }}>
+        <div style={{ fontFamily: "CovLale", fontSize: 120, color: "#fff", lineHeight: 1.1, textShadow: sh, display: "flex", alignItems: "center", gap: 22 }}>
+          <span>{title}</span>{emoji && <span style={{ fontSize: 92 }}>{emoji}</span>}
+        </div>
+        <div style={{ width: 170, height: 10, borderRadius: 5, background: accent, marginTop: 10, boxShadow: `0 0 24px ${accent}aa` }} />
       </div>
     </AbsoluteFill>
   );
@@ -84,11 +122,11 @@ export const CoversCompositions: React.FC = () => (
       defaultProps={{ img: "v71/img/15.jpg", ar: 16 / 9, h: 1250, fx: 0.5, fy: -0.25, top: "مبلِ ما بیست‌وچند سال خاطره داشت…", hook: "فقط یه شبِ دیگه!", title: "مبل بهارستان 🛋", tint: "rgba(30,18,4,0.8)" }} />
     <Composition id="V72-Cover" component={Cover} durationInFrames={1} fps={30} width={W} height={H}
       defaultProps={{ img: "v72/img/17.jpg", ar: 16 / 9, h: 1250, fx: 0.55, fy: -0.25, top: "با یه دست دادن، استعدادت مالِ اون بود…", hook: "قرض نبود… دزدی بود!", title: "ایلیا 🎸", tint: "rgba(20,8,4,0.85)" }} />
-    <Composition id="V73-Cover" component={Cover} durationInFrames={1} fps={30} width={W} height={H}
-      defaultProps={{ img: "v73/img/18.jpg", ar: 16 / 9, h: 1250, fx: 0.5, fy: -0.25, top: "۱۲ ساله زیرِ پادری منتظرم…", hook: "درست جلوی چشمِ دزد… ولی ندید!", title: "کلیدِ یدکی 🔑", tint: "rgba(30,16,4,0.82)" }} />
-    <Composition id="V74-Cover" component={Cover} durationInFrames={1} fps={30} width={W} height={H}
-      defaultProps={{ img: "v74/img/29.jpg", ar: 16 / 9, h: 1250, fx: 0.42, fy: -0.25, top: "مامانم بزرگ‌ترین جتِ دنیاست…", hook: "من فقط یه یدک‌کشِ کوچولوام!", title: "یدک‌کش 🚤", tint: "rgba(4,18,34,0.82)" }} />
-    <Composition id="V75-Cover" component={Cover} durationInFrames={1} fps={30} width={W} height={H}
-      defaultProps={{ img: "v75/img/11.jpg", ar: 16 / 9, h: 1250, fx: 0.5, fy: -0.25, top: "هر بابایی فقط صد تا جوک داره…", hook: "بابای من فقط ۳ تا مونده!", title: "صد تا جوک 👔", tint: "rgba(20,30,8,0.82)" }} />
+    <Composition id="V73-Cover" component={CoverPro} durationInFrames={1} fps={30} width={W} height={H}
+      defaultProps={{ img: "v73/img/18.jpg", fx: 0.5, kicker: "۱۲ ساله زیرِ پادری منتظرم…", hook: "دزد درست بالای سرم بود… ولی ندید!", hl: "ندید!", title: "کلیدِ یدکی", emoji: "🔑", accent: "#FFC531", deep: "#140c06" }} />
+    <Composition id="V74-Cover" component={CoverPro} durationInFrames={1} fps={30} width={W} height={H}
+      defaultProps={{ img: "v74/img/29.jpg", fx: 0.42, kicker: "مامانم بزرگ‌ترین جتِ دنیاست…", hook: "من فقط یه یدک‌کشِ کوچولوام!", hl: "کوچولوام!", title: "یدک‌کش", emoji: "🚤", accent: "#3FD0FF", deep: "#041427" }} />
+    <Composition id="V75-Cover" component={CoverPro} durationInFrames={1} fps={30} width={W} height={H}
+      defaultProps={{ img: "v75/img/11.jpg", fx: 0.53, zoom: 0.92, kicker: "هر بابایی فقط صد تا جوک داره…", hook: "بابای من فقط ۳ تا جوک مونده!", hl: "۳ تا", title: "صد تا جوک", emoji: "👔", accent: "#9BE33B", deep: "#0d1606" }} />
   </>
 );
