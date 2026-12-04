@@ -1,0 +1,224 @@
+{
+ "length": 181.8,
+ "voice": "public/v75/vo.wav",
+ "music": [
+  {
+   "file": "public/audio/music/chiptune/sunny-afternoon.mp3",
+   "at": 0,
+   "from": 0,
+   "to": 43.281,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/lofi/autumn.mp3",
+   "at": 42.481,
+   "from": 0,
+   "to": 28.208,
+   "fadeIn": 0.6,
+   "fadeOut": 0.8,
+   "gain": 0.06
+  },
+  {
+   "file": "public/audio/music/upbeat/bouncing.mp3",
+   "at": 69.889,
+   "from": 0,
+   "to": 39.023,
+   "fadeIn": 0.6,
+   "fadeOut": 0.8,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/horror/tension-in-the-air.mp3",
+   "at": 108.112,
+   "from": 0,
+   "to": 41.658,
+   "fadeIn": 1,
+   "fadeOut": 1.2,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/calm/you-loved-me-once.mp3",
+   "at": 154.896,
+   "from": 0,
+   "to": 12.704,
+   "fadeIn": 1,
+   "fadeOut": 0.8,
+   "gain": 0.06
+  },
+  {
+   "file": "public/audio/music/upbeat/happy-dance.mp3",
+   "at": 166.8,
+   "from": 0,
+   "to": 15,
+   "fadeIn": 0.4,
+   "fadeOut": 2.2,
+   "gain": 0.05
+  }
+ ],
+ "beds": [],
+ "sfx": [
+  {
+   "file": "public/v75/sfx/beep.wav",
+   "at": 6.324,
+   "vol": 0.16,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/data/scan",
+   "at": 17.371,
+   "vol": 0.1
+  },
+  {
+   "file": "public/v75/sfx/beep.wav",
+   "at": 18.981,
+   "vol": 0.16,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v75/sfx/laugh.wav",
+   "at": 15.361,
+   "vol": 0.08,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v75/sfx/crowd.wav",
+   "at": 20.915,
+   "vol": 0.1,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v75/sfx/beep.wav",
+   "at": 26.567,
+   "vol": 0.12,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v75/sfx/beep.wav",
+   "at": 26.94,
+   "vol": 0.12,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v75/sfx/beep.wav",
+   "at": 27.313,
+   "vol": 0.12,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/magic/sparkle-rise",
+   "at": 41.037,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/ui/beep-15",
+   "at": 41.137,
+   "vol": 0.14
+  },
+  {
+   "file": "public/v75/sfx/laugh.wav",
+   "at": 57.183,
+   "vol": 0.088,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v75/sfx/beep.wav",
+   "at": 76.069,
+   "vol": 0.16,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v75/sfx/beep.wav",
+   "at": 80.728,
+   "vol": 0.16,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v75/sfx/beep.wav",
+   "at": 87.211,
+   "vol": 0.16,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/water/splash-09",
+   "at": 89.111,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/foley/cloth-2",
+   "at": 91.245,
+   "vol": 0.12
+  },
+  {
+   "file": "public/v75/sfx/pop.wav",
+   "at": 99.119,
+   "vol": 0.2,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v75/sfx/splat.wav",
+   "at": 101.477,
+   "vol": 0.18,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/foley/cloth-1",
+   "at": 113.654,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/ui/beep-15",
+   "at": 137.657,
+   "vol": 0.08
+  },
+  {
+   "id": "sfx/ui/beep-15",
+   "at": 138.657,
+   "vol": 0.08
+  },
+  {
+   "id": "sfx/impact/subdrop-long",
+   "at": 141.105,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/misc/spring-07",
+   "at": 150.647,
+   "vol": 0.18
+  },
+  {
+   "file": "public/v75/sfx/splat.wav",
+   "at": 153.97,
+   "vol": 0.16,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/magic/sparkle-rise",
+   "at": 154.15,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/ui/beep-15",
+   "at": 154.25,
+   "vol": 0.14
+  },
+  {
+   "file": "public/v75/sfx/laugh.wav",
+   "at": 167.2,
+   "vol": 0.12,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v75/sfx/cheer.wav",
+   "at": 170.245,
+   "vol": 0.08,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/misc/spring-04",
+   "at": 178.943,
+   "vol": 0.12
+  }
+ ]
+}
