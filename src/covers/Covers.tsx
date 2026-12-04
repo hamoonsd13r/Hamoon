@@ -87,6 +87,6 @@ export const CoversCompositions: React.FC = () => (
     <Composition id="V73-Cover" component={Cover} durationInFrames={1} fps={30} width={W} height={H}
       defaultProps={{ img: "v73/img/18.jpg", ar: 16 / 9, h: 1250, fx: 0.5, fy: -0.25, top: "۱۲ ساله زیرِ پادری منتظرم…", hook: "درست جلوی چشمِ دزد… ولی ندید!", title: "کلیدِ یدکی 🔑", tint: "rgba(30,16,4,0.82)" }} />
     <Composition id="V74-Cover" component={Cover} durationInFrames={1} fps={30} width={W} height={H}
-      defaultProps={{ img: "v74/img/28.jpg", ar: 16 / 9, h: 1250, fx: 0.55, fy: -0.25, top: "مامانم بزرگ‌ترین جتِ دنیاست…", hook: "من فقط یه یدک‌کشِ کوچولوام!", title: "یدک‌کش 🚤", tint: "rgba(4,18,34,0.82)" }} />
+      defaultProps={{ img: "v74/img/29.jpg", ar: 16 / 9, h: 1250, fx: 0.42, fy: -0.25, top: "مامانم بزرگ‌ترین جتِ دنیاست…", hook: "من فقط یه یدک‌کشِ کوچولوام!", title: "یدک‌کش 🚤", tint: "rgba(4,18,34,0.82)" }} />
   </>
 );
