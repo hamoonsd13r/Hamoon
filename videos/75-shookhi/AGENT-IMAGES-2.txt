@@ -1,4 +1,4 @@
-You are my storyboard artist. Create 18 still images (numbered 18 to 35) for one animated short, in this exact order, one image per scene. This is PART 2 of 2; keep everything identical to part 1.
+You are my storyboard artist. Create 12 still images for one animated short, in this exact order, one image per scene. This is PART 2 of 2; keep everything identical to part 1.
 
 GLOBAL RULES (apply to every image):
 - Style: 2D STICKMAN cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm cheerful colors. Same style as our earlier stickman shorts.
@@ -19,10 +19,8 @@ CHARACTERS:
 SCENES:
 18. MOM sitting up in bed in shock, staring at DAD's tie flashing in the dark, DAD still snoring peacefully.
 19. Morning kitchen: THE BOY walking in sleepily, holding his tummy; DAD at the table not even looking up, grinning cheekily; his tie flashing.
-20. MOM dropping her coffee mug in shock, coffee splashing; THE BOY covering his mouth guiltily.
 21. DAD with a strip of tape over his mouth and sad eyes, while NILI pushes a thick joke book into the freezer.
 22. A sunny backyard birthday party for NILI: balloons, decorations, a big birthday cake on a table.
-23. NILI's balloon popping with a big burst, and at the same moment the cake sliding off the table onto the grass; NILI frozen in shock.
 24. NILI crying the biggest cry ever, giant tears streaming, mouth wide open, neighbors peeking over the fences.
 25. MOM doing a silly dance and THE BOY making a goofy face to cheer NILI up; NILI still crying.
 26. DAD looking down at his tie, the screen glowing very faint, a serious brave decision on his face.
@@ -30,10 +28,7 @@ SCENES:
 28. DAD picking up a plain brown stick from the grass and holding it up proudly.
 29. THE BOY thinking, a thought bubble above him showing grey MR. PAKZAD's tiny old mother laughing at the wedding.
 30. DAD holding the stick out toward the family with a huge hopeful grin; nobody laughs, NILI still crying, MOM worried.
-31. Close-up: DAD's shoes turning GREY from the toes upward, his tie screen flickering.
-32. THE BOY bursting into a huge snort of laughter and falling backwards into the smashed cake, cake flying everywhere. Very funny.
-33. DAD's shoes back to normal color, his tie screen glowing bright with sparkles, DAD looking at his son with happy tears.
-34. The whole family laughing together in the backyard, and grey MR. PAKZAD peeking curiously over the fence.
 35. Ending gag: NILI standing with arms crossed and a confused face, while the family laughs behind her. Funny.
 
-Deliver these 18 images in this exact order, 18 to 35, each 16:9, no text.
+IMPORTANT: the scene numbers skip on purpose (the missing scenes are made as videos). Keep each image's number exactly as written above and name the files with those numbers: 18, 19, 21, 22, 24, 25, 26, 27, 28, 29, 30, 35.
+Deliver these 12 images, each 16:9, no text.
