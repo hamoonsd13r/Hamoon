@@ -1,0 +1,31 @@
+You are my animator. Create 10 short video clips for one animated short, one clip per scene, in this exact order. Each clip is 4 seconds long, horizontal 16:9.
+
+GLOBAL RULES (apply to every image):
+- Style: 2D STICKMAN cartoon animation, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm cheerful colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- THE WORLD: every dad wears a long tie with a small glowing digital counter screen on it. The screen only GLOWS (green when fine, faint when low, bright with sparkles when it goes up) and is BLANK: never draw digits on it. A dad who runs out of jokes turns completely GREY (skin, hair, clothes) and serious.
+- Frame: horizontal 16:9, cinematic. Smooth, lively cartoon motion; one clear action per clip.
+- Keep the same characters identical in every image.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no digits on the tie, no subtitles, no watermark. No speech and no music (silent clips).
+
+CHARACTERS:
+- DAD: tall stickman, neat brown hair, round glasses, a green sweater vest over a white shirt, and THE TIE (red, with the small glowing blank screen). Kind, goofy, hopeful.
+- THE BOY (narrator): 11 years old, messy black hair, blue hoodie, a serious unimpressed face (until the end).
+- NILI: his 5-year-old sister, two pigtails, yellow dress, laughs at everything.
+- MOM: curly red hair, green dress.
+- MR. PAKZAD: the old neighbor, completely GREY all over, grey suit, grey tie with a dark screen, stiff and serious.
+- PAKZAD'S MOTHER: a tiny, very old, grumpy grandma with a cane and a shawl.
+
+CLIPS (keep these numbers and name the files 00.mp4, 05.mp4, 10.mp4, 14.mp4, 20.mp4, 23.mp4, 31.mp4, 32.mp4, 33.mp4, 34.mp4):
+00. In a cozy living room DAD raises one finger and tells a joke with a big proud grin; as he finishes, the small screen on his tie flashes with a little burst of light, and the family around him reacts.
+05. Airport security: a dad with a red tie walks through a metal-detector arch; red lights start flashing on the arch and his tie screen blinks; a security officer steps in and points him to the side; the dad looks embarrassed. Funny.
+10. A wedding party with flowers and lights: grey MR. PAKZAD tells a joke; his tiny old grumpy MOTHER with a cane suddenly bursts out laughing for the first time; the dark screen on his grey tie lights up bright with sparkles rising; guests gasp.
+14. In the kitchen DAD sneezes loudly; NILI rolls on the floor laughing hysterically, kicking her legs; the fridge in the background. Funny.
+20. Morning kitchen: MOM freezes in shock and her coffee mug slips from her hand, coffee splashing on the floor; THE BOY covers his mouth guiltily; DAD grins cheekily at the table.
+23. A sunny backyard birthday party: NILI's balloon pops with a big burst right in front of her, and at the same moment the birthday cake slides off the table and splats on the grass; she freezes in shock.
+31. Close-up on DAD's feet on the green grass: his black shoes slowly turn GREY from the toes upward, the grey creeping up his ankles; above, his tie screen flickers weakly. Tense.
+32. Backyard party: THE BOY suddenly bursts into a huge snort of laughter, loses balance and falls backwards into the smashed cake, cake flying everywhere, still laughing. Very funny.
+33. DAD stands in the backyard holding a plain brown stick; his grey shoes turn back to black, his tie screen glows bright with rising sparkles, and he looks at his son with happy tears. Emotional.
+34. The whole family laughs together hard in the backyard, holding their bellies; over the garden fence grey MR. PAKZAD peeks out curiously. Warm and happy.
+
+Deliver these 10 clips in this exact order, each 4 seconds, 16:9, silent, no text.
