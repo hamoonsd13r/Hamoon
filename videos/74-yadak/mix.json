@@ -1,0 +1,291 @@
+{
+ "length": 181.56,
+ "voice": "public/v74/vo.wav",
+ "music": [
+  {
+   "file": "public/audio/music/chiptune/adventure-begins-loop.mp3",
+   "at": 0,
+   "from": 0,
+   "to": 41.219,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/sad/small-towns-smaller-lives.mp3",
+   "at": 40.419,
+   "from": 0,
+   "to": 6.605,
+   "fadeIn": 0.6,
+   "fadeOut": 0.8,
+   "gain": 0.06
+  },
+  {
+   "file": "public/audio/music/upbeat/bouncing.mp3",
+   "at": 46.224,
+   "from": 0,
+   "to": 37.185,
+   "fadeIn": 0.6,
+   "fadeOut": 0.8,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/horror/tension-in-the-air.mp3",
+   "at": 82.609,
+   "from": 0,
+   "to": 23.901,
+   "fadeIn": 0.6,
+   "fadeOut": 0.8,
+   "gain": 0.06
+  },
+  {
+   "file": "public/audio/music/synthwave/50-over-the-speed-limit.mp3",
+   "at": 105.71,
+   "from": 0,
+   "to": 20.307,
+   "fadeIn": 0.6,
+   "fadeOut": 0.8,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/horror/tragedy-waiting-to-happen.mp3",
+   "at": 125.217,
+   "from": 0,
+   "to": 8.647,
+   "fadeIn": 0.6,
+   "fadeOut": 0.8,
+   "gain": 0.06
+  },
+  {
+   "file": "public/audio/music/calm/love.mp3",
+   "at": 133.064,
+   "from": 0,
+   "to": 22.052,
+   "fadeIn": 0.6,
+   "fadeOut": 0.8,
+   "gain": 0.06
+  },
+  {
+   "file": "public/audio/music/lofi/autumn.mp3",
+   "at": 154.316,
+   "from": 0,
+   "to": 27.244,
+   "fadeIn": 0.6,
+   "fadeOut": 2.2,
+   "gain": 0.06
+  }
+ ],
+ "beds": [
+  {
+   "file": "public/v74/sfx/river.wav",
+   "from": 46.224,
+   "to": 60.337,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/ambience/water-02",
+   "from": 87.256,
+   "to": 105.71,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/ambience/water-02",
+   "from": 118.792,
+   "to": 163.506,
+   "vol": 0.14
+  }
+ ],
+ "sfx": [
+  {
+   "id": "sfx/magic/sparkle",
+   "at": 1.2,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/pop/pop-1",
+   "at": 1.9,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/pop/pop-2",
+   "at": 3.2,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/pop/pop-3",
+   "at": 5.719,
+   "vol": 0.12
+  },
+  {
+   "file": "public/v74/sfx/horn.wav",
+   "at": 16.257,
+   "vol": 0.1,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v74/sfx/horn.wav",
+   "at": 17.457,
+   "vol": 0.08,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v74/sfx/jet-1.wav",
+   "at": 26.125,
+   "vol": 0.08,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v74/sfx/crowd.wav",
+   "at": 31.053,
+   "vol": 0.1,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/magic/sparkle-rise",
+   "at": 36.355,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/pop/pop-4",
+   "at": 37.555,
+   "vol": 0.2
+  },
+  {
+   "file": "public/v74/sfx/horn.wav",
+   "at": 42.964,
+   "vol": 0.06,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v74/sfx/laugh.wav",
+   "at": 43.743,
+   "vol": 0.14,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v74/sfx/jet-1.wav",
+   "at": 65.641,
+   "vol": 0.14,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/whoosh/fast-bright",
+   "at": 66.841,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/whoosh/soft-short",
+   "at": 70.365,
+   "vol": 0.12
+  },
+  {
+   "file": "public/v74/sfx/plane.wav",
+   "at": 76.751,
+   "vol": 0.12,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/whoosh/double",
+   "at": 80.143,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/explosion/explosion",
+   "at": 84.311,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/whoosh/stutter",
+   "at": 85.111,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/water/splash-06",
+   "at": 90.142,
+   "vol": 0.22
+  },
+  {
+   "id": "sfx/water/splash-15",
+   "at": 90.292,
+   "vol": 0.18
+  },
+  {
+   "file": "public/v74/sfx/engine.wav",
+   "at": 94.824,
+   "vol": 0.06,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v74/sfx/jet-1.wav",
+   "at": 99.93,
+   "vol": 0.06,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/magic/sparkle",
+   "at": 107.21,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/water/splash-10",
+   "at": 108.21,
+   "vol": 0.18
+  },
+  {
+   "file": "public/v74/sfx/engine.wav",
+   "at": 109.156,
+   "vol": 0.048,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v74/sfx/horn.wav",
+   "at": 115.724,
+   "vol": 0.1,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v74/sfx/horn.wav",
+   "at": 116.524,
+   "vol": 0.08,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/scifi/engine-circular-000",
+   "at": 126.017,
+   "vol": 0.06
+  },
+  {
+   "id": "sfx/water/splash-15",
+   "at": 130.141,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/impact/metal-heavy-002",
+   "at": 152.057,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/water/splash-09",
+   "at": 155.016,
+   "vol": 0.12
+  },
+  {
+   "file": "public/v74/sfx/applause.wav",
+   "at": 164.106,
+   "vol": 0.14,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v74/sfx/crowd.wav",
+   "at": 164.106,
+   "vol": 0.08,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v74/sfx/laugh.wav",
+   "at": 170.745,
+   "vol": 0.08,
+   "peak": 0.02
+  }
+ ]
+}
