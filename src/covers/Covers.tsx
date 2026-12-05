@@ -128,5 +128,7 @@ export const CoversCompositions: React.FC = () => (
       defaultProps={{ img: "v74/img/29.jpg", fx: 0.42, kicker: "مامانم بزرگ‌ترین جتِ دنیاست…", hook: "من فقط یه یدک‌کشِ کوچولوام!", hl: "کوچولوام!", title: "یدک‌کش", emoji: "🚤", accent: "#3FD0FF", deep: "#041427" }} />
     <Composition id="V75-Cover" component={CoverPro} durationInFrames={1} fps={30} width={W} height={H}
       defaultProps={{ img: "v75/img/11.jpg", fx: 0.53, zoom: 0.92, kicker: "هر بابایی فقط صد تا جوک داره…", hook: "بابای من فقط ۳ تا جوک مونده!", hl: "۳ تا", title: "صد تا جوک", emoji: "👔", accent: "#9BE33B", deep: "#0d1606" }} />
+    <Composition id="V76-Cover" component={CoverPro} durationInFrames={1} fps={30} width={W} height={H}
+      defaultProps={{ img: "v76/img/31.jpg", fx: 0.6, zoom: 0.92, kicker: "ماشینِ مامان لبِ دره گیر کرد…", hook: "و من برعکس دویدم!", hl: "برعکس", title: "کِشِ مامان", emoji: "🏠", accent: "#FF4A4A", deep: "#1a0707" }} />
   </>
 );

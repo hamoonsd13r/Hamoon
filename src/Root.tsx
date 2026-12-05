@@ -103,6 +103,7 @@ import { V72Compositions } from "./v72/Video";
 import { V73Compositions } from "./v73/Video";
 import { V74Compositions } from "./v74/Video";
 import { V75Compositions } from "./v75/Video";
+import { V76Compositions } from "./v76/Video";
 import { CoversCompositions } from "./covers/Covers";
 import { V14 } from "./v14/Video";
 
@@ -237,6 +238,7 @@ export const RemotionRoot: React.FC = () => {
       <V73Compositions />
       <V74Compositions />
       <V75Compositions />
+      <V76Compositions />
       <CoversCompositions />
     </>
   );
