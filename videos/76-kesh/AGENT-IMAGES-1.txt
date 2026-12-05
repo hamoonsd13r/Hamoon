@@ -1,0 +1,40 @@
+You are my storyboard artist. Create 15 still images for one animated short, in this exact order, one image per scene. This is PART 1 of 2.
+
+GLOBAL RULES (apply to every image):
+- Style: 2D STICKMAN cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- THE WORLD: a small cosy suburban town with mountains behind it. Every kid is tied to their mom by THE BAND: a thin stretchy rubber cord from the kid's wrist to the mom's wrist, running along the streets. Normally it is soft pink and only faintly glowing; when it is stretched tight it glows BRIGHT RED and hums.
+- PLACES that repeat: a white WATER TOWER on four metal legs at the end of town; a small BAKERY with a blank round sign on a pole; a pink HAIR SALON; a PLAYGROUND with monkey bars and a sandbox; an OLD WOODEN BRIDGE over a deep rocky GORGE at the end of our street; a blank TOWN ENTRANCE SIGN on the road out of town.
+- Frame: horizontal 16:9, cinematic.
+- Keep the same characters identical in every image.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words on signs, the water tower, shops, trucks or the car; no watermark.
+
+CHARACTERS:
+- THE BOY (narrator): 11 years old, spiky black hair, red t-shirt, blue jeans, white sneakers. Brave, a bit mischievous.
+- BITA: his 6-year-old sister, dark bob haircut with a big pink bow, purple dress.
+- MOM: brown hair in a messy bun, light-blue sweater, jeans. Warm, calm, kind.
+- GRANDMA: small old lady, grey hair in pink hair curlers, round glasses, a lilac cardigan. Knowing little smile.
+- DANIAL: a chubby neighbour boy with a green cap.
+- DANIAL'S MOM: pink hair curlers and a black salon cape.
+- THE REZAEI FAMILY: a mom in a striped folding lawn chair and her SEVEN small kids.
+- MOM'S CAR: a small bright-green hatchback.
+
+SCENES:
+01. Close-up: a kid's small wrist and a mom's wrist joined by THE BAND, the thin pink stretchy cord, glowing softly. Warm and magical.
+02. High wide view over the town: a mom standing on her porch, the pink cord running down the street, block after block, to her kid playing far away.
+03. Close-up of THE BAND stretched completely tight, glowing BRIGHT RED and vibrating, little sparks of light along it.
+04. Funny: a kid flying through the air with arms flailing, while the mom at the other end of the cord stands planted firmly on the sidewalk, not moving at all, sipping tea.
+05. A teenager's 18th birthday party: cake with candles (no numbers), and the pink cord between him and his mom snapping in two with a little spark; everyone cheering.
+06. A baby in a diaper standing at the edge of the front-yard fence, the cord already tight and red behind him, pouting because he can't go further. Funny.
+07. Hide and seek: five kids "hiding" inside one tiny front yard behind a bush, a trash can and a garden gnome, their cords obviously leading to every hiding spot. Funny.
+09. THE BOY standing proudly at the edge of town with hands on hips, his cord stretching back behind him; far ahead, the WATER TOWER at the end of the street.
+10. THE BOY touching one leg of the WATER TOWER with one finger, a mischievous grin, his cord glowing red and tight.
+12. THE BOY looking down at his wrist with a worried face as his cord gives two little tugs (small motion lines on the cord).
+13. BITA standing next to the BAKERY sign pole, her cord tight and red behind her, pouting with arms crossed.
+14. BITA sitting on the curb, chin in her hands, staring far away at the WATER TOWER, curious and dreamy.
+15. Split image: left, MOM in the kitchen looking upset; right, GRANDMA in her own living room with pink curlers, already holding an old phone to her ear with a knowing smile.
+16. A stormy afternoon: dark clouds, heavy rain, MOM in a raincoat getting into her small bright-green car in front of the house.
+17. The OLD WOODEN BRIDGE over the deep rocky GORGE in the storm, lightning in the sky, the small green car driving onto it.
+
+IMPORTANT: the scene numbers skip on purpose (the missing scenes are made as videos). Keep each image's number exactly as written above and name the files with those numbers: 01, 02, 03, 04, 05, 06, 07, 09, 10, 12, 13, 14, 15, 16, 17.
+Deliver these 15 images, each 16:9, no text.

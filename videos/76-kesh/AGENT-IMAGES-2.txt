@@ -1,0 +1,41 @@
+You are my storyboard artist. Create 16 still images for one animated short, in this exact order, one image per scene. This is PART 2 of 2.
+
+GLOBAL RULES (apply to every image):
+- Style: 2D STICKMAN cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- THE WORLD: a small cosy suburban town with mountains behind it. Every kid is tied to their mom by THE BAND: a thin stretchy rubber cord from the kid's wrist to the mom's wrist, running along the streets. Normally it is soft pink and only faintly glowing; when it is stretched tight it glows BRIGHT RED and hums.
+- PLACES that repeat: a white WATER TOWER on four metal legs at the end of town; a small BAKERY with a blank round sign on a pole; a pink HAIR SALON; a PLAYGROUND with monkey bars and a sandbox; an OLD WOODEN BRIDGE over a deep rocky GORGE at the end of our street; a blank TOWN ENTRANCE SIGN on the road out of town.
+- Frame: horizontal 16:9, cinematic.
+- Keep the same characters identical in every image.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words on signs, the water tower, shops, trucks or the car; no watermark.
+
+CHARACTERS:
+- THE BOY (narrator): 11 years old, spiky black hair, red t-shirt, blue jeans, white sneakers. Brave, a bit mischievous.
+- BITA: his 6-year-old sister, dark bob haircut with a big pink bow, purple dress.
+- MOM: brown hair in a messy bun, light-blue sweater, jeans. Warm, calm, kind.
+- GRANDMA: small old lady, grey hair in pink hair curlers, round glasses, a lilac cardigan. Knowing little smile.
+- DANIAL: a chubby neighbour boy with a green cap.
+- DANIAL'S MOM: pink hair curlers and a black salon cape.
+- THE REZAEI FAMILY: a mom in a striped folding lawn chair and her SEVEN small kids.
+- MOM'S CAR: a small bright-green hatchback.
+
+SCENES:
+19. THE BOY at the living-room window during the storm, his cord tugging hard and glowing red, his face frightened.
+20. At the far side of the GORGE, fire trucks stuck behind the broken bridge, firemen in yellow coats looking across helplessly, rain.
+21. Inside the tilted green car: MOM pushing a jammed door, the car hanging over the edge of the gorge, rain on the windows. Tense.
+23. Through the rainy windshield of the tilted car, MOM waving with a brave little smile so the kids won't be scared.
+24. BITA pressing her face and hands against the rainy window, crying out for her mom.
+25. Flashback, sunny day: DANIAL at the playground, hugging the monkey bars with arms and legs, his cord stretched tight and glowing red behind him, refusing to let go. Funny.
+27. THE BOY in the rain with a sudden determined look, fists clenched, an idea in his eyes.
+28. THE BOY running down the rainy street the wrong way, away from home, BITA running behind him.
+29. BITA hugging the BAKERY sign pole with both arms and legs, eyes shut tight, her cord glowing red.
+31. Close-up: THE BOY hugging a leg of the WATER TOWER with both arms, his feet lifted off the ground, the cord behind him glowing bright red, stretched like a slingshot. Dramatic.
+32. Close-up: THE BOY's gloved fingers slipping down the metal leg of the tower, rain drops, strain.
+35. At the foot of the WATER TOWER: MOM landed flat on top of THE BOY, both dazed with swirly eyes, rain stopping. Funny and relieved.
+36. Close-up of MOM's other wrist: a SECOND cord, old, thin and faded, still glowing softly.
+37. Wide view: the second thin cord running from the WATER TOWER, past a small house, all the way down the road to the TOWN ENTRANCE SIGN, evening light after the storm.
+38. GRANDMA with her pink hair curlers hugging the TOWN ENTRANCE SIGN post with both arms, her thin old cord glowing, the road and mountains behind her.
+39. Close-up of GRANDMA waving sweetly at us with a knowing smile, curlers in her hair, the storm clearing into a golden sunset.
+
+IMPORTANT: the scene numbers skip on purpose (the missing scenes are made as videos). Keep each image's number exactly as written above and name the files with those numbers: 19, 20, 21, 23, 24, 25, 27, 28, 29, 31, 32, 35, 36, 37, 38, 39.
+Deliver these 16 images, each 16:9, no text.

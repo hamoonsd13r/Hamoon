@@ -1,0 +1,34 @@
+You are my animator. Create 10 short video clips for one animated short, one clip per scene, in this exact order. Each clip is 4 seconds long, horizontal 16:9.
+
+GLOBAL RULES (apply to every clip):
+- Style: 2D STICKMAN cartoon animation, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- THE WORLD: a small cosy suburban town with mountains behind it. Every kid is tied to their mom by THE BAND: a thin stretchy rubber cord from the kid's wrist to the mom's wrist, running along the streets. Normally it is soft pink and only faintly glowing; when it is stretched tight it glows BRIGHT RED and hums.
+- PLACES that repeat: a white WATER TOWER on four metal legs at the end of town; a small BAKERY with a blank round sign on a pole; a pink HAIR SALON; a PLAYGROUND with monkey bars and a sandbox; an OLD WOODEN BRIDGE over a deep rocky GORGE at the end of our street; a blank TOWN ENTRANCE SIGN on the road out of town.
+- Frame: horizontal 16:9, cinematic. Smooth, lively cartoon motion; one clear action per clip.
+- Keep the same characters identical in every clip.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words on signs, the water tower, shops, trucks or the car; no subtitles, no watermark. No speech and no music (silent clips).
+
+CHARACTERS:
+- THE BOY (narrator): 11 years old, spiky black hair, red t-shirt, blue jeans, white sneakers. Brave, a bit mischievous.
+- BITA: his 6-year-old sister, dark bob haircut with a big pink bow, purple dress.
+- MOM: brown hair in a messy bun, light-blue sweater, jeans. Warm, calm, kind.
+- GRANDMA: small old lady, grey hair in pink hair curlers, round glasses, a lilac cardigan. Knowing little smile.
+- DANIAL: a chubby neighbour boy with a green cap.
+- DANIAL'S MOM: pink hair curlers and a black salon cape.
+- THE REZAEI FAMILY: a mom in a striped folding lawn chair and her SEVEN small kids.
+- MOM'S CAR: a small bright-green hatchback.
+
+CLIPS (keep these numbers and name the files 00.mp4, 08.mp4, 11.mp4, 18.mp4, 22.mp4, 26.mp4, 30.mp4, 33.mp4, 34.mp4, 40.mp4):
+00. THE BOY runs across a green lawn, his pink cord stretches behind him and turns bright red; with a big elastic BOING he is yanked off his feet and flies backwards through the air. Funny.
+08. THE REZAEI FAMILY: seven small kids sprint toward an ice-cream truck, their seven cords tighten, and their mom, still sitting in her striped folding lawn chair, gets dragged down the middle of the street behind them. Very funny.
+11. THE BOY touches the leg of the WATER TOWER, BOING, he flies backwards over the rooftops and lands softly in a laundry basket next to MOM, who calmly keeps folding a shirt and waves hello.
+18. In the storm, the OLD WOODEN BRIDGE cracks in the middle; the small green car slides to the broken edge and stops with its front wheels hanging over the deep gorge, rocking slightly. Tense.
+22. Firemen in yellow coats on the far side of the gorge throw ropes toward the tilted green car; the ropes fall short and drop into the gorge. Rain.
+26. Flashback, sunny: DANIAL'S MOM, in pink curlers and a black salon cape, is yanked out of the door of the pink HAIR SALON, flies through the air and lands bottom-first in the playground sandbox, sand splashing. Very funny.
+30. THE BOY sprints down the rainy street past the houses, his cord stretching longer and glowing redder, reaches the WATER TOWER and hugs its leg with both arms as the cord pulls tight.
+33. The tilted green car rocks; suddenly the back window bursts and MOM shoots out of it like a slingshot, flying up into the sky, while the empty car tips and falls into the gorge.
+34. MOM flies high over the rooftops of the town, over the bakery and the pink hair salon, arms spread wide, a red cord trailing from her wrist, rain clearing. Epic and funny.
+40. Evening, cosy living room: GRANDMA in her pink curlers sits back in her armchair, picks up a shirt from a laundry basket and folds it, humming, with a knowing smile. Warm ending.
+
+Deliver these 10 clips in this exact order, each 4 seconds, 16:9, silent, no text.
