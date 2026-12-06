@@ -1,0 +1,33 @@
+You are my animator. Create 10 short video clips for one animated short, one clip per scene, in this exact order. Each clip is 4 seconds long, horizontal 16:9. This is PART 2 of 4.
+
+GLOBAL RULES (apply to every clip):
+- Style: 2D STICKMAN cartoon animation, bold clean black outlines, flat cel shading with soft gradients, light film grain. Same style as our earlier stickman shorts.
+- Mood: SPOOKY but kid-friendly cartoon (like a fun creepy bedtime story). No blood, no gore, nothing graphic.
+- Colors: Halloween autumn palette: warm orange and purple at dusk, deep teal-blue at night, glowing jack-o'-lanterns, falling orange leaves.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line arms and legs, black mitten-like gloved hands.
+- THE WORLD: a small autumn town where EVERYONE wears a full Halloween costume ALL THE TIME (at school, at dinner, in bed). The face is usually visible through the costume's hood or hat.
+- Frame: horizontal 16:9, cinematic. Smooth, lively cartoon motion; one clear action per clip.
+- Keep the same characters identical in every clip.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words on signs, books, boards or photos; no subtitles, no watermark. No speech and no music (silent clips).
+
+CHARACTERS:
+- THE BOY (narrator): 11 years old, wears a round orange PUMPKIN costume (pumpkin-shaped body with carved-pumpkin lines) and a little green stem cap; his white stickman face is visible.
+- KIAN: his best friend, 11, PIRATE costume: black tricorn hat, eye patch, red-and-white striped shirt, wooden toy sword.
+- MOM: WITCH costume: tall pointy black hat, purple dress, kind but nervous.
+- DAD: a huge brown full-body BEAR SUIT with a big bear-head hood that he usually wears pulled over his face.
+- THE GHOST GIRL: a girl in a plain white bedsheet GHOST costume that covers her completely, with only two black oval eye holes; no zipper, no buttons, no seams.
+- THE TEACHER: a woman in a SKELETON costume (black suit with white bones), round glasses.
+
+CLIPS (keep these numbers and name the files 10.mp4, 11.mp4, 12.mp4, 13.mp4, 14.mp4, 15.mp4, 16.mp4, 17.mp4, 18.mp4, 19.mp4):
+10. THE TEACHER in her skeleton costume drops her lunch tray with a clatter and screams, reaching out toward KIAN.
+11. The cafeteria lights flicker and dim; strange bumps poke and scratch from INSIDE KIAN's costume fabric; KIAN's face is terrified. Spooky.
+12. KIAN desperately tries to pull his costume back on, but the fabric has gone stiff like wood and will not move.
+13. KIAN is gone: his empty pirate costume stands up by itself, hollow, the hat floating above it; the kids around gasp and lean back.
+14. Next day in the classroom: everyone acts normal, but one desk is empty; THE BOY stares at the empty chair where KIAN used to sit.
+15. KIAN's parents (in costumes) stand at their front door, shrugging with blank smiles and shaking their heads; THE BOY holds KIAN's pirate hat, shocked.
+16. Night: THE BOY sits alone on his bed, holding KIAN's tricorn hat in his lap, looking sadly out of the moonlit window.
+17. A town street: some people wear very OLD costumes, faded colors, many sewn patches and stitches; THE BOY watches them pass, puzzled.
+18. An old man in a faded, heavily patched costume turns and gives THE BOY a slow, too-sweet smile, patting his worn costume.
+19. The classroom door creaks open and THE GHOST GIRL glides in, in her plain white sheet; every kid turns to look; THE TEACHER looks away.
+
+Deliver these 10 clips in this exact order, each 4 seconds, 16:9, silent, no text.
