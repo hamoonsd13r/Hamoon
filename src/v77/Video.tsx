@@ -74,7 +74,7 @@ const RAW: [string, number, O?][] = [
   ["37", cut(S(42)), { vid: -1 }],                                              // L42 «that was your last shout»
   ["38", cut(S(43)), { vid: -1 }],                                              // L43 the mansion into the duck pond
   ["39", cut(S(44)), { vid: -1 }],                                              // L44 «help!» in duck pajamas
-  ["33e", cut(S(45)), { z: [1.0, 1.12], f: [0.5, 0.4] }],                      // L45 the world heard me too
+  ["33", cut(S(45)), { vid: -1, trim: 1.2 }],                                    // L45 the world heard me too
   ["40", cut(S(46)), { vid: -1 }],                                              // L46 pizza trucks lined up
   ["41", cut(S(47)), { vid: -1 }],                                              // L47 I finally got my pizza
 ];
