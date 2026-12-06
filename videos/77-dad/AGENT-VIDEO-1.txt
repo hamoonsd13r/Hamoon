@@ -1,0 +1,38 @@
+You are my animator. Create 16 short video clips for one animated short, one clip per scene, in this exact order. Each clip is 4 seconds long, horizontal 16:9. This is PART 1 of 2.
+
+GLOBAL RULES (apply to every clip):
+- Style: 2D STICKMAN cartoon animation, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- THE WORLD: everyone has only three SHOUTS that the whole planet hears. When someone shouts, a GIANT glowing semi-transparent image of their face appears in the sky above everything, with soft ripple rings of light around it. Above each person's head float THREE tiny glowing orbs (their shouts); a used shout is a dark, empty orb.
+- PLACES that repeat: a small cosy town in a valley; on the hill above it an OLD STONE DAM holding a big lake; across the valley a grassy HILL; a duck pond in the park.
+- SODA: shiny red cans with completely BLANK labels.
+- Frame: horizontal 16:9, cinematic. Smooth, lively cartoon motion; one clear action per clip.
+- Keep the same characters identical in every clip.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words on signs, cans, trucks, boxes or banknotes; no subtitles, no watermark. No speech and no music (silent clips).
+
+CHARACTERS:
+- THE BOY (narrator): 10 years old, messy brown hair, an orange t-shirt with a small pizza-slice picture on it, blue shorts, sneakers. He has only ONE glowing orb left (two dark ones).
+- ARIN: his best friend, 10, spiky black hair, a green t-shirt, jeans.
+- MR. GHAPZADEH: a tall skinny rich man, tall black top hat, thin curly black mustache, shiny purple suit, gold chain, smug grin.
+- MOM: the boy's mom, short curly hair, red sweater.
+- ARIN'S DAD: chubby, bald, friendly.
+
+CLIPS (keep these numbers and name the files 01.mp4, 02.mp4, 03.mp4, 05.mp4, 06.mp4, 07.mp4, 08.mp4, 09.mp4, 10.mp4, 12.mp4, 13.mp4, 14.mp4, 15.mp4, 17.mp4, 18.mp4, 19.mp4):
+01. Night around the world: people asleep in their beds in different houses; little sound-wave lines ripple through the air and all their eyes pop wide open at the same moment. Funny.
+02. A city at dusk: a GIANT glowing face of a shouting woman fades in across the sky with ripple rings of light; people in the streets stop walking and point up.
+03. A stickman standing alone; the three tiny orbs above his head go dark one after another, pop, pop, pop; he looks up at them, then a zipper closes over his mouth. Funny-sad.
+05. Early morning: a news man in a suit on a rooftop takes a breath and shouts into the sunrise sky; below, people on balconies sip coffee and nod along.
+06. An Olympic stadium: an official raises his arm and shouts, his giant face flashes in the sky, and the runners explode off the starting line.
+07. A sunny beach city: a man in a yellow shirt shouts desperately into the sky, waving his arms, his keys jingling in his raised hand; his giant panicked face appears in the sky. Funny.
+08. People on the beach look up at the giant face of the key man, then burst out laughing and facepalm; one points at the keys in his hand. Funny.
+09. THE BOY in his bedroom looks up at the three orbs over his head: he taps the one that still glows, the two dark ones flicker sadly. Thoughtful.
+10. Flashback: five-year-old THE BOY with a gap in his teeth proudly holds up a tiny tooth and shouts; his small proud face pops up in the sky.
+12. Around the world: a long line of sad people shuffles forward at a pizza shop; the cook shows an empty pizza box and shrugs. Funny.
+13. School yard: kids point and laugh at THE BOY, one kid holds a pizza slice up next to his face; THE BOY blushes and pulls his t-shirt over his face.
+14. THE BOY and ARIN sit on a garden wall at sunset; ARIN looks up at his ONE glowing orb, puts his hand on his heart and nods, serious and proud.
+15. MR. GHAPZADEH's long shiny purple limousine rolls into town; he leans out of the window with a smug grin and tips his top hat.
+17. The sky fills with more and more giant floating faces, each holding up a red soda can; down on the street people walk with their heads down, covering their ears.
+18. On the OLD STONE DAM a crane lifts the big bronze warning bell away; MR. GHAPZADEH points and directs, the bell swinging and ringing one last time.
+19. MR. GHAPZADEH steps out onto the balcony of his huge purple mansion built on top of the OLD STONE DAM, sips a red soda and admires the view of the town below.
+
+Deliver these 16 clips in this exact order, each 4 seconds, 16:9, silent, no text.
