@@ -1,0 +1,32 @@
+You are my animator. Create 10 short video clips for one animated short, one clip per scene, in this exact order. Each clip is 4 seconds long, horizontal 16:9.
+
+GLOBAL RULES (apply to every clip):
+- Style: 2D STICKMAN cartoon animation, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- THE WORLD: everyone has only three SHOUTS that the whole planet hears. When someone shouts, a GIANT glowing semi-transparent image of their face appears in the sky above everything, with soft ripple rings of light around it. Above each person's head float THREE tiny glowing orbs (their shouts); a used shout is a dark, empty orb.
+- PLACES that repeat: a small cosy town in a valley; on the hill above it an OLD STONE DAM holding a big lake; across the valley a grassy HILL; a duck pond in the park.
+- SODA: shiny red cans with completely BLANK labels.
+- Frame: horizontal 16:9, cinematic. Smooth, lively cartoon motion; one clear action per clip.
+- Keep the same characters identical in every clip.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words on signs, cans, trucks, boxes or banknotes; no subtitles, no watermark. No speech and no music (silent clips).
+
+CHARACTERS:
+- THE BOY (narrator): 10 years old, messy brown hair, an orange t-shirt with a small pizza-slice picture on it, blue shorts, sneakers. He has only ONE glowing orb left (two dark ones).
+- ARIN: his best friend, 10, spiky black hair, a green t-shirt, jeans.
+- MR. GHAPZADEH: a tall skinny rich man, tall black top hat, thin curly black mustache, shiny purple suit, gold chain, smug grin.
+- MOM: the boy's mom, short curly hair, red sweater.
+- ARIN'S DAD: chubby, bald, friendly.
+
+CLIPS (keep these numbers and name the files 00.mp4, 04.mp4, 11.mp4, 16.mp4, 22.mp4, 27.mp4, 30.mp4, 33.mp4, 35.mp4, 41.mp4):
+00. A stickman on a town square takes a huge deep breath and shouts with his mouth wide open; a giant glowing image of his face rises into the sky with ripple rings of light, and everyone around stops and looks up.
+04. A hospital room: a dad holds up his newborn baby girl and shouts with joy; through the window his giant happy face appears in the sky and people outside throw their arms up cheering.
+11. Dinner table, flashback: seven-year-old THE BOY jumps up on his chair and shouts with all his might; his giant face pops up in the night sky outside the window; MOM covers her face.
+16. MR. GHAPZADEH hands a stack of plain green banknotes to a man, who then shouts at the sky; the man's giant face appears in the sky holding up a red soda can; MR. GHAPZADEH twirls his mustache.
+22. ARIN squeezes his eyes shut and shouts with a pained face, like getting an injection; his giant face appears in the sky holding a red soda can, and his last orb above his head goes dark.
+27. Night: THE BOY in pajamas runs down the dark street, knocking hard on one door after another; no lights turn on anywhere.
+30. Close-up of the OLD STONE DAM wall at night: the crack zigzags wider and wider, little jets of water spurting out, pebbles falling. Tense.
+33. On the night street THE BOY cups his hands around his mouth and shouts with all his might; his giant glowing face rises over the sleeping town with ripple rings of light; his last orb goes dark.
+35. The OLD STONE DAM bursts; a huge wall of water rushes down the valley toward the empty town. Epic.
+41. Sunny morning on the HILL: THE BOY and ARIN sit on the grass and bite into giant pizza slices, cheese stretching, both laughing happily. Warm ending.
+
+Deliver these 10 clips in this exact order, each 4 seconds, 16:9, silent, no text.

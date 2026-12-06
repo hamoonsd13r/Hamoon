@@ -1,0 +1,39 @@
+You are my storyboard artist. Create 16 still images for one animated short, in this exact order, one image per scene. This is PART 1 of 2.
+
+GLOBAL RULES (apply to every image):
+- Style: 2D STICKMAN cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- THE WORLD: everyone has only three SHOUTS that the whole planet hears. When someone shouts, a GIANT glowing semi-transparent image of their face appears in the sky above everything, with soft ripple rings of light around it. Above each person's head float THREE tiny glowing orbs (their shouts); a used shout is a dark, empty orb.
+- PLACES that repeat: a small cosy town in a valley; on the hill above it an OLD STONE DAM holding a big lake; across the valley a grassy HILL; a duck pond in the park.
+- SODA: shiny red cans with completely BLANK labels.
+- Frame: horizontal 16:9, cinematic.
+- Keep the same characters identical in every image.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words on signs, cans, trucks, boxes or banknotes; no watermark.
+
+CHARACTERS:
+- THE BOY (narrator): 10 years old, messy brown hair, an orange t-shirt with a small pizza-slice picture on it, blue shorts, sneakers. He has only ONE glowing orb left (two dark ones).
+- ARIN: his best friend, 10, spiky black hair, a green t-shirt, jeans.
+- MR. GHAPZADEH: a tall skinny rich man, tall black top hat, thin curly black mustache, shiny purple suit, gold chain, smug grin.
+- MOM: the boy's mom, short curly hair, red sweater.
+- ARIN'S DAD: chubby, bald, friendly.
+
+SCENES:
+01. Night around the world: people asleep in their beds in different houses, their eyes popping wide open at the same moment, little sound-wave lines in the air. Funny.
+02. A city at dusk: a GIANT glowing face of a shouting woman in the sky with ripple rings of light, everyone in the streets stopping and pointing up.
+03. A sad stickman standing alone, the three tiny orbs above his head all dark and empty, his mouth zipped shut. Funny-sad.
+05. Early morning: a news man in a suit standing on a rooftop shouting into the sky at sunrise; below, people on balconies listen with coffee cups.
+06. An Olympic stadium full of people: runners crouched at the starting line, an official raising his arm, his giant face glowing in the sky above the stadium.
+07. A sunny beach city with mountains: a man in a yellow shirt shouting desperately into the sky, his keys clearly in his raised hand; his giant panicked face in the sky. Funny.
+08. People on the beach laughing and facepalming, pointing up at the giant face of the key man in the sky. Funny.
+09. THE BOY in his bedroom looking up at the three orbs over his head: one still glowing, two dark. Thoughtful.
+10. Flashback: THE BOY at five years old with a gap in his teeth, proudly holding up a tiny tooth and shouting, his small proud face in the sky.
+12. Around the world: long sad lines of people in front of pizza shops with empty display cases and stacks of empty pizza boxes. Funny.
+13. School yard: kids pointing and laughing at THE BOY, one kid holding up a pizza slice next to his face; THE BOY blushing.
+14. THE BOY and ARIN sitting on a garden wall at sunset; ARIN has ONE glowing orb left and holds his hand on his heart, serious and proud.
+15. MR. GHAPZADEH arriving in town in a long shiny purple limousine, leaning out of the window with a smug grin, tipping his top hat.
+17. The sky full of many giant floating faces, each holding up a red soda can; down on the street people walk with their heads down, ignoring the sky, covering their ears.
+18. Workers on the OLD STONE DAM lowering the big bronze warning bell with a crane, MR. GHAPZADEH pointing and directing.
+19. MR. GHAPZADEH's huge purple mansion built right on top of the OLD STONE DAM, him on the balcony sipping a red soda, the town small below.
+
+IMPORTANT: the scene numbers skip on purpose (the missing scenes are made as videos). Keep each image's number exactly as written above and name the files with those numbers: 01, 02, 03, 05, 06, 07, 08, 09, 10, 12, 13, 14, 15, 17, 18, 19.
+Deliver these 16 images, each 16:9, no text.

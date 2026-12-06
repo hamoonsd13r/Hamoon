@@ -1,0 +1,39 @@
+You are my storyboard artist. Create 16 still images for one animated short, in this exact order, one image per scene. This is PART 2 of 2.
+
+GLOBAL RULES (apply to every image):
+- Style: 2D STICKMAN cartoon comic illustration, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- THE WORLD: everyone has only three SHOUTS that the whole planet hears. When someone shouts, a GIANT glowing semi-transparent image of their face appears in the sky above everything, with soft ripple rings of light around it. Above each person's head float THREE tiny glowing orbs (their shouts); a used shout is a dark, empty orb.
+- PLACES that repeat: a small cosy town in a valley; on the hill above it an OLD STONE DAM holding a big lake; across the valley a grassy HILL; a duck pond in the park.
+- SODA: shiny red cans with completely BLANK labels.
+- Frame: horizontal 16:9, cinematic.
+- Keep the same characters identical in every image.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words on signs, cans, trucks, boxes or banknotes; no watermark.
+
+CHARACTERS:
+- THE BOY (narrator): 10 years old, messy brown hair, an orange t-shirt with a small pizza-slice picture on it, blue shorts, sneakers. He has only ONE glowing orb left (two dark ones).
+- ARIN: his best friend, 10, spiky black hair, a green t-shirt, jeans.
+- MR. GHAPZADEH: a tall skinny rich man, tall black top hat, thin curly black mustache, shiny purple suit, gold chain, smug grin.
+- MOM: the boy's mom, short curly hair, red sweater.
+- ARIN'S DAD: chubby, bald, friendly.
+
+SCENES:
+20. A stormy night: the roof of ARIN's small house is ripped off by the wind and flies away, ARIN and his family huddled inside, lightning.
+21. The next morning: MR. GHAPZADEH at the door of ARIN's roofless house, holding out a fat stack of plain green banknotes, smiling; ARIN's family looking worried.
+23. MR. GHAPZADEH looking down at THE BOY with disgust, waving him away with one gloved hand; THE BOY looking small.
+24. Night, 3 AM: THE BOY waking up in bed, eyes wide, moonlight, a single water drop falling in the foreground.
+25. View from THE BOY's window at night: the OLD STONE DAM on the hill above in moonlight, a dark crack across its wall with water seeping out.
+26. Wide night view: the whole town asleep in the valley below the cracked dam, all windows dark; ARIN's small house is the closest to the dam.
+28. THE BOY in pajamas pounding with both fists on the huge front door of MR. GHAPZADEH's purple mansion at night.
+29. MR. GHAPZADEH in the doorway in a nightcap and yellow pajamas with little duck prints, yawning hugely and waving the boy off. Funny.
+31. THE BOY alone in the dark street, with a thought bubble: his own face small in the sky while people in their beds just roll over and keep sleeping.
+32. THE BOY with a sudden idea, eyes sparkling, a thought bubble with a big steaming pizza.
+34. Night town: every window lighting up, people in pajamas running up the grassy HILL holding forks; ARIN's DAD running with only a towel around his waist. Very funny.
+36. On the HILL at night: THE BOY gripping ARIN's arm and pulling him up, a wall of flood water stopped just one step below their feet, the crowd behind them. Dramatic.
+37. Dawn on the HILL: ARIN looking at THE BOY with grateful eyes; THE BOY shrugging with a small smile, his last orb now dark.
+38. The purple mansion floating down the flood with MR. GHAPZADEH on its roof in his duck pajamas, splashing down into the park duck pond, ducks flying away. Very funny.
+39. MR. GHAPZADEH in the duck pond shouting for help, his giant face in the sky wearing the nightcap; people on the hill laughing.
+40. Sunrise: an endless line of colourful pizza delivery trucks (no text on them) driving up the HILL road, people cheering and waving.
+
+IMPORTANT: the scene numbers skip on purpose (the missing scenes are made as videos). Keep each image's number exactly as written above and name the files with those numbers: 20, 21, 23, 24, 25, 26, 28, 29, 31, 32, 34, 36, 37, 38, 39, 40.
+Deliver these 16 images, each 16:9, no text.
