@@ -1,63 +1,51 @@
-Create ONE continuous animated short film, 3 minutes long (180 seconds), horizontal 16:9, made of the 40 scenes below in this exact order. Each scene lasts about 4.5 seconds; follow the timestamps. Use smooth cuts between scenes and keep the story flowing.
+Make ONE continuous 3-minute (180 s) animated short, 16:9, with these 40 scenes in order, about 4.5 s each (start times given), smooth cuts.
 
-GLOBAL RULES (apply to the whole video):
-- Style: 2D STICKMAN cartoon animation, bold clean black outlines, flat cel shading with soft gradients, light film grain. Same style as our earlier stickman shorts.
-- Mood: SPOOKY but kid-friendly cartoon (like a fun creepy bedtime story). No blood, no gore, nothing graphic.
-- Colors: Halloween autumn palette: warm orange and purple at dusk, deep teal-blue at night, glowing jack-o'-lanterns, falling orange leaves.
-- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line arms and legs, black mitten-like gloved hands.
-- THE WORLD: a small autumn town where EVERYONE wears a full Halloween costume ALL THE TIME (at school, at dinner, in bed). The face is usually visible through the costume's hood or hat.
-- Frame: horizontal 16:9, cinematic. Smooth, lively cartoon motion; one clear action per scene.
-- Keep the same characters identical in every scene.
-- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words on signs, books, boards or photos; no subtitles, no watermark. No speech and no music (silent video; I add the narration later).
-
-CHARACTERS:
-- THE BOY (narrator): 11 years old, wears a round orange PUMPKIN costume (pumpkin-shaped body with carved-pumpkin lines) and a little green stem cap; his white stickman face is visible.
-- KIAN: his best friend, 11, PIRATE costume: black tricorn hat, eye patch, red-and-white striped shirt, wooden toy sword.
-- MOM: WITCH costume: tall pointy black hat, purple dress, kind but nervous.
-- DAD: a huge brown full-body BEAR SUIT with a big bear-head hood that he usually wears pulled over his face.
-- THE GHOST GIRL: a girl in a plain white bedsheet GHOST costume that covers her completely, with only two black oval eye holes; no zipper, no buttons, no seams.
-- THE TEACHER: a woman in a SKELETON costume (black suit with white bones), round glasses.
+RULES:
+- 2D STICKMAN cartoon, bold black outlines, flat cel shading, film grain. Spooky but kid-friendly: no blood, no gore.
+- Halloween palette: orange/purple dusk, teal-blue night, jack-o'-lanterns.
+- Stickmen: big white round head, big black eyes, thin stick limbs, black mitten hands.
+- A small town where EVERYONE always wears a full Halloween costume; faces visible through hoods.
+- Same characters throughout: BOY (11, orange PUMPKIN costume, green stem cap); KIAN (pirate: tricorn hat, eye patch, striped shirt); MOM (witch: pointy hat, purple dress); DAD (huge brown full-body BEAR SUIT, bear-head hood over his face); GHOST GIRL (plain white sheet, two black eye holes, no zipper); TEACHER (skeleton costume, glasses).
+- 16:9, silent, NO TEXT anywhere (no letters, numbers, subtitles, watermark).
 
 SCENES:
-01. [0:00.0–0:04.5] Dusk in the little autumn town: everyone walks the streets in full Halloween costumes, a vampire buys bread, a skeleton waters flowers, a school bus full of costumed kids passes; THE BOY in his pumpkin costume walks to school.
-02. [0:04.5–0:09.0] Family dinner at home: DAD in his bear suit (hood over his face), MOM in her witch costume and THE BOY in his pumpkin costume eat soup together at a candle-lit table, totally normal.
-03. [0:09.0–0:13.5] A cheerful parade of townspeople in different costumes passing the camera: a vampire with a cape, a skeleton, a giant fluffy animal costume, a mummy; they wave.
-04. [0:13.5–0:18.0] Close-up: MOM kneels and firmly zips THE BOY's pumpkin costume all the way up, then wags her finger at him, very serious.
-05. [0:18.0–0:22.5] Flashback, a younger THE BOY (5 years old, small pumpkin costume) asks a question; MOM quickly covers his mouth with her gloved hand, her eyes wide with fear.
-06. [0:22.5–0:27.0] Candle-lit kitchen: MOM kneels in front of the little boy, puts a finger on her lips and slowly shakes her head; the boy looks confused.
-07. [0:27.0–0:31.5] A busy school cafeteria full of kids in costumes eating lunch; THE BOY and KIAN sit together at a long table with lunch trays.
-08. [0:31.5–0:36.0] KIAN in his pirate costume sweats, fans himself with his hat and pulls at his collar, complaining that it is hot; THE BOY looks worried.
-09. [0:36.0–0:40.5] KIAN looks left and right, then slowly takes off his tricorn hat; nothing happens; he laughs and puts his feet up. Cheeky.
-10. [0:40.5–0:45.0] KIAN reaches for the collar of his pirate costume to pull it off; the whole cafeteria freezes, every costumed kid turns their head toward him, spoons stop in midair.
-11. [0:45.0–0:49.5] THE TEACHER in her skeleton costume drops her lunch tray with a clatter and screams, reaching out toward KIAN.
-12. [0:49.5–0:54.0] The cafeteria lights flicker and dim; strange bumps poke and scratch from INSIDE KIAN's costume fabric; KIAN's face is terrified. Spooky.
-13. [0:54.0–0:58.5] KIAN desperately tries to pull his costume back on, but the fabric has gone stiff like wood and will not move.
-14. [0:58.5–1:03.0] KIAN is gone: his empty pirate costume stands up by itself, hollow, the hat floating above it; the kids around gasp and lean back.
-15. [1:03.0–1:07.5] Next day in the classroom: everyone acts normal, but one desk is empty; THE BOY stares at the empty chair where KIAN used to sit.
-16. [1:07.5–1:12.0] KIAN's parents (in costumes) stand at their front door, shrugging with blank smiles and shaking their heads; THE BOY holds KIAN's pirate hat, shocked.
-17. [1:12.0–1:16.5] Night: THE BOY sits alone on his bed, holding KIAN's tricorn hat in his lap, looking sadly out of the moonlit window.
-18. [1:16.5–1:21.0] A town street: some people wear very OLD costumes, faded colors, many sewn patches and stitches; THE BOY watches them pass, puzzled.
-19. [1:21.0–1:25.5] An old man in a faded, heavily patched costume turns and gives THE BOY a slow, too-sweet smile, patting his worn costume.
-20. [1:25.5–1:30.0] The classroom door creaks open and THE GHOST GIRL glides in, in her plain white sheet; every kid turns to look; THE TEACHER looks away.
-21. [1:30.0–1:34.5] Close-up of THE GHOST GIRL: a plain seamless white sheet with two black eye holes, no zipper and no buttons anywhere; the fabric gently breathes.
-22. [1:34.5–1:39.0] Recess playground: THE BOY walks up to THE GHOST GIRL sitting alone on a swing; she leans close to his ear and whispers.
-23. [1:39.0–1:43.5] THE GHOST GIRL suddenly grabs THE BOY's arm with a sheet-covered hand and stares at him, intense and serious.
-24. [1:43.5–1:48.0] THE BOY's stomach drops: a thought bubble shows MOM in her witch costume and DAD in his bear suit, always in costume, even in old family photos.
-25. [1:48.0–1:52.5] Night: DAD sleeps in bed in his full bear suit with the bear hood pulled down over his face, snoring, MOM asleep next to him in her witch hat.
-26. [1:52.5–1:57.0] Night: THE BOY tiptoes into his parents' dark bedroom holding a flashlight; the beam lands on DAD's sleeping bear suit.
-27. [1:57.0–2:01.5] Close-up in the flashlight beam: the belly of the bear suit bulges and moves from underneath, as if something is crawling inside. Creepy.
-28. [2:01.5–2:06.0] DAD in the bear suit suddenly sits bolt upright in bed and points at the door, shouting; THE BOY jumps back.
-29. [2:06.0–2:10.5] THE BOY runs down the dark hallway; behind him the huge shadow of the bear follows along the wall.
-30. [2:10.5–2:15.0] THE BOY turns around: at the end of the hallway DAD in the bear suit stands completely still, backlit by a dim lamp. Creepy.
-31. [2:15.0–2:19.5] DAD slowly lifts his bear-head hood with both hands; underneath is ANOTHER real bear face, blinking. Creepy, not gory.
-32. [2:19.5–2:24.0] The second bear face leans very close to THE BOY and whispers; THE BOY trembles with his back against the wall.
-33. [2:24.0–2:28.5] THE BOY locks his bedroom door and makes a phone call; then cut to an old crooked costume shop at the edge of town at night, in fog.
-34. [2:28.5–2:33.0] Inside the old shop: hundreds of costumes hang from the ceiling like sleeping bats; THE GHOST GIRL stands beneath them and points to a dusty book on the counter.
-35. [2:33.0–2:37.5] The dusty book opens: page after page of very old sepia photos of townspeople in costumes (no text), dust flying up.
-36. [2:37.5–2:42.0] THE BOY finds an old sepia photo of HIMSELF wearing a completely different costume (a wolf); he gasps, frozen.
-37. [2:42.0–2:46.5] THE GHOST GIRL explains: an illustration-like shadow picture of a glowing creature curled up under a person's costume, the costume wrapped around it like chains.
-38. [2:46.5–2:51.0] THE BOY looks down at his gloved hands: his fingers slowly twist and stretch, looking strange, not his own. Creepy.
-39. [2:51.0–2:55.5] The shop door slams shut by itself; hundreds of hanging empty costumes slowly turn to face THE BOY at the same time.
-40. [2:55.5–3:00.0] In the shop window, THE BOY's reflection smiles widely while the real boy does not; slowly the reflection reaches for the zipper on its own pumpkin costume. Creepy ending.
-
-The video must be exactly 3 minutes (180 seconds), 16:9, silent, no text anywhere, the same characters in every scene.
+0:00 Dusk town: everyone in costumes doing daily life; Boy walks to school.
+0:04 Family dinner: Dad (bear), Mom (witch), Boy eat soup by candlelight.
+0:09 Parade of costumes: vampire, skeleton, giant fluffy animal, mummy; they wave.
+0:13 Mom zips Boy's costume all the way up and wags her finger, serious.
+0:18 Flashback: little Boy asks something; Mom quickly covers his mouth, scared.
+0:22 Mom puts a finger on her lips and shakes her head; little Boy confused.
+0:27 School cafeteria full of costumed kids; Boy and Kian at lunch.
+0:31 Kian sweats, fans himself with his hat, complains it's hot.
+0:36 Kian looks around, takes off his hat; nothing happens; he laughs.
+0:40 Kian reaches to pull off his costume; whole cafeteria freezes and stares.
+0:45 Teacher drops her tray and screams.
+0:49 Lights flicker; bumps scratch from INSIDE Kian's costume; Kian terrified.
+0:54 Kian tries to pull it back on; the fabric is stiff like wood.
+0:58 Kian is gone: his empty costume stands up by itself; kids gasp.
+1:03 Next day: an empty desk; Boy stares at Kian's chair.
+1:07 Kian's parents at their door shrug blankly; Boy holds Kian's hat, shocked.
+1:12 Night: Boy alone on his bed holding Kian's hat, sad.
+1:16 Street: people in very old, faded, patched costumes pass by.
+1:21 An old man in a patched costume gives Boy a slow, too-sweet smile.
+1:25 Classroom door creaks open; Ghost Girl glides in; everyone turns.
+1:30 Close-up: Ghost Girl's seamless sheet, no zipper, fabric gently breathing.
+1:34 Playground: Boy approaches Ghost Girl on a swing; she whispers in his ear.
+1:39 Ghost Girl grabs Boy's arm, intense.
+1:43 Boy's thought bubble: Mom and Dad always in costume, even in old photos.
+1:48 Night: Dad sleeps in the bear suit, hood over face, snoring.
+1:52 Boy tiptoes into parents' room with a flashlight on Dad.
+1:57 Flashlight: the bear suit's belly bulges and moves from inside. Creepy.
+2:01 Dad sits bolt upright, points at the door, shouting.
+2:06 Boy runs down a dark hallway; a big bear shadow follows on the wall.
+2:10 Boy turns: Dad stands completely still at the end of the hallway.
+2:15 Dad lifts his bear hood: underneath is ANOTHER bear face, blinking.
+2:19 The bear face leans close and whispers; Boy trembles against the wall.
+2:24 Boy locks his door, makes a call; then an old costume shop in the fog.
+2:28 Inside: hundreds of costumes hang from the ceiling; Ghost Girl points to a dusty book.
+2:33 The book opens: very old sepia photos of townspeople in costumes.
+2:37 Boy finds an old photo of HIMSELF in a different costume (a wolf); he gasps.
+2:42 Shadow picture: a glowing creature curled inside a costume, wrapped like chains.
+2:46 Boy looks at his hands: his fingers twist and stretch, strange.
+2:51 The shop door slams; hundreds of empty costumes turn to face Boy.
+2:55 In the shop window, Boy's reflection smiles while he doesn't, and reaches for its own zipper. End.
