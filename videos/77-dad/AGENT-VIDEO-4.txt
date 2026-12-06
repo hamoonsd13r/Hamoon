@@ -1,0 +1,30 @@
+You are my animator. Create 8 short video clips for one animated short, one clip per scene, in this exact order. Each clip is 4 seconds long, horizontal 16:9. This is PART 4 of 4.
+
+GLOBAL RULES (apply to every clip):
+- Style: 2D STICKMAN cartoon animation, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- THE WORLD: everyone has only three SHOUTS that the whole planet hears. When someone shouts, a GIANT glowing semi-transparent image of their face appears in the sky above everything, with soft ripple rings of light around it. Above each person's head float THREE tiny glowing orbs (their shouts); a used shout is a dark, empty orb.
+- PLACES that repeat: a small cosy town in a valley; on the hill above it an OLD STONE DAM holding a big lake; across the valley a grassy HILL; a duck pond in the park.
+- SODA: shiny red cans with completely BLANK labels.
+- Frame: horizontal 16:9, cinematic. Smooth, lively cartoon motion; one clear action per clip.
+- Keep the same characters identical in every clip.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words on signs, cans, trucks, boxes or banknotes; no subtitles, no watermark. No speech and no music (silent clips).
+
+CHARACTERS:
+- THE BOY (narrator): 10 years old, messy brown hair, an orange t-shirt with a small pizza-slice picture on it, blue shorts, sneakers. He has only ONE glowing orb left (two dark ones).
+- ARIN: his best friend, 10, spiky black hair, a green t-shirt, jeans.
+- MR. GHAPZADEH: a tall skinny rich man, tall black top hat, thin curly black mustache, shiny purple suit, gold chain, smug grin.
+- MOM: the boy's mom, short curly hair, red sweater.
+- ARIN'S DAD: chubby, bald, friendly.
+
+CLIPS (keep these numbers and name the files 31.mp4, 32.mp4, 34.mp4, 36.mp4, 37.mp4, 38.mp4, 39.mp4, 40.mp4):
+31. THE BOY alone in the dark street imagines a thought bubble: his own face small in the sky while people in their beds just roll over and keep snoring.
+32. THE BOY's eyes suddenly sparkle with an idea; a thought bubble pops up with a big steaming pizza, and he grins.
+34. Night town: windows light up one after another, people in pajamas pour out of their houses and run up the grassy HILL holding forks; ARIN's DAD runs past holding a towel around his waist. Very funny.
+36. On the HILL: THE BOY grabs ARIN's arm and pulls him up just as a wall of flood water crashes in and stops one step below their feet; the crowd behind gasps. Dramatic.
+37. Dawn on the HILL: ARIN turns to THE BOY with grateful eyes and says something; THE BOY shrugs with a small smile, his last orb dark above his head.
+38. The purple mansion floats down the flood with MR. GHAPZADEH clinging to the roof in his duck pajamas, then splashes down into the park duck pond; ducks fly away quacking. Very funny.
+39. MR. GHAPZADEH stands soaking wet in the duck pond and shouts for help; his giant face in a nightcap appears in the sky, and people on the hill burst out laughing.
+40. Sunrise: an endless line of colourful pizza delivery trucks (no text on them) drives up the HILL road, people cheer and wave.
+
+Deliver these 8 clips in this exact order, each 4 seconds, 16:9, silent, no text.

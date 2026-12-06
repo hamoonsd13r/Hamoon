@@ -1,0 +1,30 @@
+You are my animator. Create 8 short video clips for one animated short, one clip per scene, in this exact order. Each clip is 4 seconds long, horizontal 16:9. This is PART 3 of 4.
+
+GLOBAL RULES (apply to every clip):
+- Style: 2D STICKMAN cartoon animation, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. Same style as our earlier stickman shorts.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like gloved hands, clothes as simple flat shapes.
+- THE WORLD: everyone has only three SHOUTS that the whole planet hears. When someone shouts, a GIANT glowing semi-transparent image of their face appears in the sky above everything, with soft ripple rings of light around it. Above each person's head float THREE tiny glowing orbs (their shouts); a used shout is a dark, empty orb.
+- PLACES that repeat: a small cosy town in a valley; on the hill above it an OLD STONE DAM holding a big lake; across the valley a grassy HILL; a duck pond in the park.
+- SODA: shiny red cans with completely BLANK labels.
+- Frame: horizontal 16:9, cinematic. Smooth, lively cartoon motion; one clear action per clip.
+- Keep the same characters identical in every clip.
+- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words on signs, cans, trucks, boxes or banknotes; no subtitles, no watermark. No speech and no music (silent clips).
+
+CHARACTERS:
+- THE BOY (narrator): 10 years old, messy brown hair, an orange t-shirt with a small pizza-slice picture on it, blue shorts, sneakers. He has only ONE glowing orb left (two dark ones).
+- ARIN: his best friend, 10, spiky black hair, a green t-shirt, jeans.
+- MR. GHAPZADEH: a tall skinny rich man, tall black top hat, thin curly black mustache, shiny purple suit, gold chain, smug grin.
+- MOM: the boy's mom, short curly hair, red sweater.
+- ARIN'S DAD: chubby, bald, friendly.
+
+CLIPS (keep these numbers and name the files 20.mp4, 21.mp4, 23.mp4, 24.mp4, 25.mp4, 26.mp4, 28.mp4, 29.mp4):
+20. A stormy night: lightning flashes and the wind rips the roof off ARIN's small house, sending it flying away; ARIN and his family huddle together inside.
+21. The next morning: MR. GHAPZADEH knocks at the door of ARIN's roofless house and fans out a fat stack of plain green banknotes with a smile; ARIN's family exchange worried looks.
+23. MR. GHAPZADEH bends down, looks at THE BOY with disgust and waves him away with one gloved hand; THE BOY shrinks back.
+24. Night, 3 AM: a single water drop falls in the foreground; THE BOY's eyes snap open in bed and he sits up in the moonlight.
+25. View from THE BOY's window at night: the OLD STONE DAM on the hill in moonlight; slowly a dark crack creeps across its wall and water begins to seep out.
+26. Slow camera move over the whole town asleep in the valley below the cracked dam, all windows dark, ending on ARIN's small house closest to the dam.
+28. THE BOY in pajamas pounds with both fists on the huge front door of MR. GHAPZADEH's purple mansion at night, shouting without sound.
+29. The door opens: MR. GHAPZADEH in a nightcap and yellow duck-print pajamas yawns hugely, waves the boy off and slams the door. Funny.
+
+Deliver these 8 clips in this exact order, each 4 seconds, 16:9, silent, no text.
