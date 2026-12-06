@@ -89,7 +89,7 @@ export const SHOTS = RAW.map(([img, at, o], i) => {
 /* ───────── hits: shake + flash */
 export const HITS: { t: number; amp: number; flash?: boolean }[] = [
   { t: wd(7, "برو"), amp: 3 }, { t: wd(31, "شپ"), amp: 5 }, { t: wd(32, "قرررچ"), amp: 4 },
-  { t: wd(39, "بووم"), amp: 7, flash: true }, { t: wd(43, "افتاد"), amp: 3 },
+  { t: wd(39, "بووم"), amp: 7, flash: true }, { t: wd(43, "افتاد", 2), amp: 3 },
 ];
 const shakeAt = (t: number) => {
   let x = 0, y = 0;

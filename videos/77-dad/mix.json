@@ -1,0 +1,567 @@
+{
+ "length": 179.04,
+ "voice": "public/v77/vo.wav",
+ "music": [
+  {
+   "file": "public/audio/music/upbeat/bouncing.mp3",
+   "at": 0,
+   "from": 0,
+   "to": 35.027,
+   "fadeIn": 0.3,
+   "fadeOut": 0.8,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/lofi/autumn.mp3",
+   "at": 34.327,
+   "from": 0,
+   "to": 22.753,
+   "fadeIn": 0.6,
+   "fadeOut": 0.8,
+   "gain": 0.06
+  },
+  {
+   "file": "public/audio/music/funk/make-money.mp3",
+   "at": 56.58,
+   "from": 0,
+   "to": 18.627,
+   "fadeIn": 0.4,
+   "fadeOut": 0.5,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/sad/small-towns-smaller-lives.mp3",
+   "at": 74.907,
+   "from": 0,
+   "to": 14.347,
+   "fadeIn": 0.6,
+   "fadeOut": 0.8,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/horror/tension-in-the-air.mp3",
+   "at": 88.754,
+   "from": 0,
+   "to": 35.594,
+   "fadeIn": 1,
+   "fadeOut": 0.6,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/chiptune/rising-hero.mp3",
+   "at": 123.948,
+   "from": 0,
+   "to": 18.724,
+   "fadeIn": 0.4,
+   "fadeOut": 0.15,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/horror/between-life-and-death.mp3",
+   "at": 142.972,
+   "from": 0,
+   "to": 10.173,
+   "fadeIn": 0.8,
+   "fadeOut": 0.8,
+   "gain": 0.045
+  },
+  {
+   "file": "public/audio/music/calm/love.mp3",
+   "at": 152.645,
+   "from": 0,
+   "to": 5.019,
+   "fadeIn": 0.6,
+   "fadeOut": 0.6,
+   "gain": 0.06
+  },
+  {
+   "file": "public/audio/music/upbeat/happy-dance.mp3",
+   "at": 157.164,
+   "from": 0,
+   "to": 13.751,
+   "fadeIn": 0.3,
+   "fadeOut": 0.6,
+   "gain": 0.05
+  },
+  {
+   "file": "public/audio/music/chiptune/sunny-afternoon.mp3",
+   "at": 170.515,
+   "from": 0,
+   "to": 8.525,
+   "fadeIn": 0.4,
+   "fadeOut": 2.2,
+   "gain": 0.05
+  }
+ ],
+ "beds": [
+  {
+   "id": "sfx/ambience/wind",
+   "from": 75.01,
+   "to": 77.75,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/ambience/rain",
+   "from": 75.01,
+   "to": 78.05,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/ambience/night-crickets",
+   "from": 88.95,
+   "to": 135.29,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/ambience/water-02",
+   "from": 142.97,
+   "to": 152.84,
+   "vol": 0.22
+  }
+ ],
+ "sfx": [
+  {
+   "id": "sfx/whoosh/reverse",
+   "at": 1.513,
+   "vol": 0.098
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 1.863,
+   "vol": 0.084
+  },
+  {
+   "id": "sfx/whoosh/soft-medium",
+   "at": 5.4,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/whoosh/reverse",
+   "at": 8.918,
+   "vol": 0.098
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 9.268,
+   "vol": 0.084
+  },
+  {
+   "id": "sfx/pop/pop-1",
+   "at": 13.148,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/pop/pop-1",
+   "at": 13.598,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/pop/pop-1",
+   "at": 14.048,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/whoosh/swish-thin",
+   "at": 14.948,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/whoosh/reverse",
+   "at": 18.14,
+   "vol": 0.098
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 18.49,
+   "vol": 0.084
+  },
+  {
+   "file": "public/v75/sfx/crowd.wav",
+   "at": 20.514,
+   "vol": 0.1,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/whoosh/reverse",
+   "at": 22.991,
+   "vol": 0.084
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 23.341,
+   "vol": 0.072
+  },
+  {
+   "id": "sfx/whoosh/reverse",
+   "at": 25.64,
+   "vol": 0.084
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 25.99,
+   "vol": 0.072
+  },
+  {
+   "id": "sfx/explosion/shot-01",
+   "at": 25.99,
+   "vol": 0.14
+  },
+  {
+   "file": "public/v75/sfx/crowd.wav",
+   "at": 26.19,
+   "vol": 0.08,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/whoosh/reverse",
+   "at": 31.214,
+   "vol": 0.098
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 31.564,
+   "vol": 0.084
+  },
+  {
+   "file": "public/v75/sfx/crowd.wav",
+   "at": 33.396,
+   "vol": 0.088,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/whoosh/reverse",
+   "at": 38.131,
+   "vol": 0.084
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 38.481,
+   "vol": 0.072
+  },
+  {
+   "id": "sfx/whoosh/reverse",
+   "at": 42.712,
+   "vol": 0.112
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 43.062,
+   "vol": 0.096
+  },
+  {
+   "id": "sfx/impact/soft-thump",
+   "at": 46.46,
+   "vol": 0.12
+  },
+  {
+   "file": "public/v75/sfx/crowd.wav",
+   "at": 48.295,
+   "vol": 0.072,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/door/door-05",
+   "at": 57.98,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/money/cash-register",
+   "at": 59.509,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/whoosh/reverse",
+   "at": 61.963,
+   "vol": 0.084
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 62.313,
+   "vol": 0.072
+  },
+  {
+   "id": "sfx/whoosh/reverse",
+   "at": 63.574,
+   "vol": 0.07
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 63.924,
+   "vol": 0.06
+  },
+  {
+   "id": "sfx/whoosh/reverse",
+   "at": 64.774,
+   "vol": 0.056
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 65.124,
+   "vol": 0.048
+  },
+  {
+   "id": "sfx/impact/bell-heavy-002",
+   "at": 68.571,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/impact/bell-heavy-002",
+   "at": 69.571,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/ambience/thunder-01",
+   "at": 75.107,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/break/wood-breaking-01",
+   "at": 76.307,
+   "vol": 0.2
+  },
+  {
+   "id": "sfx/impact/wood-hit-01-2",
+   "at": 77.902,
+   "vol": 0.2
+  },
+  {
+   "id": "sfx/impact/wood-hit-01-2",
+   "at": 78.122,
+   "vol": 0.2
+  },
+  {
+   "id": "sfx/impact/wood-hit-01-2",
+   "at": 78.342,
+   "vol": 0.2
+  },
+  {
+   "id": "sfx/money/coins-handful",
+   "at": 79.052,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/whoosh/reverse",
+   "at": 80.059,
+   "vol": 0.084
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 80.409,
+   "vol": 0.072
+  },
+  {
+   "id": "sfx/impact/soft-thump",
+   "at": 83.591,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/water/bubble-02",
+   "at": 91.116,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/water/bubble-02",
+   "at": 91.535,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/foley/creak-2",
+   "at": 94.597,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/impact/wood-hit-01-2",
+   "at": 99.804,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/impact/wood-hit-01-2",
+   "at": 100.004,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/impact/wood-hit-01-2",
+   "at": 100.204,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/impact/wood-hit-01-2",
+   "at": 101.004,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/impact/wood-hit-01-2",
+   "at": 101.204,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/impact/wood-hit-01-2",
+   "at": 101.404,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/impact/wood-hit-01-2",
+   "at": 102.204,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/impact/wood-hit-01-2",
+   "at": 102.404,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/impact/wood-hit-01-2",
+   "at": 102.604,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/impact/wood-hit-01-2",
+   "at": 104.039,
+   "vol": 0.22
+  },
+  {
+   "id": "sfx/impact/wood-hit-01-2",
+   "at": 104.209,
+   "vol": 0.22
+  },
+  {
+   "id": "sfx/impact/wood-hit-01-2",
+   "at": 104.379,
+   "vol": 0.22
+  },
+  {
+   "id": "sfx/impact/wood-hit-01-2",
+   "at": 104.549,
+   "vol": 0.22
+  },
+  {
+   "id": "sfx/impact/wood-hit-01-2",
+   "at": 104.719,
+   "vol": 0.22
+  },
+  {
+   "id": "sfx/impact/slam-01",
+   "at": 111.848,
+   "vol": 0.22
+  },
+  {
+   "id": "sfx/break/rock-falling-04",
+   "at": 115.151,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/foley/creak-1",
+   "at": 115.251,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/body/snore",
+   "at": 122.862,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/body/snore",
+   "at": 123.562,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/magic/sparkle",
+   "at": 124.748,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/whoosh/reverse",
+   "at": 131.367,
+   "vol": 0.126
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 131.717,
+   "vol": 0.108
+  },
+  {
+   "file": "public/v75/sfx/crowd.wav",
+   "at": 136.69,
+   "vol": 0.12,
+   "peak": 0.02
+  },
+  {
+   "file": "public/v75/sfx/crowd.wav",
+   "at": 138.69,
+   "vol": 0.1,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/riser/tension-4s",
+   "at": 139.072,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/explosion/low-frequency-explosion-000",
+   "at": 142.672,
+   "vol": 0.24
+  },
+  {
+   "id": "sfx/impact/cinematic-heavy",
+   "at": 142.672,
+   "vol": 0.2
+  },
+  {
+   "id": "sfx/break/rock-falling-06",
+   "at": 143.57,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/water/splash-15",
+   "at": 150.372,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/whoosh/deep",
+   "at": 157.864,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/water/splash-14",
+   "at": 160.612,
+   "vol": 0.22
+  },
+  {
+   "id": "sfx/whoosh/reverse",
+   "at": 164.519,
+   "vol": 0.112
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 164.869,
+   "vol": 0.096
+  },
+  {
+   "file": "public/v75/sfx/crowd.wav",
+   "at": 165.869,
+   "vol": 0.12,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/whoosh/reverse",
+   "at": 168.717,
+   "vol": 0.084
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 169.067,
+   "vol": 0.072
+  },
+  {
+   "file": "public/v75/sfx/crowd.wav",
+   "at": 171.915,
+   "vol": 0.12,
+   "peak": 0.02
+  },
+  {
+   "id": "sfx/magic/sparkle-rise",
+   "at": 175.816,
+   "vol": 0.12
+  }
+ ]
+}
