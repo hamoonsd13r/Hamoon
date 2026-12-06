@@ -1,32 +1,20 @@
-You are my animator. Create 9 video clips for one animated short, in this exact order. Each clip is 10 seconds long, horizontal 16:9, and contains the beats listed for it, in order, at the given times. This is PART 1 of 2 (18 clips = 3 minutes in total).
+Animate 9 clips of one short story, in order. Each clip: 10 seconds, 16:9, its beats a), b), c) in order. Part 1 of 2.
 
-GLOBAL RULES (apply to every clip):
-- Style: 2D STICKMAN cartoon animation, bold clean black outlines, flat cel shading with soft gradients, light film grain. Same style as our earlier stickman shorts.
-- Mood: SPOOKY but kid-friendly cartoon (like a fun creepy bedtime story). No blood, no gore, nothing graphic.
-- Colors: Halloween autumn palette: warm orange and purple at dusk, deep teal-blue at night, glowing jack-o'-lanterns, falling orange leaves.
-- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line arms and legs, black mitten-like gloved hands.
-- THE WORLD: a small autumn town where EVERYONE wears a full Halloween costume ALL THE TIME (at school, at dinner, in bed). The face is usually visible through the costume's hood or hat.
-- Frame: horizontal 16:9, cinematic. Smooth, lively cartoon motion; each clip tells its beats in order with smooth cuts or camera moves.
-- Keep the same characters identical in every clip.
-- ABSOLUTELY NO TEXT anywhere: no letters, no numbers, no words on signs, books, boards or photos; no subtitles, no watermark. No speech and no music (silent clips; I add the narration later).
+RULES:
+- 2D STICKMAN cartoon, bold black outlines, flat cel shading, light film grain. Spooky but kid-friendly: no blood, no gore.
+- Halloween palette: orange/purple dusk, teal-blue night, jack-o'-lanterns.
+- Stickmen: big white round head, big black eyes, thin stick limbs, black mitten hands.
+- Small autumn town where EVERYONE always wears a full Halloween costume (school, dinner, bed); faces visible through hoods.
+- Characters, identical in every clip: THE BOY (11, orange PUMPKIN costume, green stem cap); KIAN (pirate: tricorn hat, eye patch, striped shirt); MOM (witch: pointy hat, purple dress); DAD (huge brown full-body BEAR SUIT, bear-head hood over his face); GHOST GIRL (plain white sheet, two black eye holes, no zipper); TEACHER (skeleton costume, glasses).
+- 16:9, silent, NO TEXT anywhere (no letters, numbers, subtitles, watermark).
 
-CHARACTERS:
-- THE BOY (narrator): 11 years old, wears a round orange PUMPKIN costume (pumpkin-shaped body with carved-pumpkin lines) and a little green stem cap; his white stickman face is visible.
-- KIAN: his best friend, 11, PIRATE costume: black tricorn hat, eye patch, red-and-white striped shirt, wooden toy sword.
-- MOM: WITCH costume: tall pointy black hat, purple dress, kind but nervous.
-- DAD: a huge brown full-body BEAR SUIT with a big bear-head hood that he usually wears pulled over his face.
-- THE GHOST GIRL: a girl in a plain white bedsheet GHOST costume that covers her completely, with only two black oval eye holes; no zipper, no buttons, no seams.
-- THE TEACHER: a woman in a SKELETON costume (black suit with white bones), round glasses.
-
-CLIPS (keep these numbers and name the files 01.mp4, 02.mp4, 03.mp4, 04.mp4, 05.mp4, 06.mp4, 07.mp4, 08.mp4, 09.mp4):
-01. (a, 0–3s) Dusk in the little autumn town: everyone walks the streets in full Halloween costumes, a vampire buys bread, a skeleton waters flowers, a school bus full of costumed kids passes; THE BOY in his pumpkin costume walks to school. (b, 3–7s) Family dinner at home: DAD in his bear suit (hood over his face), MOM in her witch costume and THE BOY in his pumpkin costume eat soup together at a candle-lit table, totally normal. (c, 7–10s) A cheerful parade of townspeople in different costumes passing the camera: a vampire with a cape, a skeleton, a giant fluffy animal costume, a mummy; they wave.
-02. (a, 0–3s) Close-up: MOM kneels and firmly zips THE BOY's pumpkin costume all the way up, then wags her finger at him, very serious. (b, 3–7s) Flashback, a younger THE BOY (5 years old, small pumpkin costume) asks a question; MOM quickly covers his mouth with her gloved hand, her eyes wide with fear. (c, 7–10s) Candle-lit kitchen: MOM kneels in front of the little boy, puts a finger on her lips and slowly shakes her head; the boy looks confused.
-03. (a, 0–5s) A busy school cafeteria full of kids in costumes eating lunch; THE BOY and KIAN sit together at a long table with lunch trays. (b, 5–10s) KIAN in his pirate costume sweats, fans himself with his hat and pulls at his collar, complaining that it is hot; THE BOY looks worried.
-04. (a, 0–5s) KIAN looks left and right, then slowly takes off his tricorn hat; nothing happens; he laughs and puts his feet up. Cheeky. (b, 5–10s) KIAN reaches for the collar of his pirate costume to pull it off; the whole cafeteria freezes, every costumed kid turns their head toward him, spoons stop in midair.
-05. (a, 0–5s) THE TEACHER in her skeleton costume drops her lunch tray with a clatter and screams, reaching out toward KIAN. (b, 5–10s) The cafeteria lights flicker and dim; strange bumps poke and scratch from INSIDE KIAN's costume fabric; KIAN's face is terrified. Spooky.
-06. (a, 0–5s) KIAN desperately tries to pull his costume back on, but the fabric has gone stiff like wood and will not move. (b, 5–10s) KIAN is gone: his empty pirate costume stands up by itself, hollow, the hat floating above it; the kids around gasp and lean back.
-07. (a, 0–5s) Next day in the classroom: everyone acts normal, but one desk is empty; THE BOY stares at the empty chair where KIAN used to sit. (b, 5–10s) KIAN's parents (in costumes) stand at their front door, shrugging with blank smiles and shaking their heads; THE BOY holds KIAN's pirate hat, shocked.
-08. (a, 0–3s) Night: THE BOY sits alone on his bed, holding KIAN's tricorn hat in his lap, looking sadly out of the moonlit window. (b, 3–7s) A town street: some people wear very OLD costumes, faded colors, many sewn patches and stitches; THE BOY watches them pass, puzzled. (c, 7–10s) An old man in a faded, heavily patched costume turns and gives THE BOY a slow, too-sweet smile, patting his worn costume.
-09. (a, 0–5s) The classroom door creaks open and THE GHOST GIRL glides in, in her plain white sheet; every kid turns to look; THE TEACHER looks away. (b, 5–10s) Close-up of THE GHOST GIRL: a plain seamless white sheet with two black eye holes, no zipper and no buttons anywhere; the fabric gently breathes.
-
-Deliver these 9 clips in this exact order, each 10 seconds, 16:9, silent, no text.
+CLIPS (files 01.mp4 to 09.mp4):
+01. a) Dusk in the little autumn town: everyone walks the streets in full Halloween costumes, a vampire buys bread, a skeleton waters flowers, a school bus full of costumed kids passes; the boy walks to school. b) Family dinner at home: DAD (hood over his face), MOM in her witch costume and the boy eat soup together at a candle-lit table, totally normal. c) A cheerful parade of townspeople in different costumes passing the camera: a vampire with a cape, a skeleton, a giant fluffy animal costume, a mummy; they wave.
+02. a) Close-up: MOM kneels and firmly zips the boy's pumpkin costume all the way up, then wags her finger at him, very serious. b) Flashback, a younger the boy (5 years old, small pumpkin costume) asks a question; MOM quickly covers his mouth with her gloved hand, her eyes wide with fear. c) Candle-lit kitchen: MOM kneels in front of the little boy, puts a finger on her lips and slowly shakes her head; the boy looks confused.
+03. a) A busy school cafeteria full of kids in costumes eating lunch; the boy and KIAN sit together at a long table with lunch trays. b) KIAN sweats, fans himself with his hat and pulls at his collar, complaining that it is hot; the boy looks worried.
+04. a) KIAN looks left and right, then slowly takes off his tricorn hat; nothing happens; he laughs and puts his feet up. Cheeky. b) KIAN reaches for the collar of his pirate costume to pull it off; the whole cafeteria freezes, every costumed kid turns their head toward him, spoons stop in midair.
+05. a) the teacher drops her lunch tray with a clatter and screams, reaching out toward KIAN. b) The cafeteria lights flicker and dim; strange bumps poke and scratch from INSIDE KIAN's costume fabric; KIAN's face is terrified. Spooky.
+06. a) KIAN desperately tries to pull his costume back on, but the fabric has gone stiff like wood and will not move. b) KIAN is gone: his empty pirate costume stands up by itself, hollow, the hat floating above it; the kids around gasp and lean back.
+07. a) Next day in the classroom: everyone acts normal, but one desk is empty; the boy stares at the empty chair where KIAN used to sit. b) KIAN's parents (in costumes) stand at their front door, shrugging with blank smiles and shaking their heads; the boy holds KIAN's pirate hat, shocked.
+08. a) Night: the boy sits alone on his bed, holding KIAN's tricorn hat in his lap, looking sadly out of the moonlit window. b) A town street: some people wear very OLD costumes, faded colors, many sewn patches and stitches; the boy watches them pass, puzzled. c) An old man in a faded, heavily patched costume turns and gives the boy a slow, too-sweet smile, patting his worn costume.
+09. a) The classroom door creaks open and the ghost girl glides in,; every kid turns to look; the teacher looks away. b) Close-up of the ghost girl: a plain seamless white sheet with two black eye holes, no zipper and no buttons anywhere; the fabric gently breathes.
