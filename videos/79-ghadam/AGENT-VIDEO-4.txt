@@ -1,0 +1,23 @@
+You are my animator. Create 10 short video clips for one animated short, one clip per scene, in this exact order. Each clip is 4 seconds long, horizontal 16:9. This is PART 4 of 4 (the second half of the story).
+
+GLOBAL RULES (apply to every clip):
+- STYLE (very important): FLAT 2D STICKMAN cartoon, hand-drawn look, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. NOT 3D, NOT clay, NOT realistic, no 3D rendering. Same style in every scene.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like hands, clothes as simple flat shapes.
+- THE WORLD: every person has a small glowing BAR on the wrist, like a battery meter, showing how many steps they have left. Most bars are long and green. When the bar is empty, the legs stop forever. NO digits on it.
+- Same characters throughout: BOY (11, short curly black hair, yellow hoodie, jeans, his wrist bar very short and orange); TARANE (girl, 11, two braids, round glasses, green cardigan, in a wheelchair, her wrist bar almost empty: a tiny red sliver); DAD (big, short beard, blue shirt); MOM (long dark hair, light loose headscarf); GRANDMA (white hair bun, glasses, knitted shawl).
+- Frame: horizontal 16:9, cinematic. Smooth, lively cartoon motion; one clear action per clip.
+- Silent clips (no voice, no music). NO TEXT anywhere (no letters, numbers, subtitles, watermark).
+
+CLIPS (keep these numbers and name the files 40.mp4, 41.mp4, 42.mp4, 43.mp4, 44.mp4, 45.mp4, 46.mp4, 47.mp4, 48.mp4, 49.mp4):
+40. Boy pulls her back from the edge just in time.
+41. Both fall onto the hallway floor; the book tumbles down the stairs.
+42. Boy looks at his wrist: the last bit of the bar fades and goes completely dark.
+43. Boy tries to move his legs: nothing happens; he stares at them, scared.
+44. Schoolkids gather around them in a silent circle; Tarane is safe.
+45. Tarane in tears asks him why; Boy gives a small, gentle smile.
+46. Flashback, years ago: little Tarane runs and pushes her small brother away from a car on a street.
+47. Next days: kids take turns pushing two wheelchairs, Boy and Tarane side by side, down the hallway, laughing.
+48. Football field: Boy in his wheelchair is the goalkeeper; he catches the ball and the team cheers.
+49. Sunset on a hill: Boy and Tarane in wheelchairs side by side; her tiny red sliver glows on her wrist; she smiles.
+
+Deliver these 10 clips in this exact order, each 4 seconds, 16:9, silent, no text.

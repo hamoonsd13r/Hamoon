@@ -1,0 +1,23 @@
+You are my animator. Create 10 short video clips for one animated short, one clip per scene, in this exact order. Each clip is 4 seconds long, horizontal 16:9. This is PART 3 of 4 (the second half of the story).
+
+GLOBAL RULES (apply to every clip):
+- STYLE (very important): FLAT 2D STICKMAN cartoon, hand-drawn look, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. NOT 3D, NOT clay, NOT realistic, no 3D rendering. Same style in every scene.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like hands, clothes as simple flat shapes.
+- THE WORLD: every person has a small glowing BAR on the wrist, like a battery meter, showing how many steps they have left. Most bars are long and green. When the bar is empty, the legs stop forever. NO digits on it.
+- Same characters throughout: BOY (11, short curly black hair, yellow hoodie, jeans, his wrist bar very short and orange); TARANE (girl, 11, two braids, round glasses, green cardigan, in a wheelchair, her wrist bar almost empty: a tiny red sliver); DAD (big, short beard, blue shirt); MOM (long dark hair, light loose headscarf); GRANDMA (white hair bun, glasses, knitted shawl).
+- Frame: horizontal 16:9, cinematic. Smooth, lively cartoon motion; one clear action per clip.
+- Silent clips (no voice, no music). NO TEXT anywhere (no letters, numbers, subtitles, watermark).
+
+CLIPS (keep these numbers and name the files 30.mp4, 31.mp4, 32.mp4, 33.mp4, 34.mp4, 35.mp4, 36.mp4, 37.mp4, 38.mp4, 39.mp4):
+30. Tarane's book slips from her lap and slides across the shiny hallway floor.
+31. The book stops at the very edge of the big stone staircase; Tarane looks at it, worried.
+32. Tarane grips the armrests and slowly stands up from her wheelchair.
+33. Tarane takes one shaky step, then a second one, toward the stairs.
+34. At the other end of the hallway Boy sees her heading for the stairs; his eyes go wide.
+35. Soft dreamy flashback: Grandma by the window gently wagging her finger; then Boy clenches his fists.
+36. Boy starts running down the long hallway as fast as he can.
+37. Close-up of Boy's wrist while he runs: his bar drains fast, little sparks flying off it.
+38. Tarane lifts her foot over the edge of the top stair, wobbling.
+39. Boy reaches out at full speed and grabs her arm.
+
+Deliver these 10 clips in this exact order, each 4 seconds, 16:9, silent, no text.
