@@ -1,0 +1,23 @@
+You are my animator. Create 10 short video clips for one animated short, one clip per scene, in this exact order. Each clip is 4 seconds long, horizontal 16:9. This is PART 1 of 4 (the first half of the story).
+
+GLOBAL RULES (apply to every clip):
+- STYLE (very important): FLAT 2D STICKMAN cartoon, hand-drawn look, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. NOT 3D, NOT clay, NOT realistic, no 3D rendering. Same style in every scene.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like hands, clothes as simple flat shapes.
+- THE WORLD: every person has a small glowing BAR on the wrist, like a battery meter, showing how many steps they have left. Most bars are long and green. When the bar is empty, the legs stop forever. NO digits on it.
+- Same characters throughout: BOY (11, short curly black hair, yellow hoodie, jeans, his wrist bar very short and orange); TARANE (girl, 11, two braids, round glasses, green cardigan, in a wheelchair, her wrist bar almost empty: a tiny red sliver); DAD (big, short beard, blue shirt); MOM (long dark hair, light loose headscarf); GRANDMA (white hair bun, glasses, knitted shawl).
+- Frame: horizontal 16:9, cinematic. Smooth, lively cartoon motion; one clear action per clip.
+- Silent clips (no voice, no music). NO TEXT anywhere (no letters, numbers, subtitles, watermark).
+
+CLIPS (keep these numbers and name the files 10.mp4, 11.mp4, 12.mp4, 13.mp4, 14.mp4, 15.mp4, 16.mp4, 17.mp4, 18.mp4, 19.mp4):
+10. A maternity ward: newborn stickman babies in cribs, each with a tiny glowing bar on the wrist; happy parents.
+11. A sunny street: people walk and jog freely, their long green wrist bars glowing.
+12. Night garden under string lights: a chubby neighbor in pajamas dances wildly, his bar full and green.
+13. A rich man in shiny sportswear sprints up to a snowy mountain peak and takes a selfie at the top.
+14. Grandma knitting by the window looks up and gently wags her finger, serious.
+15. Hospital: Mom holds newborn Boy, sees his very short bar and bursts into tears.
+16. The nurses around Mom start crying too, wiping their eyes. Funny-sad.
+17. Little Boy steps very carefully from floor tile to floor tile, counting on his fingers.
+18. Boy watches kids play football through a window, a ball at his feet that he doesn't kick.
+19. Boy stands in front of the stairs, shakes his head and takes the elevator instead.
+
+Deliver these 10 clips in this exact order, each 4 seconds, 16:9, silent, no text.

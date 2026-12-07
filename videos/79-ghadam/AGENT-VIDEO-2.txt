@@ -1,0 +1,23 @@
+You are my animator. Create 10 short video clips for one animated short, one clip per scene, in this exact order. Each clip is 4 seconds long, horizontal 16:9. This is PART 2 of 4 (the first half of the story).
+
+GLOBAL RULES (apply to every clip):
+- STYLE (very important): FLAT 2D STICKMAN cartoon, hand-drawn look, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. NOT 3D, NOT clay, NOT realistic, no 3D rendering. Same style in every scene.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like hands, clothes as simple flat shapes.
+- THE WORLD: every person has a small glowing BAR on the wrist, like a battery meter, showing how many steps they have left. Most bars are long and green. When the bar is empty, the legs stop forever. NO digits on it.
+- Same characters throughout: BOY (11, short curly black hair, yellow hoodie, jeans, his wrist bar very short and orange); TARANE (girl, 11, two braids, round glasses, green cardigan, in a wheelchair, her wrist bar almost empty: a tiny red sliver); DAD (big, short beard, blue shirt); MOM (long dark hair, light loose headscarf); GRANDMA (white hair bun, glasses, knitted shawl).
+- Frame: horizontal 16:9, cinematic. Smooth, lively cartoon motion; one clear action per clip.
+- Silent clips (no voice, no music). NO TEXT anywhere (no letters, numbers, subtitles, watermark).
+
+CLIPS (keep these numbers and name the files 20.mp4, 21.mp4, 22.mp4, 23.mp4, 24.mp4, 25.mp4, 26.mp4, 27.mp4, 28.mp4, 29.mp4):
+20. Dad carries Boy piggyback down the street to school in the morning sun, both smiling.
+21. Dad points at his own long green wrist bar and laughs, Boy on his back.
+22. Morning: Boy wakes up in bed and anxiously checks his short orange wrist bar.
+23. Schoolyard: kids pick teams for football; nobody picks Boy.
+24. Boy sits alone on a bench at the edge of the schoolyard.
+25. A long school hallway: at the far end Tarane sits alone in her wheelchair with a book on her lap.
+26. Boy walks closer and notices Tarane, curious.
+27. Close-up of Tarane's wrist: only a tiny red sliver left.
+28. Boy stares at it, shocked; whispering kids in the background point at Tarane.
+29. Tarane sits alone in her wheelchair at recess while other kids play around her.
+
+Deliver these 10 clips in this exact order, each 4 seconds, 16:9, silent, no text.
