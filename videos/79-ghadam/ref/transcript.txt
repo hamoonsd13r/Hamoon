@@ -1,0 +1,14 @@
+[0.0] In this world, every child is born with a number showing how many steps they have left.
+[3.7] When the number reaches zero, you can never walk again.
+[5.8] Most people had millions of steps, so nobody worried about it.
+[8.2] But mine was only 500. I was terrified.
+[10.2] I stopped playing sports, avoided stairs, and barely left my house.
+[13.0] Every morning I'd wake up and check my number.
+[14.6] 367. Then one day at school, I noticed a girl sitting alone in the hallway.
+[17.9] Her number was 3. She slowly stood up and started walking toward the stairs.
+[20.7] I realized she was about to fall. I ran toward her.
+[22.7] 2. I grabbed her arm.
+[23.7] 1. I pulled her back.
+[24.5] 0. I looked up at my number. It had reached zero two.
+[26.9] I tried to move my foot. Nothing happened, but the girl was safe.
+[29.2] She looked at me and started crying then I realized I'd rather lose my ability to walk than let someone get hurt
