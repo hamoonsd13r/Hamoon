@@ -134,5 +134,7 @@ export const CoversCompositions: React.FC = () => (
       defaultProps={{ img: "v77/img/cover.jpg", fx: 0.42, zoom: 0.95, kicker: "هر کی فقط ۳ تا داد داره، کلِ دنیا می‌شنوه…", hook: "سرِ پیتزا حرومش کردم!", hl: "پیتزا", title: "آخرین داد", emoji: "📢", accent: "#FF8A1F", deep: "#160b04" }} />
     <Composition id="V78-Cover" component={CoverPro} durationInFrames={1} fps={30} width={W} height={H}
       defaultProps={{ img: "v78/img/cover.jpg", fx: 0.6, zoom: 0.82, kicker: "تو این شهر هیچ‌وقت نباید لباستو دربیاری…", hook: "زیرش یه خرسِ دیگه بود!", hl: "دیگه", title: "لباسِ هالووین", emoji: "🎃", accent: "#FF7A1A", deep: "#06121a" }} />
+    <Composition id="V79-Cover" component={CoverPro} durationInFrames={1} fps={30} width={W} height={H}
+      defaultProps={{ img: "v79/img/cover.jpg", fx: 0.5, zoom: 0.9, kicker: "فقط پونصد تا قدم داشتم…", hook: "همه‌شو خرج کردم!", hl: "همه‌شو", title: "سه تا قدم", emoji: "👣", accent: "#FFC21A", deep: "#0b1220" }} />
   </>
 );

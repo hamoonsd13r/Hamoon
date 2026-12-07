@@ -1,0 +1,671 @@
+{
+ "length": 177.43,
+ "voice": "public/v79/vo.wav",
+ "music": [
+  {
+   "file": "public/audio/music/sad/mixed-signals.mp3",
+   "at": 0,
+   "from": 0,
+   "to": 61.361,
+   "fadeIn": 0.4,
+   "fadeOut": 1,
+   "gain": 0.06
+  },
+  {
+   "file": "public/audio/music/sad/seasons-change.mp3",
+   "at": 60.761,
+   "from": 0,
+   "to": 21.578,
+   "fadeIn": 1,
+   "fadeOut": 0.6,
+   "gain": 0.055
+  },
+  {
+   "file": "public/audio/music/horror/tension-in-the-air.mp3",
+   "at": 81.839,
+   "from": 0,
+   "to": 36.531,
+   "fadeIn": 0.6,
+   "fadeOut": 0.1,
+   "gain": 0.06
+  },
+  {
+   "file": "public/audio/music/sad/small-towns-smaller-lives.mp3",
+   "at": 119.628,
+   "from": 0,
+   "to": 34.079,
+   "fadeIn": 1.5,
+   "fadeOut": 0.8,
+   "gain": 0.055
+  },
+  {
+   "file": "public/audio/music/calm/night-driving.mp3",
+   "at": 153.107,
+   "from": 0,
+   "to": 24.323,
+   "fadeIn": 0.8,
+   "fadeOut": 2,
+   "gain": 0.06
+  }
+ ],
+ "beds": [
+  {
+   "id": "sfx/ambience/room-tone",
+   "from": 82.04,
+   "to": 153.31,
+   "vol": 0.06
+  }
+ ],
+ "sfx": [
+  {
+   "id": "sfx/magic/sparkle",
+   "at": 0.3,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/footsteps/concrete-000",
+   "at": 6.138,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/footsteps/concrete-001",
+   "at": 6.558,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/footsteps/concrete-002",
+   "at": 6.978,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/footsteps/concrete-003",
+   "at": 7.398,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/footsteps/concrete-000",
+   "at": 7.818,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/footsteps/concrete-001",
+   "at": 8.238,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/ui/tick-004",
+   "at": 6.943,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/footsteps/grass-000",
+   "at": 15.708,
+   "vol": 0.088
+  },
+  {
+   "id": "sfx/footsteps/grass-001",
+   "at": 16.088,
+   "vol": 0.088
+  },
+  {
+   "id": "sfx/footsteps/grass-002",
+   "at": 16.468,
+   "vol": 0.088
+  },
+  {
+   "id": "sfx/footsteps/grass-003",
+   "at": 16.848,
+   "vol": 0.088
+  },
+  {
+   "id": "sfx/footsteps/grass-000",
+   "at": 17.228,
+   "vol": 0.088
+  },
+  {
+   "id": "sfx/footsteps/grass-001",
+   "at": 17.608,
+   "vol": 0.088
+  },
+  {
+   "id": "sfx/footsteps/snow-000",
+   "at": 20.325,
+   "vol": 0.088
+  },
+  {
+   "id": "sfx/footsteps/snow-001",
+   "at": 20.625,
+   "vol": 0.088
+  },
+  {
+   "id": "sfx/footsteps/snow-002",
+   "at": 20.925,
+   "vol": 0.088
+  },
+  {
+   "id": "sfx/footsteps/snow-003",
+   "at": 21.225,
+   "vol": 0.088
+  },
+  {
+   "id": "sfx/footsteps/snow-000",
+   "at": 21.525,
+   "vol": 0.088
+  },
+  {
+   "id": "sfx/footsteps/snow-001",
+   "at": 21.825,
+   "vol": 0.088
+  },
+  {
+   "id": "sfx/footsteps/snow-002",
+   "at": 22.125,
+   "vol": 0.088
+  },
+  {
+   "id": "sfx/footsteps/snow-003",
+   "at": 22.425,
+   "vol": 0.088
+  },
+  {
+   "id": "sfx/camera/shutter-dslr",
+   "at": 24.716,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/impact/soft-thump",
+   "at": 31.425,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/riser/downlifter-dark",
+   "at": 31.525,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/body/heartbeat",
+   "at": 33.831,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/concrete-000",
+   "at": 38.504,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/concrete-001",
+   "at": 39.104,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/concrete-002",
+   "at": 39.704,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/concrete-003",
+   "at": 40.304,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/concrete-000",
+   "at": 40.904,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/ui/tick-004",
+   "at": 38.524,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/ui/tick-004",
+   "at": 39.124,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/ui/tick-004",
+   "at": 39.724,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/ui/beep-15",
+   "at": 54.836,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/impact/soft-thump",
+   "at": 71.09,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/impact/cinematic-heavy",
+   "at": 72.09,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/impact/subdrop-short",
+   "at": 72.09,
+   "vol": 0.084
+  },
+  {
+   "id": "sfx/body/heartbeat",
+   "at": 72.44,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/paper/book-close",
+   "at": 83.548,
+   "vol": 0.22
+  },
+  {
+   "id": "sfx/paper/slide",
+   "at": 83.924,
+   "vol": 0.2
+  },
+  {
+   "id": "sfx/paper/slide",
+   "at": 84.324,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/foley/creak-1",
+   "at": 86.011,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/concrete-000",
+   "at": 88.217,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/footsteps/concrete-000",
+   "at": 89.349,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/body/heartbeat",
+   "at": 90.159,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/body/heartbeat",
+   "at": 94.13,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/riser/downlifter-dark",
+   "at": 96.409,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 98.99,
+   "vol": 0.088
+  },
+  {
+   "id": "sfx/whoosh/fast-bright",
+   "at": 102.772,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/body/heartbeat-fast",
+   "at": 102.922,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/footsteps/concrete-000",
+   "at": 103.122,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-001",
+   "at": 103.342,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-002",
+   "at": 103.562,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-003",
+   "at": 103.782,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-000",
+   "at": 104.002,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-001",
+   "at": 104.222,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-002",
+   "at": 104.442,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-003",
+   "at": 104.662,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-000",
+   "at": 104.882,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-001",
+   "at": 105.102,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-002",
+   "at": 105.322,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-003",
+   "at": 105.542,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-000",
+   "at": 105.762,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-001",
+   "at": 105.982,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-002",
+   "at": 106.202,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-003",
+   "at": 106.422,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-000",
+   "at": 106.642,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-001",
+   "at": 106.862,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-002",
+   "at": 107.082,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-003",
+   "at": 107.302,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-000",
+   "at": 107.522,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-001",
+   "at": 107.742,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/body/heartbeat-fast",
+   "at": 107.15,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/body/heartbeat-fast",
+   "at": 111.802,
+   "vol": 0.16
+  },
+  {
+   "id": "sfx/ui/beep-15",
+   "at": 104.229,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/ui/tick-004",
+   "at": 104.229,
+   "vol": 0.144
+  },
+  {
+   "id": "sfx/ui/beep-15",
+   "at": 105.361,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/ui/tick-004",
+   "at": 105.361,
+   "vol": 0.144
+  },
+  {
+   "id": "sfx/ui/beep-15",
+   "at": 106.131,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/ui/tick-004",
+   "at": 106.131,
+   "vol": 0.144
+  },
+  {
+   "id": "sfx/ui/beep-15",
+   "at": 106.331,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/ui/tick-004",
+   "at": 106.331,
+   "vol": 0.144
+  },
+  {
+   "id": "sfx/ui/beep-15",
+   "at": 109.257,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/ui/tick-004",
+   "at": 109.257,
+   "vol": 0.144
+  },
+  {
+   "id": "sfx/ui/beep-15",
+   "at": 109.858,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/ui/tick-004",
+   "at": 109.858,
+   "vol": 0.144
+  },
+  {
+   "id": "sfx/ui/beep-15",
+   "at": 110.476,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/ui/tick-004",
+   "at": 110.476,
+   "vol": 0.144
+  },
+  {
+   "id": "sfx/ui/beep-15",
+   "at": 113.934,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/ui/tick-004",
+   "at": 113.934,
+   "vol": 0.144
+  },
+  {
+   "id": "sfx/ui/beep-15",
+   "at": 114.486,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/ui/tick-004",
+   "at": 114.486,
+   "vol": 0.144
+  },
+  {
+   "id": "sfx/ui/beep-15",
+   "at": 116.44,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/ui/tick-004",
+   "at": 116.44,
+   "vol": 0.144
+  },
+  {
+   "id": "sfx/scifi/zap-1",
+   "at": 107.25,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/scifi/zap-1",
+   "at": 108.15,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/scifi/zap-1",
+   "at": 109.05,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/scifi/zap-1",
+   "at": 109.95,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/scifi/zap-two-tone-2",
+   "at": 113.934,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/impact/punchy-short",
+   "at": 115.53,
+   "vol": 0.2
+  },
+  {
+   "id": "sfx/whoosh/soft-short",
+   "at": 116.968,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/impact/cinematic-heavy",
+   "at": 118.29,
+   "vol": 0.24
+  },
+  {
+   "id": "sfx/impact/subdrop-short",
+   "at": 118.29,
+   "vol": 0.168
+  },
+  {
+   "id": "sfx/impact/classic-thud",
+   "at": 118.37,
+   "vol": 0.24
+  },
+  {
+   "id": "sfx/impact/slam-01",
+   "at": 118.42,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/paper/book-close",
+   "at": 119.02,
+   "vol": 0.18
+  },
+  {
+   "id": "sfx/paper/page-flip",
+   "at": 119.32,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/glitch/short-1",
+   "at": 122.883,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/riser/downlifter-long",
+   "at": 122.983,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/foley/cloth-2",
+   "at": 124.131,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/foley/cloth-3",
+   "at": 125.131,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/magic/shimmer-pad",
+   "at": 144.606,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/whoosh/reverse",
+   "at": 146.251,
+   "vol": 0.14
+  },
+  {
+   "id": "sfx/footsteps/concrete-000",
+   "at": 149.551,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/concrete-001",
+   "at": 149.751,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/concrete-002",
+   "at": 149.951,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/concrete-003",
+   "at": 150.151,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/concrete-000",
+   "at": 150.351,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/footsteps/concrete-001",
+   "at": 150.551,
+   "vol": 0.12
+  },
+  {
+   "id": "sfx/magic/sparkle",
+   "at": 163.873,
+   "vol": 0.1
+  },
+  {
+   "id": "sfx/magic/sparkle-rise",
+   "at": 171.311,
+   "vol": 0.08
+  }
+ ]
+}
