@@ -1,8 +1,9 @@
-PART 2 of 2. Continue the same film as part 1. Make ONE continuous 90-second animated video, 16:9, with these 13 scenes in order, about 7 s each (start times given), smooth cuts.
+PART 2 of 2. Continue the same film as part 1. Make ONE continuous 90-second 2D stickman animated video, 16:9, with these 13 scenes in order, about 7 s each (start times given), smooth cuts.
 
 RULES:
-- Stylized 3D cartoon (soft clay/vinyl-toy look), big round heads, simple expressive eyes, warm cinematic lighting. Heartwarming and gentle.
-- THE WORLD: every person has a small glowing BAR on the wrist, like a battery meter, showing how many steps they have left. Most people's bars are long and green. When the bar is empty, the legs stop forever. NO digits on it.
+- STYLE (very important): FLAT 2D STICKMAN cartoon, hand-drawn look, bold clean black outlines, flat cel shading with soft gradients, light film grain, warm colors. NOT 3D, NOT clay, NOT realistic, no 3D rendering. Same style in every scene.
+- PEOPLE are stickmen: big pure white round head, big round black eyes with tiny white highlights, simple eyebrows, a simple mouth, thin black stick-line body, arms and legs, black mitten-like hands, clothes as simple flat shapes.
+- THE WORLD: every person has a small glowing BAR on the wrist, like a battery meter, showing how many steps they have left. Most bars are long and green. When the bar is empty, the legs stop forever. NO digits on it.
 - Same characters throughout: BOY (11, short curly black hair, yellow hoodie, jeans, his wrist bar very short and orange); TARANE (girl, 11, two braids, round glasses, green cardigan, in a wheelchair, her wrist bar almost empty: a tiny red sliver); DAD (big, short beard, blue shirt); MOM (long dark hair, light loose headscarf); GRANDMA (white hair bun, glasses, knitted shawl).
 - 16:9, silent (no voice, no music), NO TEXT anywhere (no letters, numbers, subtitles, watermark).
 
